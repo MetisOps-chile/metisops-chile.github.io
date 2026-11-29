@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "fallback": {
     "dolar": {
       "valor": 1037.91,
@@ -10,8 +10,8 @@
       "fecha": "2026-11-26"
     },
     "uf": {
-      "valor": 41426.11,
-      "fecha": "2026-11-28"
+      "valor": 41433.0,
+      "fecha": "2026-11-29"
     },
     "utm": {
       "valor": 72440,
@@ -47,7 +47,7 @@
       },
       "valor": 95.44,
       "fecha": "2026-11-27",
-      "fuente": "IBTimes (Reuters, ICE)"
+      "fuente": "Reuters (Hawaii Tribune-Herald), ICE"
     },
     {
       "nombre": {
@@ -57,7 +57,7 @@
       },
       "valor": 83.08,
       "fecha": "2026-11-27",
-      "fuente": "IBTimes (Reuters, NYMEX)"
+      "fuente": "Reuters (Hawaii Tribune-Herald), NYMEX"
     },
     {
       "nombre": {
@@ -65,9 +65,9 @@
         "en": "Gold",
         "pt": "Ouro"
       },
-      "valor": 3640.84,
+      "valor": 3653.43,
       "fecha": "2026-11-27",
-      "fuente": "Portafolio (Investing.com)"
+      "fuente": "FinanceFeeds (Jiji Press)"
     },
     {
       "nombre": {
@@ -93,7 +93,7 @@
   "fx": [
     {
       "codigo": "EUR",
-      "clp": 1127.16,
+      "clp": 1127.51,
       "moneda": {
         "es": "Euro",
         "en": "Euro",
@@ -102,7 +102,7 @@
     },
     {
       "codigo": "GBP",
-      "clp": 1349.64,
+      "clp": 1349.94,
       "moneda": {
         "es": "Libra esterlina",
         "en": "British pound",
@@ -111,7 +111,7 @@
     },
     {
       "codigo": "BRL",
-      "clp": 185.37,
+      "clp": 185.46,
       "moneda": {
         "es": "Real brasileño",
         "en": "Brazilian real",
@@ -120,7 +120,7 @@
     },
     {
       "codigo": "CNY",
-      "clp": 154.84,
+      "clp": 154.86,
       "moneda": {
         "es": "Yuan chino",
         "en": "Chinese yuan",
@@ -138,7 +138,7 @@
     },
     {
       "codigo": "MXN",
-      "clp": 52.44,
+      "clp": 52.43,
       "moneda": {
         "es": "Peso mexicano",
         "en": "Mexican peso",
@@ -156,7 +156,7 @@
     },
     {
       "codigo": "ARS",
-      "clp": 0.65,
+      "clp": 0.64,
       "moneda": {
         "es": "Peso argentino",
         "en": "Argentine peso",
@@ -165,7 +165,7 @@
     },
     {
       "codigo": "BTC",
-      "clp": 61973917,
+      "clp": 60574005,
       "moneda": {
         "es": "Bitcoin",
         "en": "Bitcoin",
@@ -175,123 +175,123 @@
   ],
   "news": [
     {
-      "fecha": "2026-11-28",
-      "fuente": "IBTimes (Reuters)",
-      "url": "https://www.ibtimes.com.au/oil-prices-brent-weekly-gain-middle-east-attacks-opec-1879508",
+      "fecha": "2026-11-29",
+      "fuente": "Investing.com (Bloomberg)",
+      "url": "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498",
       "tema": {
         "es": "Petróleo",
         "en": "Oil",
         "pt": "Petróleo"
       },
       "titular": {
-        "es": "El Brent anota su primera alza semanal de noviembre antes de la reunión de la OPEP+",
-        "en": "Brent posts its first weekly gain of November ahead of the OPEC+ meeting",
-        "pt": "Brent registra sua primeira alta semanal de novembro antes da reunião da Opep+"
+        "es": "La OPEP+ acuerda en principio mantener sus cuotas sin cambios en el primer trimestre de 2027",
+        "en": "OPEC+ agrees in principle to keep quotas unchanged in the first quarter of 2027",
+        "pt": "Opep+ concorda em princípio manter as cotas inalteradas no primeiro trimestre de 2027"
       },
       "resumen": {
-        "es": "El Brent cerró el viernes en US$ 95,44 por barril (−1,2%), pero subió cerca de 3% en la semana; la OPEP+ se reúne el domingo 29.",
-        "en": "Brent settled on Friday at US$ 95.44 a barrel (−1.2%) but rose about 3% on the week; OPEC+ meets on Sunday the 29th.",
-        "pt": "O Brent fechou a sexta-feira a US$ 95,44 por barril (−1,2%), mas subiu cerca de 3% na semana; a Opep+ se reúne no domingo, dia 29."
+        "es": "Según dos delegados, el acuerdo preliminar se formalizaría el domingo; los futuros del petróleo caen cerca de 20% en noviembre.",
+        "en": "According to two delegates, the preliminary deal was to be formalised on Sunday; oil futures are down nearly 20% in November.",
+        "pt": "Segundo dois delegados, o acordo preliminar seria formalizado no domingo; os futuros de petróleo caem quase 20% em novembro."
+      }
+    },
+    {
+      "fecha": "2026-11-28",
+      "fuente": "Emol",
+      "url": "https://www.emol.com/noticias/Economia/2026/11/28/1218455/origino-acusacion-apple-chile-multa.html",
+      "tema": {
+        "es": "Tecnología",
+        "en": "Technology",
+        "pt": "Tecnologia"
+      },
+      "titular": {
+        "es": "La FNE acusa a Apple de abuso de posición dominante en Chile",
+        "en": "Chile’s competition agency accuses Apple of abusing its dominant position",
+        "pt": "A FNE acusa a Apple de abuso de posição dominante no Chile"
+      },
+      "resumen": {
+        "es": "La Fiscalía Nacional Económica pide una multa de US$ 80 millones por la distribución de apps y los pagos dentro de iOS desde al menos 2019.",
+        "en": "The National Economic Prosecutor’s Office seeks a US$ 80 million fine over app distribution and in-app payments on iOS since at least 2019.",
+        "pt": "A Fiscalía Nacional Económica pede multa de US$ 80 milhões pela distribuição de apps e pagamentos dentro do iOS desde pelo menos 2019."
+      }
+    },
+    {
+      "fecha": "2026-11-28",
+      "fuente": "MundoMarítimo (Alphaliner)",
+      "url": "https://www.mundomaritimo.cl/noticias/flota-global-de-portacontenedores-comercialmente-inactiva-se-mantiene-por-debajo-del-1",
+      "tema": {
+        "es": "Navieras",
+        "en": "Shipping",
+        "pt": "Navegação"
+      },
+      "titular": {
+        "es": "La flota portacontenedores inactiva sigue bajo 1%: la industria opera casi a plena capacidad",
+        "en": "Idle container fleet stays below 1%: the industry runs at near full capacity",
+        "pt": "Frota de porta-contêineres inativa segue abaixo de 1%: setor opera quase em plena capacidade"
+      },
+      "resumen": {
+        "es": "Al 16 de noviembre había 86 naves inactivas (255.738 TEU), 0,7% de una flota de 34,7 millones de TEU.",
+        "en": "As of 16 November there were 86 idle ships (255,738 TEU), 0.7% of a 34.7 million TEU fleet.",
+        "pt": "Em 16 de novembro havia 86 navios inativos (255.738 TEU), 0,7% de uma frota de 34,7 milhões de TEU."
       }
     },
     {
       "fecha": "2026-11-27",
-      "fuente": "INE",
-      "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/11/27/la-tasa-de-desocupaci%C3%B3n-nacional-fue-10-0-en-el-trimestre-agosto-octubre-de-2026",
+      "fuente": "La Tercera",
+      "url": "https://www.latercera.com/pulso/noticia/gobierno-cierra-acuerdo-por-reajuste-del-sector-publico-alza-salarial-cubrira-la-inflacion-a-noviembre-del-2026/",
       "tema": {
-        "es": "Empleo",
-        "en": "Jobs",
-        "pt": "Emprego"
+        "es": "Economía",
+        "en": "Economy",
+        "pt": "Economia"
       },
       "titular": {
-        "es": "El desempleo en Chile llega a 10,0% en el trimestre agosto-octubre",
-        "en": "Chile’s unemployment reaches 10.0% in the August–October quarter",
-        "pt": "Desemprego no Chile chega a 10,0% no trimestre agosto-outubro"
+        "es": "Gobierno cierra un reajuste del sector público de 4,6% nominal con 13 de 16 gremios",
+        "en": "Government agrees a 4.6% nominal public-sector pay rise with 13 of 16 unions",
+        "pt": "Governo fecha reajuste de 4,6% nominal do setor público com 13 de 16 sindicatos"
       },
       "resumen": {
-        "es": "La tasa subió 1,6 puntos en doce meses: la fuerza de trabajo creció 1,3% y los ocupados cayeron 0,4%.",
-        "en": "The rate rose 1.6 points over twelve months: the labour force grew 1.3% and employment fell 0.4%.",
-        "pt": "A taxa subiu 1,6 ponto em doze meses: a força de trabalho cresceu 1,3% e os ocupados caíram 0,4%."
+        "es": "El alza se paga 2,3% en diciembre y 2,3% en septiembre, y supone un IPC de noviembre de 0,3%.",
+        "en": "The rise is paid as 2.3% in December and 2.3% in September, and assumes November CPI of 0.3%.",
+        "pt": "O aumento é pago em 2,3% em dezembro e 2,3% em setembro e supõe IPC de novembro de 0,3%."
       }
     },
     {
       "fecha": "2026-11-27",
       "fuente": "Diario Financiero",
-      "url": "https://www.df.cl/primer-click/el-cobre-se-dispara-y-el-mercado-se-entusiasma-con-un-rally",
+      "url": "https://www.df.cl/senal-df/factor-economico/codelco-sale-al-paso-de-versiones-sobre-el-futuro-de-chuquicamata-y",
       "tema": {
-        "es": "Cobre",
-        "en": "Copper",
-        "pt": "Cobre"
+        "es": "Minería",
+        "en": "Mining",
+        "pt": "Mineração"
       },
       "titular": {
-        "es": "El cobre se dispara por segundo día y el mercado se entusiasma con un rally",
-        "en": "Copper soars for a second day and markets warm to a rally",
-        "pt": "Cobre dispara pelo segundo dia e o mercado se anima com um rali"
+        "es": "Codelco descarta un plan de cierre de Chuquicamata y busca extender su vida útil",
+        "en": "Codelco rules out a Chuquicamata closure plan and seeks to extend its life",
+        "pt": "Codelco descarta plano de fechamento de Chuquicamata e busca estender sua vida útil"
       },
       "resumen": {
-        "es": "El cobre subía cerca de 5% en Shanghái, Londres y Comex, impulsado por el regreso del apetito por riesgo y señales de estímulo en China.",
-        "en": "Copper was up about 5% in Shanghai, London and Comex, driven by returning risk appetite and signs of stimulus in China.",
-        "pt": "O cobre subia cerca de 5% em Xangai, Londres e Comex, impulsionado pela volta do apetite por risco e por sinais de estímulo na China."
+        "es": "Los sindicatos afirman que aún hay material explotable en las fases 38 y 49 del rajo; la Comisión de Minería citará a la mesa de Codelco.",
+        "en": "Unions say there is still mineable material in phases 38 and 49 of the pit; the Mining Committee will summon Codelco’s leadership.",
+        "pt": "Os sindicatos afirmam que ainda há material explorável nas fases 38 e 49 da cava; a Comissão de Mineração convocará a direção da Codelco."
       }
     },
     {
       "fecha": "2026-11-27",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/internacional/el-oro-recupera-terreno-con-un-alza-de-us-3-640-este-27-de-noviembre-esto-impulso-la-recuperacion-del-metal-507248",
+      "fuente": "MundoMarítimo",
+      "url": "https://www.mundomaritimo.cl/noticias/tpa-y-epa-proyectan-ampliar-la-capacidad-del-puerto-de-arica-para-atender-el-comercio-exterior-boliviano",
       "tema": {
-        "es": "Oro",
-        "en": "Gold",
-        "pt": "Ouro"
+        "es": "Puertos",
+        "en": "Ports",
+        "pt": "Portos"
       },
       "titular": {
-        "es": "El oro recupera terreno tras tocar su menor nivel desde agosto de 2025",
-        "en": "Gold regains ground after touching its lowest level since August 2025",
-        "pt": "Ouro recupera terreno após tocar seu menor nível desde agosto de 2025"
+        "es": "Puerto de Arica proyecta ampliar su capacidad para la carga boliviana",
+        "en": "Port of Arica plans to expand capacity for Bolivian cargo",
+        "pt": "Porto de Arica projeta ampliar sua capacidade para a carga boliviana"
       },
       "resumen": {
-        "es": "El oro spot subió 2,1% a US$ 3.640,84 la onza; acumula una caída de más de US$ 1.000 desde su máximo de mayo.",
-        "en": "Spot gold rose 2.1% to US$ 3,640.84 an ounce; it is still down more than US$ 1,000 from its May high.",
-        "pt": "O ouro à vista subiu 2,1%, para US$ 3.640,84 a onça; acumula queda de mais de US$ 1.000 desde a máxima de maio."
-      }
-    },
-    {
-      "fecha": "2026-11-27",
-      "fuente": "Duplos",
-      "url": "https://duplos.cl/negocios/mercado-cambiario-chile-dolar-observado-semana-27-noviembre-2026/287657/2026/11/27/",
-      "tema": {
-        "es": "Dólar",
-        "en": "Dollar",
-        "pt": "Dólar"
-      },
-      "titular": {
-        "es": "El dólar observado retrocede a $1.037,91, pero termina la semana sobre el lunes",
-        "en": "The observed dollar rate eases to CLP 1,037.91 but ends the week above Monday",
-        "pt": "Dólar observado recua para CLP 1.037,91, mas termina a semana acima de segunda-feira"
-      },
-      "resumen": {
-        "es": "El dólar observado del Banco Central bajó desde $1.044,08 el jueves y quedó sobre los $1.017,17 del lunes 23.",
-        "en": "The Central Bank’s observed rate fell from CLP 1,044.08 on Thursday and ended above Monday the 23rd’s CLP 1,017.17.",
-        "pt": "O dólar observado do Banco Central caiu de CLP 1.044,08 na quinta-feira e ficou acima dos CLP 1.017,17 de segunda-feira, dia 23."
-      }
-    },
-    {
-      "fecha": "2026-11-27",
-      "fuente": "Daily Cargo News (Drewry)",
-      "url": "https://www.thedcn.com.au/news/world-container-index-26-november-2026",
-      "tema": {
-        "es": "Fletes",
-        "en": "Freight",
-        "pt": "Fretes"
-      },
-      "titular": {
-        "es": "El flete de contenedores cae por quinta semana consecutiva",
-        "en": "Container freight rates fall for a fifth straight week",
-        "pt": "Frete de contêineres cai pela quinta semana consecutiva"
-      },
-      "resumen": {
-        "es": "El índice WCI de Drewry bajó 3% a US$ 4.032 por contenedor de 40 pies; Shanghái–Nueva York cayó 7% a US$ 7.615.",
-        "en": "Drewry’s WCI fell 3% to US$ 4,032 per 40ft container; Shanghai–New York dropped 7% to US$ 7,615.",
-        "pt": "O índice WCI da Drewry caiu 3%, para US$ 4.032 por contêiner de 40 pés; Xangai–Nova York recuou 7%, para US$ 7.615."
+        "es": "Tras 55 días de paralización del transporte boliviano, el puerto recibió más de 10.000 contenedores y 33 naves; llegarán dos grúas nuevas en el primer trimestre de 2027.",
+        "en": "After a 55-day halt in Bolivian trucking, the port received over 10,000 containers and 33 ships; two new cranes arrive in the first quarter of 2027.",
+        "pt": "Após 55 dias de paralisação do transporte boliviano, o porto recebeu mais de 10.000 contêineres e 33 navios; dois novos guindastes chegam no primeiro trimestre de 2027."
       }
     }
   ],
