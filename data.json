@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "fallback": {
     "dolar": {
-      "valor": 1037.91,
-      "fecha": "2026-11-27"
+      "valor": 1033.62,
+      "fecha": "2026-11-30"
     },
     "euro": {
       "valor": 1146.84,
       "fecha": "2026-11-26"
     },
     "uf": {
-      "valor": 41433.0,
-      "fecha": "2026-11-29"
+      "valor": 41439.89,
+      "fecha": "2026-11-30"
     },
     "utm": {
       "valor": 72440,
@@ -45,9 +45,9 @@
         "en": "Brent crude",
         "pt": "Petróleo Brent"
       },
-      "valor": 95.44,
-      "fecha": "2026-11-27",
-      "fuente": "Reuters (Hawaii Tribune-Herald), ICE"
+      "valor": 96.37,
+      "fecha": "2026-11-30",
+      "fuente": "Grafa (Reuters), ICE"
     },
     {
       "nombre": {
@@ -55,9 +55,9 @@
         "en": "WTI crude",
         "pt": "Petróleo WTI"
       },
-      "valor": 83.08,
-      "fecha": "2026-11-27",
-      "fuente": "Reuters (Hawaii Tribune-Herald), NYMEX"
+      "valor": 83.9,
+      "fecha": "2026-11-30",
+      "fuente": "Grafa (Reuters), NYMEX"
     },
     {
       "nombre": {
@@ -65,9 +65,9 @@
         "en": "Gold",
         "pt": "Ouro"
       },
-      "valor": 3653.43,
-      "fecha": "2026-11-27",
-      "fuente": "FinanceFeeds (Jiji Press)"
+      "valor": 3673.99,
+      "fecha": "2026-11-30",
+      "fuente": "FinanceFeeds (Reuters)"
     },
     {
       "nombre": {
@@ -75,8 +75,8 @@
         "en": "Lithium carbonate (per tonne)",
         "pt": "Carbonato de lítio (por tonelada)"
       },
-      "valor": 12679,
-      "fecha": "2026-11-28",
+      "valor": 12811,
+      "fecha": "2026-11-30",
       "fuente": "Metalcharts, futuros de Guangzhou (GFEX)"
     },
     {
@@ -93,7 +93,7 @@
   "fx": [
     {
       "codigo": "EUR",
-      "clp": 1127.51,
+      "clp": 1127.4,
       "moneda": {
         "es": "Euro",
         "en": "Euro",
@@ -102,7 +102,7 @@
     },
     {
       "codigo": "GBP",
-      "clp": 1349.94,
+      "clp": 1350.54,
       "moneda": {
         "es": "Libra esterlina",
         "en": "British pound",
@@ -111,7 +111,7 @@
     },
     {
       "codigo": "BRL",
-      "clp": 185.46,
+      "clp": 185.1,
       "moneda": {
         "es": "Real brasileño",
         "en": "Brazilian real",
@@ -120,7 +120,7 @@
     },
     {
       "codigo": "CNY",
-      "clp": 154.86,
+      "clp": 155.38,
       "moneda": {
         "es": "Yuan chino",
         "en": "Chinese yuan",
@@ -138,7 +138,7 @@
     },
     {
       "codigo": "MXN",
-      "clp": 52.43,
+      "clp": 52.47,
       "moneda": {
         "es": "Peso mexicano",
         "en": "Mexican peso",
@@ -147,7 +147,7 @@
     },
     {
       "codigo": "JPY",
-      "clp": 6.46,
+      "clp": 6.47,
       "moneda": {
         "es": "Yen japonés",
         "en": "Japanese yen",
@@ -165,7 +165,7 @@
     },
     {
       "codigo": "BTC",
-      "clp": 60574005,
+      "clp": 61946914,
       "moneda": {
         "es": "Bitcoin",
         "en": "Bitcoin",
@@ -175,23 +175,23 @@
   ],
   "news": [
     {
-      "fecha": "2026-11-29",
-      "fuente": "Investing.com (Bloomberg)",
-      "url": "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498",
+      "fecha": "2026-11-30",
+      "fuente": "FinanceFeeds (Reuters)",
+      "url": "https://financefeeds.com/brent-crude-oil-price-96-20-monday-opec-plus-defers-2027-quotas-to-june-bull-93-85-bear-89-87/",
       "tema": {
         "es": "Petróleo",
         "en": "Oil",
         "pt": "Petróleo"
       },
       "titular": {
-        "es": "La OPEP+ acuerda en principio mantener sus cuotas sin cambios en el primer trimestre de 2027",
-        "en": "OPEC+ agrees in principle to keep quotas unchanged in the first quarter of 2027",
-        "pt": "Opep+ concorda em princípio manter as cotas inalteradas no primeiro trimestre de 2027"
+        "es": "La OPEP+ mantiene su producción en el primer trimestre de 2027 y posterga las cuotas del año hasta junio",
+        "en": "OPEC+ holds output steady in the first quarter of 2027 and defers the year's quotas to June",
+        "pt": "Opep+ mantém a produção no primeiro trimestre de 2027 e adia as cotas do ano para junho"
       },
       "resumen": {
-        "es": "Según dos delegados, el acuerdo preliminar se formalizaría el domingo; los futuros del petróleo caen cerca de 20% en noviembre.",
-        "en": "According to two delegates, the preliminary deal was to be formalised on Sunday; oil futures are down nearly 20% in November.",
-        "pt": "Segundo dois delegados, o acordo preliminar seria formalizado no domingo; os futuros de petróleo caem quase 20% em novembro."
+        "es": "El Brent sube a US$ 96,20 el lunes, pero el crudo cierra noviembre con una caída cercana a 20%; la decisión de cuotas queda para el 6 de junio de 2027.",
+        "en": "Brent rises to US$ 96.20 on Monday, but crude ends November down nearly 20%; the quota decision is set for 6 June 2027.",
+        "pt": "O Brent sobe para US$ 96,20 na segunda-feira, mas o petróleo fecha novembro com queda de quase 20%; a decisão sobre cotas fica para 6 de junho de 2027."
       }
     },
     {
