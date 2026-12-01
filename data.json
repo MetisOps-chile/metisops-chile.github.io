@@ -1,21 +1,21 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "fallback": {
     "dolar": {
       "valor": 1033.62,
       "fecha": "2026-11-30"
     },
     "euro": {
-      "valor": 1146.84,
-      "fecha": "2026-11-26"
+      "valor": 1126.9,
+      "fecha": "2026-12-01"
     },
     "uf": {
-      "valor": 41439.89,
-      "fecha": "2026-11-30"
+      "valor": 41446.78,
+      "fecha": "2026-12-01"
     },
     "utm": {
-      "valor": 72440,
-      "fecha": "2026-11-01"
+      "valor": 72802,
+      "fecha": "2026-12-01"
     },
     "ipc": {
       "valor": 0.5,
@@ -26,8 +26,8 @@
       "fecha": "2026-10-27"
     },
     "libra_cobre": {
-      "valor": 5.58,
-      "fecha": "2026-11-27"
+      "valor": 5.52,
+      "fecha": "2026-11-30"
     },
     "imacec": {
       "valor": 0.2,
@@ -45,9 +45,9 @@
         "en": "Brent crude",
         "pt": "Petróleo Brent"
       },
-      "valor": 96.37,
-      "fecha": "2026-11-30",
-      "fuente": "Grafa (Reuters), ICE"
+      "valor": 92.15,
+      "fecha": "2026-12-01",
+      "fuente": "Trading Economics, ICE"
     },
     {
       "nombre": {
@@ -55,9 +55,9 @@
         "en": "WTI crude",
         "pt": "Petróleo WTI"
       },
-      "valor": 83.9,
-      "fecha": "2026-11-30",
-      "fuente": "Grafa (Reuters), NYMEX"
+      "valor": 83.72,
+      "fecha": "2026-12-01",
+      "fuente": "Trading Economics, NYMEX"
     },
     {
       "nombre": {
@@ -65,9 +65,9 @@
         "en": "Gold",
         "pt": "Ouro"
       },
-      "valor": 3673.99,
-      "fecha": "2026-11-30",
-      "fuente": "FinanceFeeds (Reuters)"
+      "valor": 3649.7,
+      "fecha": "2026-12-01",
+      "fuente": "Trading Economics"
     },
     {
       "nombre": {
@@ -75,9 +75,9 @@
         "en": "Lithium carbonate (per tonne)",
         "pt": "Carbonato de lítio (por tonelada)"
       },
-      "valor": 12811,
-      "fecha": "2026-11-30",
-      "fuente": "Metalcharts, futuros de Guangzhou (GFEX)"
+      "valor": 12845,
+      "fecha": "2026-12-01",
+      "fuente": "SMM (metal.com), carbonato grado batería"
     },
     {
       "nombre": {
@@ -93,7 +93,7 @@
   "fx": [
     {
       "codigo": "EUR",
-      "clp": 1127.4,
+      "clp": 1126.9,
       "moneda": {
         "es": "Euro",
         "en": "Euro",
@@ -102,7 +102,7 @@
     },
     {
       "codigo": "GBP",
-      "clp": 1350.54,
+      "clp": 1349.89,
       "moneda": {
         "es": "Libra esterlina",
         "en": "British pound",
@@ -111,7 +111,7 @@
     },
     {
       "codigo": "BRL",
-      "clp": 185.1,
+      "clp": 185.35,
       "moneda": {
         "es": "Real brasileño",
         "en": "Brazilian real",
@@ -120,7 +120,7 @@
     },
     {
       "codigo": "CNY",
-      "clp": 155.38,
+      "clp": 154.82,
       "moneda": {
         "es": "Yuan chino",
         "en": "Chinese yuan",
@@ -129,7 +129,7 @@
     },
     {
       "codigo": "PEN",
-      "clp": 296.64,
+      "clp": 295.45,
       "moneda": {
         "es": "Sol peruano",
         "en": "Peruvian sol",
@@ -138,7 +138,7 @@
     },
     {
       "codigo": "MXN",
-      "clp": 52.47,
+      "clp": 52.65,
       "moneda": {
         "es": "Peso mexicano",
         "en": "Mexican peso",
@@ -147,7 +147,7 @@
     },
     {
       "codigo": "JPY",
-      "clp": 6.47,
+      "clp": 6.46,
       "moneda": {
         "es": "Yen japonés",
         "en": "Japanese yen",
@@ -165,7 +165,7 @@
     },
     {
       "codigo": "BTC",
-      "clp": 61946914,
+      "clp": 71200562,
       "moneda": {
         "es": "Bitcoin",
         "en": "Bitcoin",
@@ -175,123 +175,123 @@
   ],
   "news": [
     {
-      "fecha": "2026-11-30",
-      "fuente": "FinanceFeeds (Reuters)",
-      "url": "https://financefeeds.com/brent-crude-oil-price-96-20-monday-opec-plus-defers-2027-quotas-to-june-bull-93-85-bear-89-87/",
-      "tema": {
-        "es": "Petróleo",
-        "en": "Oil",
-        "pt": "Petróleo"
-      },
-      "titular": {
-        "es": "La OPEP+ mantiene su producción en el primer trimestre de 2027 y posterga las cuotas del año hasta junio",
-        "en": "OPEC+ holds output steady in the first quarter of 2027 and defers the year's quotas to June",
-        "pt": "Opep+ mantém a produção no primeiro trimestre de 2027 e adia as cotas do ano para junho"
-      },
-      "resumen": {
-        "es": "El Brent sube a US$ 96,20 el lunes, pero el crudo cierra noviembre con una caída cercana a 20%; la decisión de cuotas queda para el 6 de junio de 2027.",
-        "en": "Brent rises to US$ 96.20 on Monday, but crude ends November down nearly 20%; the quota decision is set for 6 June 2027.",
-        "pt": "O Brent sobe para US$ 96,20 na segunda-feira, mas o petróleo fecha novembro com queda de quase 20%; a decisão sobre cotas fica para 6 de junho de 2027."
-      }
-    },
-    {
-      "fecha": "2026-11-28",
-      "fuente": "Emol",
-      "url": "https://www.emol.com/noticias/Economia/2026/11/28/1218455/origino-acusacion-apple-chile-multa.html",
-      "tema": {
-        "es": "Tecnología",
-        "en": "Technology",
-        "pt": "Tecnologia"
-      },
-      "titular": {
-        "es": "La FNE acusa a Apple de abuso de posición dominante en Chile",
-        "en": "Chile’s competition agency accuses Apple of abusing its dominant position",
-        "pt": "A FNE acusa a Apple de abuso de posição dominante no Chile"
-      },
-      "resumen": {
-        "es": "La Fiscalía Nacional Económica pide una multa de US$ 80 millones por la distribución de apps y los pagos dentro de iOS desde al menos 2019.",
-        "en": "The National Economic Prosecutor’s Office seeks a US$ 80 million fine over app distribution and in-app payments on iOS since at least 2019.",
-        "pt": "A Fiscalía Nacional Económica pede multa de US$ 80 milhões pela distribuição de apps e pagamentos dentro do iOS desde pelo menos 2019."
-      }
-    },
-    {
-      "fecha": "2026-11-28",
-      "fuente": "MundoMarítimo (Alphaliner)",
-      "url": "https://www.mundomaritimo.cl/noticias/flota-global-de-portacontenedores-comercialmente-inactiva-se-mantiene-por-debajo-del-1",
+      "fecha": "2026-12-01",
+      "fuente": "PortalPortuario",
+      "url": "https://portalportuario.cl/yang-ming-encargara-seis-buques-de-la-clase-de-24-000-teu",
       "tema": {
         "es": "Navieras",
         "en": "Shipping",
         "pt": "Navegação"
       },
       "titular": {
-        "es": "La flota portacontenedores inactiva sigue bajo 1%: la industria opera casi a plena capacidad",
-        "en": "Idle container fleet stays below 1%: the industry runs at near full capacity",
-        "pt": "Frota de porta-contêineres inativa segue abaixo de 1%: setor opera quase em plena capacidade"
+        "es": "Yang Ming encargará seis portacontenedores de 24.000 TEU",
+        "en": "Yang Ming to order six 24,000 TEU container ships",
+        "pt": "Yang Ming encomendará seis porta-contêineres de 24.000 TEU"
       },
       "resumen": {
-        "es": "Al 16 de noviembre había 86 naves inactivas (255.738 TEU), 0,7% de una flota de 34,7 millones de TEU.",
-        "en": "As of 16 November there were 86 idle ships (255,738 TEU), 0.7% of a 34.7 million TEU fleet.",
-        "pt": "Em 16 de novembro havia 86 navios inativos (255.738 TEU), 0,7% de uma frota de 34,7 milhões de TEU."
+        "es": "El directorio de la naviera aprobó encargar seis buques de 24.000 TEU cada uno, con propulsión dual a GNL.",
+        "en": "The carrier’s board approved ordering six ships of 24,000 TEU each, with dual-fuel LNG propulsion.",
+        "pt": "O conselho da armadora aprovou a encomenda de seis navios de 24.000 TEU cada, com propulsão dual a GNL."
       }
     },
     {
-      "fecha": "2026-11-27",
-      "fuente": "La Tercera",
-      "url": "https://www.latercera.com/pulso/noticia/gobierno-cierra-acuerdo-por-reajuste-del-sector-publico-alza-salarial-cubrira-la-inflacion-a-noviembre-del-2026/",
+      "fecha": "2026-11-30",
+      "fuente": "BioBioChile (Bloomberg)",
+      "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/30/cobre-bajo-presion-el-sueldo-de-chile-anota-su-peor-caida-mensual-desde-2011.shtml",
       "tema": {
-        "es": "Economía",
-        "en": "Economy",
-        "pt": "Economia"
+        "es": "Cobre",
+        "en": "Copper",
+        "pt": "Cobre"
       },
       "titular": {
-        "es": "Gobierno cierra un reajuste del sector público de 4,6% nominal con 13 de 16 gremios",
-        "en": "Government agrees a 4.6% nominal public-sector pay rise with 13 of 16 unions",
-        "pt": "Governo fecha reajuste de 4,6% nominal do setor público com 13 de 16 sindicatos"
+        "es": "El cobre anota su peor caída mensual desde 2011",
+        "en": "Copper posts its worst monthly drop since 2011",
+        "pt": "O cobre registra sua pior queda mensal desde 2011"
       },
       "resumen": {
-        "es": "El alza se paga 2,3% en diciembre y 2,3% en septiembre, y supone un IPC de noviembre de 0,3%.",
-        "en": "The rise is paid as 2.3% in December and 2.3% in September, and assumes November CPI of 0.3%.",
-        "pt": "O aumento é pago em 2,3% em dezembro e 2,3% em setembro e supõe IPC de novembro de 0,3%."
+        "es": "El metal retrocedió 14% en noviembre, mientras el dólar en Chile pasó de $977 a $1.043 en el mismo lapso.",
+        "en": "The metal fell 14% in November, while the dollar in Chile rose from CLP 977 to CLP 1,043 over the same period.",
+        "pt": "O metal recuou 14% em novembro, enquanto o dólar no Chile passou de CLP 977 para CLP 1.043 no mesmo período."
       }
     },
     {
-      "fecha": "2026-11-27",
-      "fuente": "Diario Financiero",
-      "url": "https://www.df.cl/senal-df/factor-economico/codelco-sale-al-paso-de-versiones-sobre-el-futuro-de-chuquicamata-y",
+      "fecha": "2026-11-30",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/30/la-nube-que-cuelga-sobre-la-economia-de-chile-mas-de-un-millon-de-desempleados-y-actividad-a-la-baja.shtml",
       "tema": {
-        "es": "Minería",
-        "en": "Mining",
-        "pt": "Mineração"
+        "es": "Empleo",
+        "en": "Jobs",
+        "pt": "Emprego"
       },
       "titular": {
-        "es": "Codelco descarta un plan de cierre de Chuquicamata y busca extender su vida útil",
-        "en": "Codelco rules out a Chuquicamata closure plan and seeks to extend its life",
-        "pt": "Codelco descarta plano de fechamento de Chuquicamata e busca estender sua vida útil"
+        "es": "El desempleo llega a 10% y supera el millón de personas",
+        "en": "Unemployment reaches 10% and tops one million people",
+        "pt": "O desemprego chega a 10% e passa de um milhão de pessoas"
       },
       "resumen": {
-        "es": "Los sindicatos afirman que aún hay material explotable en las fases 38 y 49 del rajo; la Comisión de Minería citará a la mesa de Codelco.",
-        "en": "Unions say there is still mineable material in phases 38 and 49 of the pit; the Mining Committee will summon Codelco’s leadership.",
-        "pt": "Os sindicatos afirmam que ainda há material explorável nas fases 38 e 49 da cava; a Comissão de Mineração convocará a direção da Codelco."
+        "es": "En el trimestre agosto-octubre hubo 1.036.291 desocupados y el empleo formal cayó en 101 mil puestos.",
+        "en": "In the August–October quarter there were 1,036,291 unemployed and formal employment fell by 101,000 jobs.",
+        "pt": "No trimestre agosto-outubro havia 1.036.291 desocupados e o emprego formal caiu 101 mil postos."
       }
     },
     {
-      "fecha": "2026-11-27",
-      "fuente": "MundoMarítimo",
-      "url": "https://www.mundomaritimo.cl/noticias/tpa-y-epa-proyectan-ampliar-la-capacidad-del-puerto-de-arica-para-atender-el-comercio-exterior-boliviano",
+      "fecha": "2026-11-30",
+      "fuente": "Cooperativa (INE)",
+      "url": "https://www.cooperativa.cl/noticias/economia/crecimiento/octubre-en-rojo-cayeron-la-actividad-del-comercio-y-la-produccion/2026-11-30/091310.html",
       "tema": {
-        "es": "Puertos",
-        "en": "Ports",
-        "pt": "Portos"
+        "es": "Industria",
+        "en": "Industry",
+        "pt": "Indústria"
       },
       "titular": {
-        "es": "Puerto de Arica proyecta ampliar su capacidad para la carga boliviana",
-        "en": "Port of Arica plans to expand capacity for Bolivian cargo",
-        "pt": "Porto de Arica projeta ampliar sua capacidade para a carga boliviana"
+        "es": "INE: caen la producción industrial y el comercio en octubre",
+        "en": "INE: industrial output and retail activity fall in October",
+        "pt": "INE: produção industrial e comércio caem em outubro"
       },
       "resumen": {
-        "es": "Tras 55 días de paralización del transporte boliviano, el puerto recibió más de 10.000 contenedores y 33 naves; llegarán dos grúas nuevas en el primer trimestre de 2027.",
-        "en": "After a 55-day halt in Bolivian trucking, the port received over 10,000 containers and 33 ships; two new cranes arrive in the first quarter of 2027.",
-        "pt": "Após 55 dias de paralisação do transporte boliviano, o porto recebeu mais de 10.000 contêineres e 33 navios; dois novos guindastes chegam no primeiro trimestre de 2027."
+        "es": "La producción industrial cayó 3,3% anual (minería -5,9%, manufactura -2,1%) y la actividad del comercio bajó 1,7%.",
+        "en": "Industrial output fell 3.3% year on year (mining -5.9%, manufacturing -2.1%) and retail activity dropped 1.7%.",
+        "pt": "A produção industrial caiu 3,3% na comparação anual (mineração -5,9%, manufatura -2,1%) e a atividade do comércio recuou 1,7%."
+      }
+    },
+    {
+      "fecha": "2026-11-29",
+      "fuente": "Emol",
+      "url": "https://www.emol.com/noticias/Nacional/2026/11/29/1218520/gobernador-mendoza-puertos-valparaiso-exportaciones.html",
+      "tema": {
+        "es": "Logística",
+        "en": "Logistics",
+        "pt": "Logística"
+      },
+      "titular": {
+        "es": "Mendoza apunta a los puertos de Valparaíso para exportar cobre argentino",
+        "en": "Mendoza eyes Valparaíso ports to export Argentine copper",
+        "pt": "Mendoza mira os portos de Valparaíso para exportar cobre argentino"
+      },
+      "resumen": {
+        "es": "El gobernador estima 5,5 a 6 horas de viaje en condiciones normales, frente a 10 a 12 horas con la congestión tras 35 días de paso cerrado.",
+        "en": "The governor estimates a 5.5 to 6-hour trip in normal conditions, versus 10 to 12 hours with congestion after a 35-day border closure.",
+        "pt": "O governador estima 5,5 a 6 horas de viagem em condições normais, contra 10 a 12 horas com o congestionamento após 35 dias de passagem fechada."
+      }
+    },
+    {
+      "fecha": "2026-11-29",
+      "fuente": "Emol",
+      "url": "https://www.emol.com/noticias/Economia/2026/11/29/1218531/semana-clave-nvidia-congreso-conferencia.html",
+      "tema": {
+        "es": "Tecnología",
+        "en": "Technology",
+        "pt": "Tecnologia"
+      },
+      "titular": {
+        "es": "Semana clave para Nvidia: Jensen Huang comparece ante el Congreso de EE.UU.",
+        "en": "Key week for Nvidia: Jensen Huang testifies before the US Congress",
+        "pt": "Semana decisiva para a Nvidia: Jensen Huang depõe no Congresso dos EUA"
+      },
+      "resumen": {
+        "es": "Los comités investigan un presunto desvío de chips de IA a China; la acción cerró en US$ 150,49 tras subir más de 30%.",
+        "en": "Committees are probing alleged diversion of AI chips to China; the stock closed at US$ 150.49 after rising more than 30%.",
+        "pt": "Os comitês investigam um suposto desvio de chips de IA para a China; a ação fechou a US$ 150,49 após subir mais de 30%."
       }
     }
   ],
