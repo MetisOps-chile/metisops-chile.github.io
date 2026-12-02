@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "fallback": {
     "dolar": {
-      "valor": 1033.62,
-      "fecha": "2026-11-30"
+      "valor": 1031.93,
+      "fecha": "2026-12-02"
     },
     "euro": {
-      "valor": 1126.9,
-      "fecha": "2026-12-01"
+      "valor": 1117.13,
+      "fecha": "2026-12-02"
     },
     "uf": {
-      "valor": 41446.78,
-      "fecha": "2026-12-01"
+      "valor": 41453.67,
+      "fecha": "2026-12-02"
     },
     "utm": {
       "valor": 72802,
@@ -26,12 +26,12 @@
       "fecha": "2026-10-27"
     },
     "libra_cobre": {
-      "valor": 5.52,
-      "fecha": "2026-11-30"
+      "valor": 5.58,
+      "fecha": "2026-12-01"
     },
     "imacec": {
-      "valor": 0.2,
-      "fecha": "2026-09-01"
+      "valor": -1.7,
+      "fecha": "2026-10-01"
     },
     "tasa_desempleo": {
       "valor": 10.0,
@@ -45,9 +45,9 @@
         "en": "Brent crude",
         "pt": "Petróleo Brent"
       },
-      "valor": 92.15,
-      "fecha": "2026-12-01",
-      "fuente": "Trading Economics, ICE"
+      "valor": 95.04,
+      "fecha": "2026-12-02",
+      "fuente": "Angel One, ICE"
     },
     {
       "nombre": {
@@ -55,9 +55,9 @@
         "en": "WTI crude",
         "pt": "Petróleo WTI"
       },
-      "valor": 83.72,
-      "fecha": "2026-12-01",
-      "fuente": "Trading Economics, NYMEX"
+      "valor": 86.65,
+      "fecha": "2026-12-02",
+      "fuente": "Angel One, NYMEX"
     },
     {
       "nombre": {
@@ -65,9 +65,9 @@
         "en": "Gold",
         "pt": "Ouro"
       },
-      "valor": 3649.7,
-      "fecha": "2026-12-01",
-      "fuente": "Trading Economics"
+      "valor": 3623.6,
+      "fecha": "2026-12-02",
+      "fuente": "Kitco"
     },
     {
       "nombre": {
@@ -75,9 +75,9 @@
         "en": "Lithium carbonate (per tonne)",
         "pt": "Carbonato de lítio (por tonelada)"
       },
-      "valor": 12845,
-      "fecha": "2026-12-01",
-      "fuente": "SMM (metal.com), carbonato grado batería"
+      "valor": 12825,
+      "fecha": "2026-12-02",
+      "fuente": "GFEX vía forexsrovnavac.cz"
     },
     {
       "nombre": {
@@ -93,7 +93,7 @@
   "fx": [
     {
       "codigo": "EUR",
-      "clp": 1126.9,
+      "clp": 1117.13,
       "moneda": {
         "es": "Euro",
         "en": "Euro",
@@ -102,7 +102,7 @@
     },
     {
       "codigo": "GBP",
-      "clp": 1349.89,
+      "clp": 1338.88,
       "moneda": {
         "es": "Libra esterlina",
         "en": "British pound",
@@ -111,7 +111,7 @@
     },
     {
       "codigo": "BRL",
-      "clp": 185.35,
+      "clp": 183.66,
       "moneda": {
         "es": "Real brasileño",
         "en": "Brazilian real",
@@ -120,7 +120,7 @@
     },
     {
       "codigo": "CNY",
-      "clp": 154.82,
+      "clp": 154.4,
       "moneda": {
         "es": "Yuan chino",
         "en": "Chinese yuan",
@@ -129,7 +129,7 @@
     },
     {
       "codigo": "PEN",
-      "clp": 295.45,
+      "clp": 294.92,
       "moneda": {
         "es": "Sol peruano",
         "en": "Peruvian sol",
@@ -138,7 +138,7 @@
     },
     {
       "codigo": "MXN",
-      "clp": 52.65,
+      "clp": 52.3,
       "moneda": {
         "es": "Peso mexicano",
         "en": "Mexican peso",
@@ -147,7 +147,7 @@
     },
     {
       "codigo": "JPY",
-      "clp": 6.46,
+      "clp": 6.38,
       "moneda": {
         "es": "Yen japonés",
         "en": "Japanese yen",
@@ -165,7 +165,7 @@
     },
     {
       "codigo": "BTC",
-      "clp": 71200562,
+      "clp": 61835309,
       "moneda": {
         "es": "Bitcoin",
         "en": "Bitcoin",
@@ -174,6 +174,66 @@
     }
   ],
   "news": [
+    {
+      "fecha": "2026-12-02",
+      "fuente": "Angel One",
+      "url": "https://www.angelone.in/news/commodities/crude-oil-prices-steady-after-5-rally-as-tanker-attacks-raise-gulf-supply-concerns-december-2-2026",
+      "tema": {
+        "es": "Petróleo",
+        "en": "Oil",
+        "pt": "Petróleo"
+      },
+      "titular": {
+        "es": "El petróleo se mantiene alto tras ataques a petroleros en Ormuz",
+        "en": "Oil holds gains after tanker attacks near Hormuz",
+        "pt": "Petróleo se mantém em alta após ataques a petroleiros em Ormuz"
+      },
+      "resumen": {
+        "es": "Tras subir más de 4,8% el martes, el Brent avanzó 0,3% a US$ 95,04 por barril y el WTI a US$ 86,65.",
+        "en": "After rising more than 4.8% on Tuesday, Brent gained 0.3% to US$ 95.04 a barrel and WTI to US$ 86.65.",
+        "pt": "Depois de subir mais de 4,8% na terça-feira, o Brent avançou 0,3%, para US$ 95,04 por barril, e o WTI, para US$ 86,65."
+      }
+    },
+    {
+      "fecha": "2026-12-02",
+      "fuente": "Diario Financiero",
+      "url": "https://www.df.cl/economia-y-politica/macro/un-decepcionante-octubre-ratifica-un-2026-sin-crecimiento-y-suma-riesgos",
+      "tema": {
+        "es": "Actividad",
+        "en": "Activity",
+        "pt": "Atividade"
+      },
+      "titular": {
+        "es": "El Imacec cae 1,7% en octubre y suma cuatro meses en rojo",
+        "en": "Imacec falls 1.7% in October, fourth straight monthly decline",
+        "pt": "Imacec cai 1,7% em outubro e soma quatro meses no vermelho"
+      },
+      "resumen": {
+        "es": "La minería retrocedió 7,2% anual por menores leyes del mineral y el Imacec no minero cayó 1%.",
+        "en": "Mining fell 7.2% year on year due to lower ore grades, and non-mining Imacec dropped 1%.",
+        "pt": "A mineração recuou 7,2% na comparação anual por teores de minério mais baixos, e o Imacec não minerador caiu 1%."
+      }
+    },
+    {
+      "fecha": "2026-12-01",
+      "fuente": "Revista Logistec",
+      "url": "https://www.revistalogistec.com/index.php/2026/12/01/puerto-san-antonio-transfiere-cerca-de-20-millones-de-toneladas-de-enero-a-octubre/",
+      "tema": {
+        "es": "Puertos",
+        "en": "Ports",
+        "pt": "Portos"
+      },
+      "titular": {
+        "es": "Puerto San Antonio transfiere cerca de 20 millones de toneladas a octubre",
+        "en": "Port of San Antonio handles nearly 20 million tonnes through October",
+        "pt": "Porto de San Antonio movimenta quase 20 milhões de toneladas até outubro"
+      },
+      "resumen": {
+        "es": "Entre enero y octubre movilizó 19,9 millones de toneladas (+2,1%) y 1.695.811 TEU (+1,1%).",
+        "en": "From January to October it handled 19.9 million tonnes (+2.1%) and 1,695,811 TEU (+1.1%).",
+        "pt": "De janeiro a outubro movimentou 19,9 milhões de toneladas (+2,1%) e 1.695.811 TEU (+1,1%)."
+      }
+    },
     {
       "fecha": "2026-12-01",
       "fuente": "PortalPortuario",
@@ -232,66 +292,6 @@
         "es": "En el trimestre agosto-octubre hubo 1.036.291 desocupados y el empleo formal cayó en 101 mil puestos.",
         "en": "In the August–October quarter there were 1,036,291 unemployed and formal employment fell by 101,000 jobs.",
         "pt": "No trimestre agosto-outubro havia 1.036.291 desocupados e o emprego formal caiu 101 mil postos."
-      }
-    },
-    {
-      "fecha": "2026-11-30",
-      "fuente": "Cooperativa (INE)",
-      "url": "https://www.cooperativa.cl/noticias/economia/crecimiento/octubre-en-rojo-cayeron-la-actividad-del-comercio-y-la-produccion/2026-11-30/091310.html",
-      "tema": {
-        "es": "Industria",
-        "en": "Industry",
-        "pt": "Indústria"
-      },
-      "titular": {
-        "es": "INE: caen la producción industrial y el comercio en octubre",
-        "en": "INE: industrial output and retail activity fall in October",
-        "pt": "INE: produção industrial e comércio caem em outubro"
-      },
-      "resumen": {
-        "es": "La producción industrial cayó 3,3% anual (minería -5,9%, manufactura -2,1%) y la actividad del comercio bajó 1,7%.",
-        "en": "Industrial output fell 3.3% year on year (mining -5.9%, manufacturing -2.1%) and retail activity dropped 1.7%.",
-        "pt": "A produção industrial caiu 3,3% na comparação anual (mineração -5,9%, manufatura -2,1%) e a atividade do comércio recuou 1,7%."
-      }
-    },
-    {
-      "fecha": "2026-11-29",
-      "fuente": "Emol",
-      "url": "https://www.emol.com/noticias/Nacional/2026/11/29/1218520/gobernador-mendoza-puertos-valparaiso-exportaciones.html",
-      "tema": {
-        "es": "Logística",
-        "en": "Logistics",
-        "pt": "Logística"
-      },
-      "titular": {
-        "es": "Mendoza apunta a los puertos de Valparaíso para exportar cobre argentino",
-        "en": "Mendoza eyes Valparaíso ports to export Argentine copper",
-        "pt": "Mendoza mira os portos de Valparaíso para exportar cobre argentino"
-      },
-      "resumen": {
-        "es": "El gobernador estima 5,5 a 6 horas de viaje en condiciones normales, frente a 10 a 12 horas con la congestión tras 35 días de paso cerrado.",
-        "en": "The governor estimates a 5.5 to 6-hour trip in normal conditions, versus 10 to 12 hours with congestion after a 35-day border closure.",
-        "pt": "O governador estima 5,5 a 6 horas de viagem em condições normais, contra 10 a 12 horas com o congestionamento após 35 dias de passagem fechada."
-      }
-    },
-    {
-      "fecha": "2026-11-29",
-      "fuente": "Emol",
-      "url": "https://www.emol.com/noticias/Economia/2026/11/29/1218531/semana-clave-nvidia-congreso-conferencia.html",
-      "tema": {
-        "es": "Tecnología",
-        "en": "Technology",
-        "pt": "Tecnologia"
-      },
-      "titular": {
-        "es": "Semana clave para Nvidia: Jensen Huang comparece ante el Congreso de EE.UU.",
-        "en": "Key week for Nvidia: Jensen Huang testifies before the US Congress",
-        "pt": "Semana decisiva para a Nvidia: Jensen Huang depõe no Congresso dos EUA"
-      },
-      "resumen": {
-        "es": "Los comités investigan un presunto desvío de chips de IA a China; la acción cerró en US$ 150,49 tras subir más de 30%.",
-        "en": "Committees are probing alleged diversion of AI chips to China; the stock closed at US$ 150.49 after rising more than 30%.",
-        "pt": "Os comitês investigam um suposto desvio de chips de IA para a China; a ação fechou a US$ 150,49 após subir mais de 30%."
       }
     }
   ],
