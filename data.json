@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "fallback": {
     "dolar": {
-      "valor": 1031.93,
-      "fecha": "2026-12-02"
+      "valor": 1024.61,
+      "fecha": "2026-12-03"
     },
     "euro": {
-      "valor": 1117.13,
-      "fecha": "2026-12-02"
+      "valor": 1110.57,
+      "fecha": "2026-12-03"
     },
     "uf": {
-      "valor": 41453.67,
-      "fecha": "2026-12-02"
+      "valor": 41460.56,
+      "fecha": "2026-12-03"
     },
     "utm": {
       "valor": 72802,
@@ -27,7 +27,7 @@
     },
     "libra_cobre": {
       "valor": 5.58,
-      "fecha": "2026-12-01"
+      "fecha": "2026-12-02"
     },
     "imacec": {
       "valor": -1.7,
@@ -45,9 +45,9 @@
         "en": "Brent crude",
         "pt": "Petróleo Brent"
       },
-      "valor": 95.04,
+      "valor": 95.33,
       "fecha": "2026-12-02",
-      "fuente": "Angel One, ICE"
+      "fuente": "Kitco, ICE"
     },
     {
       "nombre": {
@@ -55,9 +55,9 @@
         "en": "WTI crude",
         "pt": "Petróleo WTI"
       },
-      "valor": 86.65,
+      "valor": 86.99,
       "fecha": "2026-12-02",
-      "fuente": "Angel One, NYMEX"
+      "fuente": "Kitco, NYMEX"
     },
     {
       "nombre": {
@@ -65,7 +65,7 @@
         "en": "Gold",
         "pt": "Ouro"
       },
-      "valor": 3623.6,
+      "valor": 3659.7,
       "fecha": "2026-12-02",
       "fuente": "Kitco"
     },
@@ -75,9 +75,9 @@
         "en": "Lithium carbonate (per tonne)",
         "pt": "Carbonato de lítio (por tonelada)"
       },
-      "valor": 12825,
+      "valor": 13028,
       "fecha": "2026-12-02",
-      "fuente": "GFEX vía forexsrovnavac.cz"
+      "fuente": "GFEX vía metalcharts.org"
     },
     {
       "nombre": {
@@ -93,7 +93,7 @@
   "fx": [
     {
       "codigo": "EUR",
-      "clp": 1117.13,
+      "clp": 1110.57,
       "moneda": {
         "es": "Euro",
         "en": "Euro",
@@ -102,7 +102,7 @@
     },
     {
       "codigo": "GBP",
-      "clp": 1338.88,
+      "clp": 1333.53,
       "moneda": {
         "es": "Libra esterlina",
         "en": "British pound",
@@ -111,7 +111,7 @@
     },
     {
       "codigo": "BRL",
-      "clp": 183.66,
+      "clp": 183.31,
       "moneda": {
         "es": "Real brasileño",
         "en": "Brazilian real",
@@ -120,7 +120,7 @@
     },
     {
       "codigo": "CNY",
-      "clp": 154.4,
+      "clp": 153.5,
       "moneda": {
         "es": "Yuan chino",
         "en": "Chinese yuan",
@@ -129,7 +129,7 @@
     },
     {
       "codigo": "PEN",
-      "clp": 294.92,
+      "clp": 294.53,
       "moneda": {
         "es": "Sol peruano",
         "en": "Peruvian sol",
@@ -138,7 +138,7 @@
     },
     {
       "codigo": "MXN",
-      "clp": 52.3,
+      "clp": 52.35,
       "moneda": {
         "es": "Peso mexicano",
         "en": "Mexican peso",
@@ -147,7 +147,7 @@
     },
     {
       "codigo": "JPY",
-      "clp": 6.38,
+      "clp": 6.37,
       "moneda": {
         "es": "Yen japonés",
         "en": "Japanese yen",
@@ -156,7 +156,7 @@
     },
     {
       "codigo": "ARS",
-      "clp": 0.64,
+      "clp": 0.63,
       "moneda": {
         "es": "Peso argentino",
         "en": "Argentine peso",
@@ -165,7 +165,7 @@
     },
     {
       "codigo": "BTC",
-      "clp": 61835309,
+      "clp": 57221395,
       "moneda": {
         "es": "Bitcoin",
         "en": "Bitcoin",
@@ -174,6 +174,66 @@
     }
   ],
   "news": [
+    {
+      "fecha": "2026-12-03",
+      "fuente": "Bloomberg (Yahoo Finance)",
+      "url": "https://ca.finance.yahoo.com/news/bitcoin-falls-below-56-000-081401339.html",
+      "tema": {
+        "es": "Cripto",
+        "en": "Crypto",
+        "pt": "Cripto"
+      },
+      "titular": {
+        "es": "Bitcoin cae bajo US$ 56.000 y profundiza su baja",
+        "en": "Bitcoin falls below US$ 56,000 as selloff deepens",
+        "pt": "Bitcoin cai abaixo de US$ 56.000 e aprofunda a queda"
+      },
+      "resumen": {
+        "es": "El bitcoin llegó a caer 5,5% hasta cerca de US$ 55.847 en la madrugada del jueves.",
+        "en": "Bitcoin fell as much as 5.5% to around US$ 55,847 early on Thursday.",
+        "pt": "O bitcoin chegou a cair 5,5%, para cerca de US$ 55.847, na madrugada de quinta-feira."
+      }
+    },
+    {
+      "fecha": "2026-12-02",
+      "fuente": "El Mostrador",
+      "url": "https://www.elmostrador.cl/noticias/pais/2026/12/02/bencinas-bajaran-335-por-litro-este-jueves-diesel-se-mantiene-y-parafina-sube-901/",
+      "tema": {
+        "es": "Combustibles",
+        "en": "Fuels",
+        "pt": "Combustíveis"
+      },
+      "titular": {
+        "es": "Bencinas bajan $33,5 por litro y el diésel se mantiene",
+        "en": "Gasoline falls CLP 33.5 per litre while diesel holds",
+        "pt": "Gasolina cai CLP 33,5 por litro e o diesel se mantém"
+      },
+      "resumen": {
+        "es": "Desde el 3 de diciembre la bencina de 93 queda en $1.507 por litro, el diésel en $1.462 y la parafina sube $90,1.",
+        "en": "From December 3, 93-octane gasoline stands at CLP 1,507 per litre, diesel at CLP 1,462, and kerosene rises CLP 90.1.",
+        "pt": "A partir de 3 de dezembro, a gasolina de 93 octanas fica em CLP 1.507 por litro, o diesel em CLP 1.462 e o querosene sobe CLP 90,1."
+      }
+    },
+    {
+      "fecha": "2026-12-02",
+      "fuente": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed",
+      "tema": {
+        "es": "Oro y Fed",
+        "en": "Gold and Fed",
+        "pt": "Ouro e Fed"
+      },
+      "titular": {
+        "es": "El oro sube US$ 54 pese a apuestas de alza de tasas de la Fed",
+        "en": "Gold gains US$ 54 despite bets on a Fed rate hike",
+        "pt": "Ouro sobe US$ 54 apesar das apostas de alta de juros do Fed"
+      },
+      "resumen": {
+        "es": "El oro spot cerró cerca de US$ 3.659,70 la onza (+1,5%) y los futuros asignan 91,5% de probabilidad a un alza de 25 pb de la Fed el 8 y 9 de diciembre.",
+        "en": "Spot gold ended near US$ 3,659.70 an ounce (+1.5%), and futures price a 91.5% chance of a 25 bp Fed hike on December 8–9.",
+        "pt": "O ouro à vista fechou perto de US$ 3.659,70 a onça (+1,5%), e os futuros indicam 91,5% de probabilidade de alta de 25 pb do Fed em 8 e 9 de dezembro."
+      }
+    },
     {
       "fecha": "2026-12-02",
       "fuente": "Angel One",
@@ -232,66 +292,6 @@
         "es": "Entre enero y octubre movilizó 19,9 millones de toneladas (+2,1%) y 1.695.811 TEU (+1,1%).",
         "en": "From January to October it handled 19.9 million tonnes (+2.1%) and 1,695,811 TEU (+1.1%).",
         "pt": "De janeiro a outubro movimentou 19,9 milhões de toneladas (+2,1%) e 1.695.811 TEU (+1,1%)."
-      }
-    },
-    {
-      "fecha": "2026-12-01",
-      "fuente": "PortalPortuario",
-      "url": "https://portalportuario.cl/yang-ming-encargara-seis-buques-de-la-clase-de-24-000-teu",
-      "tema": {
-        "es": "Navieras",
-        "en": "Shipping",
-        "pt": "Navegação"
-      },
-      "titular": {
-        "es": "Yang Ming encargará seis portacontenedores de 24.000 TEU",
-        "en": "Yang Ming to order six 24,000 TEU container ships",
-        "pt": "Yang Ming encomendará seis porta-contêineres de 24.000 TEU"
-      },
-      "resumen": {
-        "es": "El directorio de la naviera aprobó encargar seis buques de 24.000 TEU cada uno, con propulsión dual a GNL.",
-        "en": "The carrier’s board approved ordering six ships of 24,000 TEU each, with dual-fuel LNG propulsion.",
-        "pt": "O conselho da armadora aprovou a encomenda de seis navios de 24.000 TEU cada, com propulsão dual a GNL."
-      }
-    },
-    {
-      "fecha": "2026-11-30",
-      "fuente": "BioBioChile (Bloomberg)",
-      "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/30/cobre-bajo-presion-el-sueldo-de-chile-anota-su-peor-caida-mensual-desde-2011.shtml",
-      "tema": {
-        "es": "Cobre",
-        "en": "Copper",
-        "pt": "Cobre"
-      },
-      "titular": {
-        "es": "El cobre anota su peor caída mensual desde 2011",
-        "en": "Copper posts its worst monthly drop since 2011",
-        "pt": "O cobre registra sua pior queda mensal desde 2011"
-      },
-      "resumen": {
-        "es": "El metal retrocedió 14% en noviembre, mientras el dólar en Chile pasó de $977 a $1.043 en el mismo lapso.",
-        "en": "The metal fell 14% in November, while the dollar in Chile rose from CLP 977 to CLP 1,043 over the same period.",
-        "pt": "O metal recuou 14% em novembro, enquanto o dólar no Chile passou de CLP 977 para CLP 1.043 no mesmo período."
-      }
-    },
-    {
-      "fecha": "2026-11-30",
-      "fuente": "BioBioChile",
-      "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/30/la-nube-que-cuelga-sobre-la-economia-de-chile-mas-de-un-millon-de-desempleados-y-actividad-a-la-baja.shtml",
-      "tema": {
-        "es": "Empleo",
-        "en": "Jobs",
-        "pt": "Emprego"
-      },
-      "titular": {
-        "es": "El desempleo llega a 10% y supera el millón de personas",
-        "en": "Unemployment reaches 10% and tops one million people",
-        "pt": "O desemprego chega a 10% e passa de um milhão de pessoas"
-      },
-      "resumen": {
-        "es": "En el trimestre agosto-octubre hubo 1.036.291 desocupados y el empleo formal cayó en 101 mil puestos.",
-        "en": "In the August–October quarter there were 1,036,291 unemployed and formal employment fell by 101,000 jobs.",
-        "pt": "No trimestre agosto-outubro havia 1.036.291 desocupados e o emprego formal caiu 101 mil postos."
       }
     }
   ],
