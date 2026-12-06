@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-06",
   "fallback": {
     "dolar": {
-      "valor": 1024.61,
-      "fecha": "2026-12-03"
+      "valor": 1034.7,
+      "fecha": "2026-12-04"
     },
     "euro": {
       "valor": 1110.57,
       "fecha": "2026-12-03"
     },
     "uf": {
-      "valor": 41460.56,
-      "fecha": "2026-12-03"
+      "valor": 41481.24,
+      "fecha": "2026-12-06"
     },
     "utm": {
       "valor": 72802,
@@ -26,8 +26,8 @@
       "fecha": "2026-10-27"
     },
     "libra_cobre": {
-      "valor": 5.58,
-      "fecha": "2026-12-02"
+      "valor": 5.49,
+      "fecha": "2026-12-04"
     },
     "imacec": {
       "valor": -1.7,
@@ -45,9 +45,9 @@
         "en": "Brent crude",
         "pt": "Petróleo Brent"
       },
-      "valor": 95.33,
-      "fecha": "2026-12-02",
-      "fuente": "Kitco, ICE"
+      "valor": 91.63,
+      "fecha": "2026-12-04",
+      "fuente": "The Star (Reuters), ICE"
     },
     {
       "nombre": {
@@ -55,9 +55,9 @@
         "en": "WTI crude",
         "pt": "Petróleo WTI"
       },
-      "valor": 86.99,
-      "fecha": "2026-12-02",
-      "fuente": "Kitco, NYMEX"
+      "valor": 83.15,
+      "fecha": "2026-12-04",
+      "fuente": "The Star (Reuters), NYMEX"
     },
     {
       "nombre": {
@@ -65,8 +65,8 @@
         "en": "Gold",
         "pt": "Ouro"
       },
-      "valor": 3659.7,
-      "fecha": "2026-12-02",
+      "valor": 3793.4,
+      "fecha": "2026-12-04",
       "fuente": "Kitco"
     },
     {
@@ -75,8 +75,8 @@
         "en": "Lithium carbonate (per tonne)",
         "pt": "Carbonato de lítio (por tonelada)"
       },
-      "valor": 13028,
-      "fecha": "2026-12-02",
+      "valor": 13070,
+      "fecha": "2026-12-04",
       "fuente": "GFEX vía metalcharts.org"
     },
     {
@@ -85,8 +85,8 @@
         "en": "40ft container freight (Drewry WCI)",
         "pt": "Frete contêiner 40' (Drewry WCI)"
       },
-      "valor": 4032,
-      "fecha": "2026-11-26",
+      "valor": 4308,
+      "fecha": "2026-12-03",
       "fuente": "Drewry"
     }
   ],
@@ -165,7 +165,7 @@
     },
     {
       "codigo": "BTC",
-      "clp": 57221395,
+      "clp": 45245362,
       "moneda": {
         "es": "Bitcoin",
         "en": "Bitcoin",
@@ -175,23 +175,103 @@
   ],
   "news": [
     {
-      "fecha": "2026-12-03",
-      "fuente": "Bloomberg (Yahoo Finance)",
-      "url": "https://ca.finance.yahoo.com/news/bitcoin-falls-below-56-000-081401339.html",
+      "fecha": "2026-12-05",
+      "fuente": "The Star (Reuters)",
+      "url": "https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower",
       "tema": {
-        "es": "Cripto",
-        "en": "Crypto",
-        "pt": "Cripto"
+        "es": "Petróleo",
+        "en": "Oil",
+        "pt": "Petróleo"
       },
       "titular": {
-        "es": "Bitcoin cae bajo US$ 56.000 y profundiza su baja",
-        "en": "Bitcoin falls below US$ 56,000 as selloff deepens",
-        "pt": "Bitcoin cai abaixo de US$ 56.000 e aprofunda a queda"
+        "es": "El petróleo cierra la semana a la baja por mayor oferta de EE.UU.",
+        "en": "Oil ends the week lower on rising US supply",
+        "pt": "Petróleo fecha a semana em baixa com maior oferta dos EUA"
       },
       "resumen": {
-        "es": "El bitcoin llegó a caer 5,5% hasta cerca de US$ 55.847 en la madrugada del jueves.",
-        "en": "Bitcoin fell as much as 5.5% to around US$ 55,847 early on Thursday.",
-        "pt": "O bitcoin chegou a cair 5,5%, para cerca de US$ 55.847, na madrugada de quinta-feira."
+        "es": "El viernes el Brent cerró en US$ 91,63 por barril (−1,41%) y el WTI en US$ 83,15 (−1,43%).",
+        "en": "On Friday Brent settled at US$ 91.63 a barrel (−1.41%) and WTI at US$ 83.15 (−1.43%).",
+        "pt": "Na sexta-feira o Brent fechou em US$ 91,63 por barril (−1,41%) e o WTI em US$ 83,15 (−1,43%)."
+      }
+    },
+    {
+      "fecha": "2026-12-04",
+      "fuente": "Pauta",
+      "url": "https://www.pauta.cl/actualidad/2026/12/04/dolar-termina-la-semana-sobre-los-1-030-las-claves-que-marcaran-el-comportamiento-de-la-divisa-en-los-proximos-dias.html",
+      "tema": {
+        "es": "Dólar",
+        "en": "Dollar",
+        "pt": "Dólar"
+      },
+      "titular": {
+        "es": "El dólar termina la semana sobre $1.030",
+        "en": "The dollar ends the week above CLP 1,030",
+        "pt": "Dólar fecha a semana acima de CLP 1.030"
+      },
+      "resumen": {
+        "es": "El dólar cerró el viernes en $1.034,7 (+$6,7), presionado por la caída del cobre; el lunes 7 el INE publica el IPC de noviembre.",
+        "en": "The dollar closed Friday at CLP 1,034.7 (+CLP 6.7), pressured by falling copper; on Monday 7 the INE releases November CPI.",
+        "pt": "O dólar fechou a sexta-feira em CLP 1.034,7 (+CLP 6,7), pressionado pela queda do cobre; na segunda, dia 7, o INE divulga o IPC de novembro."
+      }
+    },
+    {
+      "fecha": "2026-12-04",
+      "fuente": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+      "tema": {
+        "es": "Empleo EE.UU.",
+        "en": "US jobs",
+        "pt": "Emprego EUA"
+      },
+      "titular": {
+        "es": "EE.UU. pierde 6.000 empleos en noviembre y el oro se acerca a US$ 3.800",
+        "en": "US loses 6,000 jobs in November and gold nears US$ 3,800",
+        "pt": "EUA perdem 6.000 empregos em novembro e o ouro se aproxima de US$ 3.800"
+      },
+      "resumen": {
+        "es": "Las nóminas no agrícolas cayeron en 6.000 puestos frente a +90.000 esperados, y el oro spot subió 1,63% a US$ 3.793,40 la onza.",
+        "en": "Nonfarm payrolls fell by 6,000 against an expected +90,000, and spot gold rose 1.63% to US$ 3,793.40 an ounce.",
+        "pt": "A folha de pagamento não agrícola caiu 6.000 vagas, contra +90.000 esperadas, e o ouro à vista subiu 1,63%, para US$ 3.793,40 a onça."
+      }
+    },
+    {
+      "fecha": "2026-12-04",
+      "fuente": "Reporte Minero",
+      "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/cobre-minimo-semanal-inteligencia-artificial-dolar",
+      "tema": {
+        "es": "Cobre",
+        "en": "Copper",
+        "pt": "Cobre"
+      },
+      "titular": {
+        "es": "El cobre toca su mínimo semanal por dudas sobre la inversión en IA",
+        "en": "Copper hits weekly low on doubts over AI investment",
+        "pt": "Cobre atinge mínima semanal por dúvidas sobre investimento em IA"
+      },
+      "resumen": {
+        "es": "En Londres el cobre a tres meses bajó 1,8% a US$ 12.201 por tonelada, con un mínimo de US$ 12.015, el menor desde el 27 de noviembre.",
+        "en": "In London three-month copper fell 1.8% to US$ 12,201 a tonne, with a low of US$ 12,015, the weakest since November 27.",
+        "pt": "Em Londres o cobre de três meses caiu 1,8%, para US$ 12.201 por tonelada, com mínima de US$ 12.015, a menor desde 27 de novembro."
+      }
+    },
+    {
+      "fecha": "2026-12-03",
+      "fuente": "Drewry",
+      "url": "https://www.drewry.co.uk/WCI",
+      "tema": {
+        "es": "Fletes",
+        "en": "Freight",
+        "pt": "Fretes"
+      },
+      "titular": {
+        "es": "El flete de contenedores sube 7% impulsado por la ruta Asia-Europa",
+        "en": "Container freight rises 7%, led by Asia-Europe",
+        "pt": "Frete de contêineres sobe 7%, puxado pela rota Ásia-Europa"
+      },
+      "resumen": {
+        "es": "El índice WCI de Drewry subió 7% a US$ 4.308 por contenedor de 40 pies; Shanghái-Rotterdam avanzó 15% a US$ 3.994.",
+        "en": "Drewry's WCI rose 7% to US$ 4,308 per 40-foot container; Shanghai-Rotterdam climbed 15% to US$ 3,994.",
+        "pt": "O índice WCI da Drewry subiu 7%, para US$ 4.308 por contêiner de 40 pés; Xangai-Roterdã avançou 15%, para US$ 3.994."
       }
     },
     {
@@ -212,86 +292,6 @@
         "es": "Desde el 3 de diciembre la bencina de 93 queda en $1.507 por litro, el diésel en $1.462 y la parafina sube $90,1.",
         "en": "From December 3, 93-octane gasoline stands at CLP 1,507 per litre, diesel at CLP 1,462, and kerosene rises CLP 90.1.",
         "pt": "A partir de 3 de dezembro, a gasolina de 93 octanas fica em CLP 1.507 por litro, o diesel em CLP 1.462 e o querosene sobe CLP 90,1."
-      }
-    },
-    {
-      "fecha": "2026-12-02",
-      "fuente": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed",
-      "tema": {
-        "es": "Oro y Fed",
-        "en": "Gold and Fed",
-        "pt": "Ouro e Fed"
-      },
-      "titular": {
-        "es": "El oro sube US$ 54 pese a apuestas de alza de tasas de la Fed",
-        "en": "Gold gains US$ 54 despite bets on a Fed rate hike",
-        "pt": "Ouro sobe US$ 54 apesar das apostas de alta de juros do Fed"
-      },
-      "resumen": {
-        "es": "El oro spot cerró cerca de US$ 3.659,70 la onza (+1,5%) y los futuros asignan 91,5% de probabilidad a un alza de 25 pb de la Fed el 8 y 9 de diciembre.",
-        "en": "Spot gold ended near US$ 3,659.70 an ounce (+1.5%), and futures price a 91.5% chance of a 25 bp Fed hike on December 8–9.",
-        "pt": "O ouro à vista fechou perto de US$ 3.659,70 a onça (+1,5%), e os futuros indicam 91,5% de probabilidade de alta de 25 pb do Fed em 8 e 9 de dezembro."
-      }
-    },
-    {
-      "fecha": "2026-12-02",
-      "fuente": "Angel One",
-      "url": "https://www.angelone.in/news/commodities/crude-oil-prices-steady-after-5-rally-as-tanker-attacks-raise-gulf-supply-concerns-december-2-2026",
-      "tema": {
-        "es": "Petróleo",
-        "en": "Oil",
-        "pt": "Petróleo"
-      },
-      "titular": {
-        "es": "El petróleo se mantiene alto tras ataques a petroleros en Ormuz",
-        "en": "Oil holds gains after tanker attacks near Hormuz",
-        "pt": "Petróleo se mantém em alta após ataques a petroleiros em Ormuz"
-      },
-      "resumen": {
-        "es": "Tras subir más de 4,8% el martes, el Brent avanzó 0,3% a US$ 95,04 por barril y el WTI a US$ 86,65.",
-        "en": "After rising more than 4.8% on Tuesday, Brent gained 0.3% to US$ 95.04 a barrel and WTI to US$ 86.65.",
-        "pt": "Depois de subir mais de 4,8% na terça-feira, o Brent avançou 0,3%, para US$ 95,04 por barril, e o WTI, para US$ 86,65."
-      }
-    },
-    {
-      "fecha": "2026-12-02",
-      "fuente": "Diario Financiero",
-      "url": "https://www.df.cl/economia-y-politica/macro/un-decepcionante-octubre-ratifica-un-2026-sin-crecimiento-y-suma-riesgos",
-      "tema": {
-        "es": "Actividad",
-        "en": "Activity",
-        "pt": "Atividade"
-      },
-      "titular": {
-        "es": "El Imacec cae 1,7% en octubre y suma cuatro meses en rojo",
-        "en": "Imacec falls 1.7% in October, fourth straight monthly decline",
-        "pt": "Imacec cai 1,7% em outubro e soma quatro meses no vermelho"
-      },
-      "resumen": {
-        "es": "La minería retrocedió 7,2% anual por menores leyes del mineral y el Imacec no minero cayó 1%.",
-        "en": "Mining fell 7.2% year on year due to lower ore grades, and non-mining Imacec dropped 1%.",
-        "pt": "A mineração recuou 7,2% na comparação anual por teores de minério mais baixos, e o Imacec não minerador caiu 1%."
-      }
-    },
-    {
-      "fecha": "2026-12-01",
-      "fuente": "Revista Logistec",
-      "url": "https://www.revistalogistec.com/index.php/2026/12/01/puerto-san-antonio-transfiere-cerca-de-20-millones-de-toneladas-de-enero-a-octubre/",
-      "tema": {
-        "es": "Puertos",
-        "en": "Ports",
-        "pt": "Portos"
-      },
-      "titular": {
-        "es": "Puerto San Antonio transfiere cerca de 20 millones de toneladas a octubre",
-        "en": "Port of San Antonio handles nearly 20 million tonnes through October",
-        "pt": "Porto de San Antonio movimenta quase 20 milhões de toneladas até outubro"
-      },
-      "resumen": {
-        "es": "Entre enero y octubre movilizó 19,9 millones de toneladas (+2,1%) y 1.695.811 TEU (+1,1%).",
-        "en": "From January to October it handled 19.9 million tonnes (+2.1%) and 1,695,811 TEU (+1.1%).",
-        "pt": "De janeiro a outubro movimentou 19,9 milhões de toneladas (+2,1%) e 1.695.811 TEU (+1,1%)."
       }
     }
   ],
