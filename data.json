@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-07",
   "fallback": {
     "dolar": {
       "valor": 1034.7,
@@ -10,8 +10,8 @@
       "fecha": "2026-12-03"
     },
     "uf": {
-      "valor": 41481.24,
-      "fecha": "2026-12-06"
+      "valor": 41488.14,
+      "fecha": "2026-12-07"
     },
     "utm": {
       "valor": 72802,
@@ -165,7 +165,7 @@
     },
     {
       "codigo": "BTC",
-      "clp": 45245362,
+      "clp": 48019341,
       "moneda": {
         "es": "Bitcoin",
         "en": "Bitcoin",
@@ -196,22 +196,42 @@
     },
     {
       "fecha": "2026-12-04",
-      "fuente": "Pauta",
-      "url": "https://www.pauta.cl/actualidad/2026/12/04/dolar-termina-la-semana-sobre-los-1-030-las-claves-que-marcaran-el-comportamiento-de-la-divisa-en-los-proximos-dias.html",
+      "fuente": "Reporte Minero",
+      "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/ocde-contraccion-economia-chile-2026-caida-mineria",
       "tema": {
-        "es": "Dólar",
-        "en": "Dollar",
-        "pt": "Dólar"
+        "es": "Economía",
+        "en": "Economy",
+        "pt": "Economia"
       },
       "titular": {
-        "es": "El dólar termina la semana sobre $1.030",
-        "en": "The dollar ends the week above CLP 1,030",
-        "pt": "Dólar fecha a semana acima de CLP 1.030"
+        "es": "La OCDE proyecta que la economía chilena se contraerá 0,6% en 2026",
+        "en": "OECD projects Chile's economy will shrink 0.6% in 2026",
+        "pt": "OCDE projeta contração de 0,6% da economia chilena em 2026"
       },
       "resumen": {
-        "es": "El dólar cerró el viernes en $1.034,7 (+$6,7), presionado por la caída del cobre; el lunes 7 el INE publica el IPC de noviembre.",
-        "en": "The dollar closed Friday at CLP 1,034.7 (+CLP 6.7), pressured by falling copper; on Monday 7 the INE releases November CPI.",
-        "pt": "O dólar fechou a sexta-feira em CLP 1.034,7 (+CLP 6,7), pressionado pela queda do cobre; na segunda, dia 7, o INE divulga o IPC de novembro."
+        "es": "La OCDE recortó en 2,3 puntos su proyección de junio (1,7%) por la debilidad minera, que cayó 12,9% en el tercer trimestre; para 2027 espera un alza de 2,3%.",
+        "en": "The OECD cut its June forecast (1.7%) by 2.3 points on weak mining, which fell 12.9% in the third quarter; it expects 2.3% growth in 2027.",
+        "pt": "A OCDE cortou em 2,3 pontos sua projeção de junho (1,7%) pela fraqueza da mineração, que caiu 12,9% no terceiro trimestre; para 2027 espera alta de 2,3%."
+      }
+    },
+    {
+      "fecha": "2026-12-04",
+      "fuente": "MundoMarítimo",
+      "url": "https://www.mundomaritimo.cl/noticias/editor/58008",
+      "tema": {
+        "es": "Puertos",
+        "en": "Ports",
+        "pt": "Portos"
+      },
+      "titular": {
+        "es": "Puertos de Chile enfrentan el desafío de ampliar capacidad y modernizar las concesiones",
+        "en": "Chile's ports face the challenge of expanding capacity and modernising concessions",
+        "pt": "Portos do Chile enfrentam o desafio de ampliar a capacidade e modernizar as concessões"
+      },
+      "resumen": {
+        "es": "Un estudio encargado por Camport identifica la ampliación de Valparaíso como la opción más eficiente para atender 1 millón de TEU adicionales en la zona central hacia 2050.",
+        "en": "A Camport-commissioned study identifies expanding Valparaíso as the most efficient option to handle an additional 1 million TEU in central Chile by 2050.",
+        "pt": "Um estudo encomendado pela Camport aponta a ampliação de Valparaíso como a opção mais eficiente para atender 1 milhão de TEU adicionais na zona central até 2050."
       }
     },
     {
@@ -256,42 +276,22 @@
     },
     {
       "fecha": "2026-12-03",
-      "fuente": "Drewry",
-      "url": "https://www.drewry.co.uk/WCI",
+      "fuente": "Reporte Minero",
+      "url": "https://reporteminero.cl/noticia/noticias/2026/12/lundin-mining-bhp-aprueban-8700-millones-etapa-1-vicuna-josemaria",
       "tema": {
-        "es": "Fletes",
-        "en": "Freight",
-        "pt": "Fretes"
+        "es": "Minería",
+        "en": "Mining",
+        "pt": "Mineração"
       },
       "titular": {
-        "es": "El flete de contenedores sube 7% impulsado por la ruta Asia-Europa",
-        "en": "Container freight rises 7%, led by Asia-Europe",
-        "pt": "Frete de contêineres sobe 7%, puxado pela rota Ásia-Europa"
+        "es": "Lundin Mining y BHP aprueban US$ 8.700 millones para la Etapa 1 de Vicuña",
+        "en": "Lundin Mining and BHP approve US$ 8.7 billion for Vicuña Stage 1",
+        "pt": "Lundin Mining e BHP aprovam US$ 8,7 bilhões para a Etapa 1 de Vicuña"
       },
       "resumen": {
-        "es": "El índice WCI de Drewry subió 7% a US$ 4.308 por contenedor de 40 pies; Shanghái-Rotterdam avanzó 15% a US$ 3.994.",
-        "en": "Drewry's WCI rose 7% to US$ 4,308 per 40-foot container; Shanghai-Rotterdam climbed 15% to US$ 3,994.",
-        "pt": "O índice WCI da Drewry subiu 7%, para US$ 4.308 por contêiner de 40 pés; Xangai-Roterdã avançou 15%, para US$ 3.994."
-      }
-    },
-    {
-      "fecha": "2026-12-02",
-      "fuente": "El Mostrador",
-      "url": "https://www.elmostrador.cl/noticias/pais/2026/12/02/bencinas-bajaran-335-por-litro-este-jueves-diesel-se-mantiene-y-parafina-sube-901/",
-      "tema": {
-        "es": "Combustibles",
-        "en": "Fuels",
-        "pt": "Combustíveis"
-      },
-      "titular": {
-        "es": "Bencinas bajan $33,5 por litro y el diésel se mantiene",
-        "en": "Gasoline falls CLP 33.5 per litre while diesel holds",
-        "pt": "Gasolina cai CLP 33,5 por litro e o diesel se mantém"
-      },
-      "resumen": {
-        "es": "Desde el 3 de diciembre la bencina de 93 queda en $1.507 por litro, el diésel en $1.462 y la parafina sube $90,1.",
-        "en": "From December 3, 93-octane gasoline stands at CLP 1,507 per litre, diesel at CLP 1,462, and kerosene rises CLP 90.1.",
-        "pt": "A partir de 3 de dezembro, a gasolina de 93 octanas fica em CLP 1.507 por litro, o diesel em CLP 1.462 e o querosene sobe CLP 90,1."
+        "es": "La inversión, 22% mayor que la estimación de 2025, apunta a unas 200.000 toneladas anuales de cobre con primera producción en la segunda mitad de 2030.",
+        "en": "The investment, 22% above the 2025 estimate, targets about 200,000 tonnes of copper a year, with first production in the second half of 2030.",
+        "pt": "O investimento, 22% acima da estimativa de 2025, mira cerca de 200.000 toneladas anuais de cobre, com primeira produção no segundo semestre de 2030."
       }
     }
   ],
