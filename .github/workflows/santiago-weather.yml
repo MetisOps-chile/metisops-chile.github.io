@@ -1,0 +1,34 @@
+name: Santiago weather observation
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '13,43 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/santiago-weather.yml'
+      - 'pulse/tools/santiago_weather.py'
+permissions:
+  contents: write
+concurrency:
+  group: santiago-weather
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and retrieve station SCEL
+        run: |
+          python -m py_compile pulse/tools/santiago_weather.py
+          python pulse/tools/santiago_weather.py > "$RUNNER_TEMP/santiago.json"
+      - name: Update public observation branch only
+        run: |
+          git fetch origin pulse-weather-data
+          git switch -C pulse-weather-data origin/pulse-weather-data
+          mkdir -p weather
+          cp "$RUNNER_TEMP/santiago.json" weather/santiago.json
+          git add weather/santiago.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='metisops-weather[bot]' -c user.email='actions@users.noreply.github.com' commit -m 'Refresh SCEL weather observation'
+          git push origin HEAD:pulse-weather-data

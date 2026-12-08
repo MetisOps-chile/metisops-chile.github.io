@@ -508,6 +508,9 @@
   }
   // Archivo de la edición en el idioma elegido arriba (con respaldo en español).
   function rfile(e, key) { var x = e && e.idiomas && e.idiomas[lang]; return x && x[key] ? x[key] : e[key]; }
+  function reportDownloadMark() {
+    return '<svg class="mo-pdf-icon" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3.5h11l6 6V27a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 27V5A1.5 1.5 0 0 1 8 3.5Z"/><path d="M19 3.5v6h6M15.5 12v10m-4-4 4 4 4-4M10 25h11"/></svg>';
+  }
   function renderReports() {
     var list = (reports && reports.ediciones) || [], latest = {}, protos = (reports && reports.prototipos) || {};
     list.forEach(function (r) { if (!latest[r.tipo] || r.corte > latest[r.tipo].corte || (r.corte === latest[r.tipo].corte && r.codigo > latest[r.tipo].codigo)) latest[r.tipo] = r; });
@@ -518,22 +521,22 @@
       var href = e ? 'reportes/' + esc(rfile(e, 'archivo')) : '';
       var cover = e && e.portada ? '<a class="er-cover" href="' + href + '" target="_blank" rel="noopener" aria-label="' + tr('er.prev') + ' Pulse ' + k[1] + '"><img src="reportes/' + esc(rfile(e, 'portada')) + '" alt="" loading="lazy" width="124" height="175"></a>'
         : '<div class="er-cover empty"><span>Pulse<br><i>' + k[1] + '</i></span></div>';
-      return '<article class="er-item">' + cover + '<div class="er-txt">' + st +
+      return '<article class="er-item er-' + k[0] + '">' + cover + '<div class="er-txt">' + st +
         '<h3>Pulse <i>' + k[1] + '</i></h3><p class="er-claim">' + tr('rep.c.' + k[0]) + '</p>' +
         (e ? '<p class="er-date">' + esc(editionLabel(e)) + ' · ' + esc(e.codigo) + '</p>' : '') +
         '<p class="er-desc">' + tr('rep.' + k[0]) + '</p>' +
-        (e ? '<div class="er-act"><a class="btn solid" href="' + href + '" download>' + (r ? tr('rep.dl') : tr('er.dlproto')) + ' ↓</a><a class="er-prev" href="' + href + '" target="_blank" rel="noopener">' + tr('er.prev') + ' ↗</a></div>' : '') +
+        (e ? '<div class="er-act"><a class="mo-report-download" href="' + href + '" download>' + reportDownloadMark() + '<span><b>' + (r ? tr('rep.dl') : tr('er.dlproto')) + '</b><small>PDF · PULSE ' + k[1].toUpperCase() + '</small></span></a><a class="er-prev" href="' + href + '" target="_blank" rel="noopener">' + tr('er.prev') + ' ↗</a></div>' : '') +
         '</div></article>';
     }).join('');
     var rows = list.slice().sort(function (a, b) { return a.corte < b.corte ? 1 : a.corte > b.corte ? -1 : (a.codigo < b.codigo ? 1 : -1); });
     Object.keys(protos).forEach(function (k) { rows.push(Object.assign({ proto: true }, protos[k])); });
     $('library').innerHTML = rows.length ? rows.map(function (r) {
-      return '<tr><td>' + esc(r.codigo) + (r.proto ? ' <small style="display:inline;color:var(--terra)">' + tr('er.proto') + '</small>' : '') + '</td><td>Pulse ' + esc(r.tipo.charAt(0).toUpperCase() + r.tipo.slice(1)) + '<small>' + esc(editionLabel(r)) + '</small></td><td>' + fdate(r.corte) + '</td><td class="r"><a href="reportes/' + esc(rfile(r, 'archivo')) + '" target="_blank" rel="noopener">' + tr('er.prev') + '</a> · <a href="reportes/' + esc(rfile(r, 'archivo')) + '" download>PDF ↓</a></td></tr>';
+      return '<tr><td>' + esc(r.codigo) + (r.proto ? ' <small style="display:inline;color:var(--terra)">' + tr('er.proto') + '</small>' : '') + '</td><td>Pulse ' + esc(r.tipo.charAt(0).toUpperCase() + r.tipo.slice(1)) + '<small>' + esc(editionLabel(r)) + '</small></td><td>' + fdate(r.corte) + '</td><td class="r"><a href="reportes/' + esc(rfile(r, 'archivo')) + '" target="_blank" rel="noopener">' + tr('er.prev') + '</a> · <a href="reportes/' + esc(rfile(r, 'archivo')) + '" class="mo-library-download" download>' + reportDownloadMark() + ' PDF</a></td></tr>';
     }).join('') : '<tr><td colspan="4">' + tr('rep.none') + '</td></tr>';
     $('reports').innerHTML = '<article class="rep-c"><span class="st">' + tr('rep.soon') + '</span><h3><span>Pulse</span>Insights</h3><p class="claim">' + tr('rep.c.insights') + '</p><p>' + tr('rep.insights') + '</p></article>';
     var d = latest.daily;
     $('rep-mini').innerHTML = '<h3>Pulse Daily</h3><p>' + tr('rep.c.daily') + (d ? ' ' + esc(editionLabel(d)) + '.' : '') + '</p>' +
-      (d ? '<a class="btn" href="reportes/' + esc(rfile(d, 'archivo')) + '" download>' + tr('rep.dl') + ' ↓</a>' : '<a class="btn" href="#biblioteca">' + tr('u.rep') + ' →</a>');
+      (d ? '<a class="btn" href="reportes/' + esc(rfile(d, 'archivo')) + '" download>' + reportDownloadMark() + '<span>' + tr('rep.dl') + ' · PDF</span></a>' : '<a class="btn" href="#biblioteca">' + tr('u.rep') + ' →</a>');
     ['sec-dl', 'u-dl'].forEach(function (id) { var a = $(id); if (a && d) { a.setAttribute('href', 'reportes/' + rfile(d, 'archivo')); a.setAttribute('download', ''); } });
   }
 
