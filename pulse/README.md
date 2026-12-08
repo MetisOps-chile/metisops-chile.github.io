@@ -14,11 +14,13 @@ desde el sitio mientras sea prototipo.
 - `data/tierra-*.png`: textura del globo (Natural Earth, dominio público; ver `tools/textura-globo.html`).
 - `data/historial.json`: series propias reconstruidas desde el historial de commits de `data.json` (`tools/historial.py`).
 - `data/mercados.json`: índices bursátiles (IPSA pendiente de fuente).
-- `reportes/`: plantilla A4 (`plantilla.html`), textos editoriales (`textos/`), PDF e instantáneas de datos por edición (`2026/`) e índice de la biblioteca (`index.json`).
+- `reportes/`: plantilla A4 (`plantilla.html`, en ES/EN/PT), textos editoriales (`textos/<código>.json` en español, `<código>.en.json` y `<código>.pt.json`), PDF, miniaturas e instantáneas de datos por edición e idioma (`2026/<código>[-en|-pt].pdf`) e índice de la biblioteca (`index.json`, con `idiomas` por edición).
+- `img/temas/`: ilustraciones de noticias en estilo grabado (`tools/ilustraciones.py`).
 
 ## Generar un reporte
 ```
 python3 pulse/tools/historial.py
 python3 -m http.server 8765 &
-node pulse/tools/reporte.js PD-20261207
+node pulse/tools/reporte.js PD-20261207      # genera español, inglés y portugués
 ```
+El generador rechaza una edición si alguna página queda corta o desbordada: se acortan los textos (nunca las cifras) y se vuelve a generar.

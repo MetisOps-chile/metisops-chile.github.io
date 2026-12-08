@@ -63,7 +63,7 @@
   .box .it b { font: 600 6.8pt/1.2 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); display: block; }
   .box .it p { margin: 2px 0 0; font: 400 8.6pt/1.38 var(--serif); }
   .pend { color: var(--gray-ink); font-style: italic; }
-  .pend::before { content: 'Pendiente · '; font: 600 6.5pt/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--terra); font-style: normal; }
+  .pend::before { content: attr(data-p) ' · '; font: 600 6.5pt/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--terra); font-style: normal; }
   .method { font: 400 7.2pt/1.45 var(--sans); color: var(--gray-ink); }
   .method b { color: var(--ink-2); font-weight: 600; }
   .grid4 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; }
@@ -106,22 +106,71 @@
 <script>
 // Se espera a que carguen las fuentes antes de medir y diagramar las páginas.
 Promise.all(['400 12px "Source Serif 4"', '600 12px "Source Serif 4"', 'italic 400 12px "Source Serif 4"', 'italic 700 12px "Source Serif 4"', '400 12px Inter', '600 12px Inter'].map(function (f) { return document.fonts.load(f); })).catch(function () {}).then(function () {
-  var R = window.R || {}, X = R.textos || {};
-  var MES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
-  var DIAS = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
-  function nf(n, d) { return new Intl.NumberFormat('es-CL', { minimumFractionDigits: d, maximumFractionDigits: d }).format(n); }
+  var R = window.R || {}, X = R.textos || {}, L = R.lang || 'es';
+  document.documentElement.lang = { es: 'es-CL', en: 'en', pt: 'pt-BR' }[L];
+  // Textos fijos de la plantilla en los tres idiomas; las cifras no cambian entre versiones.
+  var U = {
+    es: { MES: ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'], DIAS: ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],
+      ed: 'Edición N.º {n} · ', cut: 'Corte de datos: ', sample: 'Muestra de diseño', santiago: 'Santiago', ind: 'Indicador', val: 'Valor', chg: 'Var.', date: 'Fecha', ref: 'Referencia', nd: 's/d', vs: 'vs.',
+      res: 'Resumen ejecutivo', mon: 'Monitor de mercados', d1h: 'Dólar, cobre y Brent desde mediados de noviembre', dol: 'Dólar', cu: 'Cobre', brent: 'Petróleo Brent',
+      b100: 'Base 100 = {d}. Fuente: registro diario de MetisOps Pulse (Banco Central de Chile; ICE según fuente diaria).', imp: 'Implicancias para las empresas', read: 'Lectura MetisOps', chile: 'Indicadores de Chile',
+      news: 'Noticias del período', day: 'La jornada en cifras', week: 'Semana del {a} al {b}', bal: 'Balance de la semana', wnum: 'La semana en cifras', close: 'cierre', prevw: 'Semana anterior', thisw: 'Esta semana', var: 'Variación', src: 'Fuente',
+      wnote: 'Variación entre la última observación de cada semana con la misma fuente. El euro y el bitcoin se omiten porque sus registros no son comparables entre semanas.', moved: 'Lo que movió la semana',
+      sect: 'Análisis sectorial', risk: 'Riesgos', opp: 'Oportunidades', evo: 'Evolución desde mediados de noviembre', own: 'registro MetisOps Pulse',
+      evonote: 'Observaciones diarias o semanales registradas por MetisOps Pulse con la fuente indicada en cada fecha. El dólar combina dólar observado y cierres de mercado según la fuente diaria disponible.',
+      wnews: 'Principales noticias de la semana', agenda: 'Agenda de la semana siguiente', q: 'La pregunta de la semana', qli: 'MetisOps en LinkedIn', pub: 'publicada el',
+      mres: 'Resumen macroeconómico', m1h: 'Cobre y dólar en noviembre', m1n: 'Base 100 = primer dato común. Registro diario de MetisOps Pulse (Banco Central de Chile; dólar observado o cierre según fuente diaria).',
+      pan: 'Panorama nacional e internacional', impo: 'Implicancias para las organizaciones', mnum: 'Noviembre en cifras', pend: 'Pendiente', monthOf: '{m} de {y}',
+      srch: 'Fuentes y metodología', s1: '<b>Indicadores de Chile:</b> Banco Central de Chile, INE y SII (vía mindicador.cl). <b>Materias primas, fletes, divisas e índices:</b> según la fuente indicada en cada dato. <b>Noticias:</b> medios citados; enlaces en metisops.cl/pulse.',
+      s2: '<b>Variaciones:</b> en % para niveles y en puntos porcentuales para tasas; respecto de la observación anterior registrada por MetisOps Pulse con la misma fuente. Cuando la observación anterior no es del día hábil previo, se indica su fecha.',
+      s3: '<b>Redacción:</b> ', s4: 'Datos con corte al {c}. Esta edición conserva los datos con que fue publicada. Información general; no constituye recomendación de inversión. © 2026 MetisOps · www.metisops.cl',
+      sAg: '<b>Agenda:</b> el calendario de publicaciones se incorporará cuando se integre una fuente oficial de calendario económico.', sM: '<b>Estructura completa prevista (8 a 12 páginas):</b> resumen; panorama; mercados; tendencias históricas; inflación y tasas; comercio internacional; commodities; industria y minería; logística y energía; escenarios; implicancias; conclusiones.' },
+    en: { MES: ['January','February','March','April','May','June','July','August','September','October','November','December'], DIAS: ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],
+      ed: 'Edition No. {n} · ', cut: 'Data cut-off: ', sample: 'Design sample', santiago: 'Santiago', ind: 'Indicator', val: 'Value', chg: 'Chg.', date: 'Date', ref: 'Reference', nd: 'n/a', vs: 'vs.',
+      res: 'Executive summary', mon: 'Market monitor', d1h: 'Dollar, copper and Brent since mid-November', dol: 'Dollar', cu: 'Copper', brent: 'Brent crude',
+      b100: 'Base 100 = {d}. Source: MetisOps Pulse daily record (Central Bank of Chile; ICE per daily source).', imp: 'Implications for business', read: 'MetisOps view', chile: 'Chile indicators',
+      news: 'News of the period', day: 'The day in figures', week: 'Week of {a} to {b}', bal: 'The week in review', wnum: 'The week in figures', close: 'close', prevw: 'Previous week', thisw: 'This week', var: 'Change', src: 'Source',
+      wnote: 'Change between the last observation of each week from the same source. The euro and bitcoin are omitted because their records are not comparable across weeks.', moved: 'What moved the week',
+      sect: 'Sector analysis', risk: 'Risks', opp: 'Opportunities', evo: 'Trends since mid-November', own: 'MetisOps Pulse record',
+      evonote: 'Daily or weekly observations recorded by MetisOps Pulse from the source stated for each date. The dollar combines the observed rate and market closes depending on the daily source available.',
+      wnews: 'Top news of the week', agenda: 'Calendar for next week', q: 'Question of the week', qli: 'MetisOps on LinkedIn', pub: 'published on',
+      mres: 'Macroeconomic summary', m1h: 'Copper and the dollar in November', m1n: 'Base 100 = first common value. MetisOps Pulse daily record (Central Bank of Chile; observed dollar or close per daily source).',
+      pan: 'Domestic and international overview', impo: 'Implications for organisations', mnum: 'November in figures', pend: 'Pending', monthOf: '{m} {y}',
+      srch: 'Sources and methodology', s1: '<b>Chile indicators:</b> Central Bank of Chile, INE and SII (via mindicador.cl). <b>Commodities, freight, currencies and indices:</b> as credited for each figure. <b>News:</b> outlets cited; links at metisops.cl/pulse.',
+      s2: '<b>Changes:</b> in % for levels and in percentage points for rates, versus the previous observation recorded by MetisOps Pulse from the same source. Where that observation is not from the previous business day, its date is shown.',
+      s3: '<b>Writing:</b> ', s4: 'Data as of {c}. This edition keeps the data it was published with. General information; not investment advice. © 2026 MetisOps · www.metisops.cl',
+      sAg: '<b>Calendar:</b> the release calendar will be added once an official economic calendar source is integrated.', sM: '<b>Planned full structure (8 to 12 pages):</b> summary; overview; markets; historical trends; inflation and rates; foreign trade; commodities; industry and mining; logistics and energy; scenarios; implications; conclusions.' },
+    pt: { MES: ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'], DIAS: ['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'],
+      ed: 'Edição n.º {n} · ', cut: 'Corte dos dados: ', sample: 'Amostra de design', santiago: 'Santiago', ind: 'Indicador', val: 'Valor', chg: 'Var.', date: 'Data', ref: 'Referência', nd: 's/d', vs: 'vs.',
+      res: 'Resumo executivo', mon: 'Monitor de mercados', d1h: 'Dólar, cobre e Brent desde meados de novembro', dol: 'Dólar', cu: 'Cobre', brent: 'Petróleo Brent',
+      b100: 'Base 100 = {d}. Fonte: registro diário do MetisOps Pulse (Banco Central do Chile; ICE conforme fonte diária).', imp: 'Implicações para as empresas', read: 'Leitura MetisOps', chile: 'Indicadores do Chile',
+      news: 'Notícias do período', day: 'O dia em números', week: 'Semana de {a} a {b}', bal: 'Balanço da semana', wnum: 'A semana em números', close: 'fechamento', prevw: 'Semana anterior', thisw: 'Esta semana', var: 'Variação', src: 'Fonte',
+      wnote: 'Variação entre a última observação de cada semana com a mesma fonte. O euro e o bitcoin são omitidos porque seus registros não são comparáveis entre semanas.', moved: 'O que moveu a semana',
+      sect: 'Análise setorial', risk: 'Riscos', opp: 'Oportunidades', evo: 'Evolução desde meados de novembro', own: 'registro MetisOps Pulse',
+      evonote: 'Observações diárias ou semanais registradas pelo MetisOps Pulse com a fonte indicada em cada data. O dólar combina dólar observado e fechamentos de mercado conforme a fonte diária disponível.',
+      wnews: 'Principais notícias da semana', agenda: 'Agenda da próxima semana', q: 'A pergunta da semana', qli: 'MetisOps no LinkedIn', pub: 'publicada em',
+      mres: 'Resumo macroeconômico', m1h: 'Cobre e dólar em novembro', m1n: 'Base 100 = primeiro dado comum. Registro diário do MetisOps Pulse (Banco Central do Chile; dólar observado ou fechamento conforme a fonte diária).',
+      pan: 'Panorama nacional e internacional', impo: 'Implicações para as organizações', mnum: 'Novembro em números', pend: 'Pendente', monthOf: '{m} de {y}',
+      srch: 'Fontes e metodologia', s1: '<b>Indicadores do Chile:</b> Banco Central do Chile, INE e SII (via mindicador.cl). <b>Matérias-primas, fretes, moedas e índices:</b> conforme a fonte indicada em cada dado. <b>Notícias:</b> veículos citados; links em metisops.cl/pulse.',
+      s2: '<b>Variações:</b> em % para níveis e em pontos percentuais para taxas, em relação à observação anterior registrada pelo MetisOps Pulse com a mesma fonte. Quando essa observação não é do dia útil anterior, indica-se sua data.',
+      s3: '<b>Redação:</b> ', s4: 'Dados com corte em {c}. Esta edição conserva os dados com que foi publicada. Informação geral; não constitui recomendação de investimento. © 2026 MetisOps · www.metisops.cl',
+      sAg: '<b>Agenda:</b> o calendário de divulgações será incorporado quando uma fonte oficial de calendário econômico for integrada.', sM: '<b>Estrutura completa prevista (8 a 12 páginas):</b> resumo; panorama; mercados; tendências históricas; inflação e juros; comércio internacional; commodities; indústria e mineração; logística e energia; cenários; implicações; conclusões.' }
+  }[L];
+  function t(k, v) { var x = U[k]; if (v) for (var y in v) x = x.split('{' + y + '}').join(v[y]); return x; }
+  var MES = U.MES, DIAS = U.DIAS;
+  function nf(n, d) { return new Intl.NumberFormat({ es: 'es-CL', en: 'en-US', pt: 'pt-BR' }[L], { minimumFractionDigits: d, maximumFractionDigits: d }).format(n); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function fd(d) { if (!d) return '—'; return +d.slice(8, 10) + ' ' + MES[+d.slice(5, 7) - 1].slice(0, 3) + ' ' + d.slice(0, 4); }
-  function flong(d) { var t = new Date(d + 'T12:00:00Z'); var s = DIAS[t.getUTCDay()] + ' ' + t.getUTCDate() + ' de ' + MES[t.getUTCMonth()] + ' de ' + t.getUTCFullYear(); return s.charAt(0).toUpperCase() + s.slice(1); }
+  function fd(d) { if (!d) return '—'; var m = MES[+d.slice(5, 7) - 1].slice(0, 3); return L === 'en' ? m + ' ' + (+d.slice(8, 10)) + ', ' + d.slice(0, 4) : +d.slice(8, 10) + ' ' + m + ' ' + d.slice(0, 4); }
+  function flong(d) { var t2 = new Date(d + 'T12:00:00Z'), s; if (L === 'en') s = DIAS[t2.getUTCDay()] + ', ' + MES[t2.getUTCMonth()] + ' ' + t2.getUTCDate() + ', ' + t2.getUTCFullYear(); else s = DIAS[t2.getUTCDay()] + ', ' + t2.getUTCDate() + ' de ' + MES[t2.getUTCMonth()] + ' de ' + t2.getUTCFullYear(); if (L === 'es') s = s.replace(',', ''); return s.charAt(0).toUpperCase() + s.slice(1); }
   function chg(v, u) { if (v == null || !isFinite(v)) return '<span class="flat">—</span>'; var r = +v.toFixed(2); var c = r > 0 ? 'up' : r < 0 ? 'dn' : 'flat'; return '<span class="' + c + '">' + (r > 0 ? '▲ +' : r < 0 ? '▼ −' : '') + nf(Math.abs(r), 2) + (u || '%') + '</span>'; }
-  function cutTxt() { var c = new Date(R.corte); return fd(R.corte.slice(0, 10)) + ', ' + R.corte.slice(11, 16) + ' (Santiago)'; }
+  function cutTxt() { return fd(R.corte.slice(0, 10)) + ', ' + R.corte.slice(11, 16) + ' (' + U.santiago + ')'; }
   function mast(name, sub) {
     return '<header class="mast"><img src="../../logo-mark.png" alt=""><div><div class="name"><span>MetisOps</span>Pulse <span style="font-style:italic;font-weight:600;color:var(--ink);font-size:30pt;margin:0">' + name + '</span></div><div class="desc">Economic Intelligence</div></div>' +
-      '<div class="meta"><b>' + esc(sub) + '</b><br>' + (X.edicion ? 'Edición N.º ' + X.edicion + ' · ' : '') + esc(R.codigo) + '<br>Corte de datos: ' + cutTxt() + (X.prototipo ? '<br><span class="proto">Muestra de diseño</span>' : '') + '</div></header>';
+      '<div class="meta"><b>' + esc(sub) + '</b><br>' + (X.edicion ? t('ed', { n: X.edicion }) : '') + esc(R.codigo) + '<br>' + U.cut + cutTxt() + (X.prototipo ? '<br><span class="proto">' + U.sample + '</span>' : '') + '</div></header>';
   }
   function chart(series, opt) {
     var host = document.createElement('div'); host.className = 'chart'; host.style.width = (opt.w || 330) + 'px'; document.body.appendChild(host);
-    PulseCharts.lineChart(host, { series: series, lang: 'es', height: opt.h || 150, ref: opt.ref, fmt: opt.fmt || function (v) { return nf(v, 0); }, date: fd });
+    PulseCharts.lineChart(host, { series: series, lang: L, height: opt.h || 150, ref: opt.ref, fmt: opt.fmt || function (v) { return nf(v, 0); }, date: fd });
     var tip = host.querySelector('.pc-tip'); if (tip) tip.remove();
     var cur = host.querySelector('.pc-cur'); if (cur) cur.remove();
     var html = host.innerHTML; host.remove(); return '<div class="chart">' + html + '</div>';
@@ -131,13 +180,13 @@ Promise.all(['400 12px "Source Serif 4"', '600 12px "Source Serif 4"', 'italic 4
   // Recorta varias series a una fecha de inicio común antes de normalizarlas en base 100.
   function common(list) { var st = list.reduce(function (m, s) { return s.length && s[0].d > m ? s[0].d : m; }, ''); return list.map(function (s) { return b100(s.filter(function (p) { return p.d >= st; })); }); }
   function monitorTable() {
-    return '<table class="t"><thead><tr><th>Indicador</th><th class="r">Valor</th><th class="r">Var.</th><th class="r">Fecha</th></tr></thead><tbody>' +
+    return '<table class="t"><thead><tr><th>' + U.ind + '</th><th class="r">' + U.val + '</th><th class="r">' + U.chg + '</th><th class="r">' + U.date + '</th></tr></thead><tbody>' +
       R.monitor.map(function (m) {
-        return '<tr><td>' + esc(m.nombre) + '<small>' + esc(m.unidad) + '</small></td><td class="r">' + (m.valor == null ? '<span class="flat">s/d</span>' : esc(m.valor_txt)) + '</td><td class="r">' + chg(m.var) + (m.desde ? '<small>vs. ' + fd(m.desde) + '</small>' : '') + '</td><td class="r">' + fd(m.fecha) + '</td></tr>';
+        return '<tr><td>' + esc(m.nombre) + '<small>' + esc(m.unidad) + '</small></td><td class="r">' + (m.valor == null ? '<span class="flat">' + U.nd + '</span>' : esc(m.valor_txt)) + '</td><td class="r">' + chg(m.var) + (m.desde ? '<small>' + U.vs + ' ' + fd(m.desde) + '</small>' : '') + '</td><td class="r">' + fd(m.fecha) + '</td></tr>';
       }).join('') + '</tbody></table>';
   }
   function chileTable() {
-    return '<table class="t"><thead><tr><th>Indicador</th><th class="r">Valor</th><th class="r">Referencia</th></tr></thead><tbody>' +
+    return '<table class="t"><thead><tr><th>' + U.ind + '</th><th class="r">' + U.val + '</th><th class="r">' + U.ref + '</th></tr></thead><tbody>' +
       R.chile.map(function (k) { return '<tr><td>' + esc(k.nombre) + '</td><td class="r">' + esc(k.valor_txt) + '</td><td class="r">' + esc(k.ref) + '</td></tr>'; }).join('') + '</tbody></table>';
   }
   // Los enlaces completos de cada noticia quedan en la instantánea JSON de la edición y en la biblioteca web.
@@ -145,17 +194,16 @@ Promise.all(['400 12px "Source Serif 4"', '600 12px "Source Serif 4"', 'italic 4
     return list.map(function (n) { return '<div class="news"><div class="k">' + esc(n.tema) + '<span>' + fd(n.fecha) + ' · ' + esc(n.fuente) + '</span></div><h3>' + esc(n.titular) + '</h3><p>' + esc(n.resumen) + '</p></div>'; }).join('');
   }
   function sources(extra) {
-    return '<section><h2>Fuentes y metodología</h2><div class="method">' +
-      '<p style="margin:0 0 4px"><b>Indicadores de Chile:</b> Banco Central de Chile, INE y SII (vía mindicador.cl). <b>Materias primas, fletes, divisas e índices:</b> según la fuente indicada en cada dato. <b>Noticias:</b> medios citados; enlaces en metisops.cl/pulse.</p>' +
-      '<p style="margin:0 0 4px"><b>Variaciones:</b> en % para niveles y en puntos porcentuales para tasas; respecto de la observación anterior registrada por MetisOps Pulse con la misma fuente. Cuando la observación anterior no es del día hábil previo, se indica su fecha.</p>' +
-      (extra || '') + '<p style="margin:0 0 4px"><b>Redacción:</b> ' + esc(X.nota_redaccion || '') + '</p>' +
-      '<p style="margin:0">Datos con corte al ' + cutTxt() + '. Esta edición conserva los datos con que fue publicada. Información general; no constituye recomendación de inversión. © 2026 MetisOps · www.metisops.cl</p></div></section>';
+    return '<section><h2>' + U.srch + '</h2><div class="method">' +
+      '<p style="margin:0 0 4px">' + U.s1 + '</p>' + '<p style="margin:0 0 4px">' + U.s2 + '</p>' +
+      (extra || '') + '<p style="margin:0 0 4px">' + U.s3 + esc(X.nota_redaccion || '') + '</p>' +
+      '<p style="margin:0">' + t('s4', { c: cutTxt() }) + '</p></div></section>';
   }
 
   function mast2(name, sub) {
     return '<header class="mast2"><div class="top"><img src="../../logo-mark.png" alt=""><span class="sep"></span><b>MetisOps</b><span class="rule"></span></div>' +
       '<div class="bb"><div class="name">Pulse <span>' + name + '</span></div><div class="desc">Economic Intelligence</div></div>' +
-      '<div class="meta"><b>' + esc(sub) + '</b><br>' + (X.edicion ? 'Edición N.º ' + X.edicion + ' · ' : '') + esc(R.codigo) + '<br>Corte de datos: ' + cutTxt() + (X.prototipo ? '<br><span class="proto">Muestra de diseño</span>' : '') + '</div></header>';
+      '<div class="meta"><b>' + esc(sub) + '</b><br>' + (X.edicion ? t('ed', { n: X.edicion }) : '') + esc(R.codigo) + '<br>' + U.cut + cutTxt() + (X.prototipo ? '<br><span class="proto">' + U.sample + '</span>' : '') + '</div></header>';
   }
   function page(html, fill) { return '<div class="page">' + html + (fill ? '<div class="fill" data-fill="' + fill.kind + '" data-id="' + fill.id + '">' + (fill.head || '') + '<div class="slot"></div>' + (fill.foot || '') + '</div>' : '') + '</div>'; }
   function figsHTML(list) {
@@ -165,53 +213,53 @@ Promise.all(['400 12px "Source Serif 4"', '600 12px "Source Serif 4"', 'italic 4
   var pages = [];
   if (R.tipo === 'daily') {
     var cs = common([R.series.dolar || [], R.series.libra_cobre || [], R.series.brent || []]);
-    FILL.d1 = { series: [{ label: 'Dólar', color: '#222220', s: cs[0], width: 1.4 }, { label: 'Cobre', color: '#A04832', s: cs[1], width: 2 }, { label: 'Brent', color: '#92918B', s: cs[2], width: 1.4 }], ref: 100 };
+    FILL.d1 = { series: [{ label: U.dol, color: '#222220', s: cs[0], width: 1.4 }, { label: U.cu, color: '#A04832', s: cs[1], width: 2 }, { label: 'Brent', color: '#92918B', s: cs[2], width: 1.4 }], ref: 100 };
     pages.push(page(mast2('Daily', flong(R.fecha)) +
       '<h1>' + esc(X.titular) + '</h1><p class="bajada">' + esc(X.bajada) + '</p>' +
-      '<section class="cols"><div><h2>Resumen ejecutivo</h2><ul class="res">' + X.resumen.map(function (r) { return '<li><b>' + esc(r[0]) + '</b>' + esc(r[1]) + ' <i>' + esc(r[2]) + '</i></li>'; }).join('') + '</ul></div>' +
-      '<div><h2>Monitor de mercados</h2>' + monitorTable() + '</div></section>',
-      { kind: 'chart', id: 'd1', head: '<h2>Dólar, cobre y Brent desde mediados de noviembre <small>base 100</small></h2>',
-        foot: legend([{ label: 'Dólar (' + (R.series_def.dolar || '') + ')', color: '#222220' }, { label: 'Cobre', color: '#A04832' }, { label: 'Petróleo Brent', color: '#92918B' }]) + '<p class="src">Base 100 = ' + fd((cs[0][0] || {}).d) + '. Fuente: registro diario de MetisOps Pulse (Banco Central de Chile; ICE según fuente diaria).</p>' }));
+      '<section class="cols"><div><h2>' + U.res + '</h2><ul class="res">' + X.resumen.map(function (r) { return '<li><b>' + esc(r[0]) + '</b>' + esc(r[1]) + ' <i>' + esc(r[2]) + '</i></li>'; }).join('') + '</ul></div>' +
+      '<div><h2>' + U.mon + '</h2>' + monitorTable() + '</div></section>',
+      { kind: 'chart', id: 'd1', head: '<h2>' + U.d1h + ' <small>base 100</small></h2>',
+        foot: legend([{ label: U.dol + (R.series_def.dolar ? ' (' + R.series_def.dolar + ')' : ''), color: '#222220' }, { label: U.cu, color: '#A04832' }, { label: U.brent, color: '#92918B' }]) + '<p class="src">' + t('b100', { d: fd((cs[0][0] || {}).d) }) + '</p>' }));
     pages.push(page(
-      '<section class="cols" style="margin-top:0"><div><h2>Implicancias para las empresas <small>Lectura MetisOps</small></h2><div class="box">' + X.implicancias.map(function (r) { return '<div class="it"><b>' + esc(r[0]) + '</b><p>' + esc(r[1]) + '</p></div>'; }).join('') + '</div></div>' +
-      '<div><h2>Indicadores de Chile</h2>' + chileTable() + '</div></section>' +
-      '<section><h2>Noticias del período</h2><div class="cols2">' + newsList(R.news) + '</div></section>' + sourcesCompact(),
-      { kind: 'figs', id: 'd2', head: '<h2>La jornada en cifras</h2>', foot: '' }));
+      '<section class="cols" style="margin-top:0"><div><h2>' + U.imp + ' <small>' + U.read + '</small></h2><div class="box">' + X.implicancias.map(function (r) { return '<div class="it"><b>' + esc(r[0]) + '</b><p>' + esc(r[1]) + '</p></div>'; }).join('') + '</div></div>' +
+      '<div><h2>' + U.chile + '</h2>' + chileTable() + '</div></section>' +
+      '<section><h2>' + U.news + '</h2><div class="cols2">' + newsList(R.news) + '</div></section>' + sourcesCompact(),
+      { kind: 'figs', id: 'd2', head: '<h2>' + U.day + '</h2>', foot: '' }));
     FILL.d2 = R.cifras;
   }
   if (R.tipo === 'weekly') {
     var W = R.semana;
-    pages.push(page(mast2('Weekly', 'Semana del ' + fd(X.desde) + ' al ' + fd(X.hasta)) +
+    pages.push(page(mast2('Weekly', t('week', { a: fd(X.desde), b: fd(X.hasta) })) +
       '<h1>' + esc(X.titular) + '</h1>' +
-      '<section><h2>Balance de la semana</h2><div class="cols2">' + X.balance.map(function (p) { return '<p class="body">' + esc(p) + '</p>'; }).join('') + '</div></section>' +
-      '<section><h2>La semana en cifras <small>cierre ' + fd(X.base) + ' → ' + fd(X.hasta) + '</small></h2><table class="t"><thead><tr><th>Indicador</th><th class="r">Semana anterior</th><th class="r">Esta semana</th><th class="r">Variación</th><th>Fuente</th></tr></thead><tbody>' +
+      '<section><h2>' + U.bal + '</h2><div class="cols2">' + X.balance.map(function (p) { return '<p class="body">' + esc(p) + '</p>'; }).join('') + '</div></section>' +
+      '<section><h2>' + U.wnum + ' <small>' + U.close + ' ' + fd(X.base) + ' → ' + fd(X.hasta) + '</small></h2><table class="t"><thead><tr><th>' + U.ind + '</th><th class="r">' + U.prevw + '</th><th class="r">' + U.thisw + '</th><th class="r">' + U.var + '</th><th>' + U.src + '</th></tr></thead><tbody>' +
       W.map(function (w) { return '<tr><td>' + esc(w.nombre) + '<small>' + esc(w.unidad) + '</small></td><td class="r">' + esc(w.a_txt) + '<small>' + fd(w.a_d) + '</small></td><td class="r">' + esc(w.b_txt) + '<small>' + fd(w.b_d) + '</small></td><td class="r">' + chg(w.var) + '</td><td><small style="font-size:7pt">' + esc(w.fuente) + '</small></td></tr>'; }).join('') +
-      '</tbody></table><p class="src">Variación entre la última observación de cada semana con la misma fuente. El euro y el bitcoin se omiten porque sus registros no son comparables entre semanas.</p></section>',
-      { kind: 'figs', id: 'w1', head: '<h2>Lo que movió la semana</h2>' }));
-    FILL.w1 = W.filter(function (w) { return w.var != null; }).slice(0, 6).map(function (w) { return { l: w.nombre, v: w.b_txt, c: w.var, n: 'vs. ' + w.a_txt + ' (' + fd(w.a_d) + ')' }; });
+      '</tbody></table><p class="src">' + U.wnote + '</p></section>',
+      { kind: 'figs', id: 'w1', head: '<h2>' + U.moved + '</h2>' }));
+    FILL.w1 = W.filter(function (w) { return w.var != null; }).slice(0, 6).map(function (w) { return { l: w.nombre, v: w.b_txt, c: w.var, n: U.vs + ' ' + w.a_txt + ' (' + fd(w.a_d) + ')' }; });
     pages.push(page(
-      '<section style="margin-top:0"><h2>Análisis sectorial</h2><div class="cols2">' + X.sectorial.map(function (r) { return '<p class="body"><b style="font:600 7pt/1 Inter,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--terra)">' + esc(r[0]) + '</b><br>' + esc(r[1]) + '</p>'; }).join('') + '</div></section>' +
-      '<section class="cols"><div><h2>Riesgos <small>Lectura MetisOps</small></h2><div class="box">' + X.riesgos.map(function (r) { return '<div class="it"><p>' + esc(r) + '</p></div>'; }).join('') + '</div></div>' +
-      '<div><h2>Oportunidades <small>Lectura MetisOps</small></h2><div class="box">' + X.oportunidades.map(function (r) { return '<div class="it"><p>' + esc(r) + '</p></div>'; }).join('') + '</div></div></section>',
-      { kind: 'minis', id: 'w2', head: '<h2>Evolución desde mediados de noviembre <small>registro MetisOps Pulse</small></h2>', foot: '<p class="src">Observaciones diarias o semanales registradas por MetisOps Pulse con la fuente indicada en cada fecha. El dólar combina dólar observado y cierres de mercado según la fuente diaria disponible.</p>' }));
+      '<section style="margin-top:0"><h2>' + U.sect + '</h2><div class="cols2">' + X.sectorial.map(function (r) { return '<p class="body"><b style="font:600 7pt/1 Inter,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--terra)">' + esc(r[0]) + '</b><br>' + esc(r[1]) + '</p>'; }).join('') + '</div></section>' +
+      '<section class="cols"><div><h2>' + U.risk + ' <small>' + U.read + '</small></h2><div class="box">' + X.riesgos.map(function (r) { return '<div class="it"><p>' + esc(r) + '</p></div>'; }).join('') + '</div></div>' +
+      '<div><h2>' + U.opp + ' <small>' + U.read + '</small></h2><div class="box">' + X.oportunidades.map(function (r) { return '<div class="it"><p>' + esc(r) + '</p></div>'; }).join('') + '</div></div></section>',
+      { kind: 'minis', id: 'w2', head: '<h2>' + U.evo + ' <small>' + U.own + '</small></h2>', foot: '<p class="src">' + U.evonote + '</p>' }));
     FILL.w2 = R.minis;
     pages.push(page(
-      '<section style="margin-top:0"><h2>Principales noticias de la semana</h2><div class="cols2">' + newsList(R.news) + '</div></section>' +
-      '<section><h2>Agenda de la semana siguiente</h2><table class="t"><tbody>' + X.agenda.map(function (a) { return '<tr><td style="width:34%"><b>' + esc(a[0]) + '</b></td><td>' + esc(a[1]) + '</td></tr>'; }).join('') + '</tbody></table></section>' + sourcesCompact(),
-      { kind: 'quote', id: 'w3', head: '<h2>La pregunta de la semana <small>MetisOps en LinkedIn</small></h2>' }));
+      '<section style="margin-top:0"><h2>' + U.wnews + '</h2><div class="cols2">' + newsList(R.news) + '</div></section>' +
+      '<section><h2>' + U.agenda + '</h2><table class="t"><tbody>' + X.agenda.map(function (a) { return '<tr><td style="width:34%"><b>' + esc(a[0]) + '</b></td><td>' + esc(a[1]) + '</td></tr>'; }).join('') + '</tbody></table></section>' + sourcesCompact(),
+      { kind: 'quote', id: 'w3', head: '<h2>' + U.q + ' <small>' + U.qli + '</small></h2>' }));
     FILL.w3 = R.pregunta;
   }
   if (R.tipo === 'monthly') {
     var cm = common([R.series.libra_cobre || [], R.series.dolar || []]);
-    FILL.m1 = { series: [{ label: 'Cobre', color: '#A04832', s: cm[0], width: 2 }, { label: 'Dólar', color: '#222220', s: cm[1], width: 1.4 }], ref: 100 };
-    pages.push(page(mast2('Monthly', MES[+X.mes.slice(5, 7) - 1].replace(/^./, function (c) { return c.toUpperCase(); }) + ' de ' + X.mes.slice(0, 4)) +
+    FILL.m1 = { series: [{ label: U.cu, color: '#A04832', s: cm[0], width: 2 }, { label: U.dol, color: '#222220', s: cm[1], width: 1.4 }], ref: 100 };
+    pages.push(page(mast2('Monthly', t('monthOf', { m: MES[+X.mes.slice(5, 7) - 1].replace(/^./, function (c) { return c.toUpperCase(); }), y: X.mes.slice(0, 4) })) +
       '<p class="aviso">' + esc(X.aviso) + '</p><h1>' + esc(X.titular) + '</h1>' +
-      '<section><h2>Resumen macroeconómico</h2><ul class="res" style="column-count:2;column-gap:18px">' + X.resumen.map(function (r) { return '<li style="break-inside:avoid">' + esc(r) + '</li>'; }).join('') + '</ul></section>',
-      { kind: 'chart', id: 'm1', head: '<h2>Cobre y dólar en noviembre <small>base 100</small></h2>', foot: legend([{ label: 'Cobre', color: '#A04832' }, { label: 'Dólar', color: '#222220' }]) + '<p class="src">Base 100 = primer dato común. Registro diario de MetisOps Pulse (Banco Central de Chile; dólar observado o cierre según fuente diaria).</p>' }));
+      '<section><h2>' + U.mres + '</h2><ul class="res" style="column-count:2;column-gap:18px">' + X.resumen.map(function (r) { return '<li style="break-inside:avoid">' + esc(r) + '</li>'; }).join('') + '</ul></section>',
+      { kind: 'chart', id: 'm1', head: '<h2>' + U.m1h + ' <small>base 100</small></h2>', foot: legend([{ label: U.cu, color: '#A04832' }, { label: U.dol, color: '#222220' }]) + '<p class="src">' + U.m1n + '</p>' }));
     pages.push(page(
-      '<section style="margin-top:0"><h2>Panorama nacional e internacional</h2><div class="cols2">' + X.secciones.map(function (s) { return '<p class="body"><b style="font:600 7pt/1 Inter,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--terra)">' + esc(s[0]) + '</b><br>' + (s[2] === 'pendiente' ? '<span class="pend">' + esc(s[1]) + '</span>' : esc(s[1])) + '</p>'; }).join('') + '</div></section>' +
-      '<section><h2>Implicancias para las organizaciones <small>Lectura MetisOps</small></h2><div class="box">' + X.implicancias.map(function (r) { return '<div class="it"><p>' + esc(r) + '</p></div>'; }).join('') + '</div></section>' + sourcesCompact(),
-      { kind: 'figs', id: 'm2', head: '<h2>Noviembre en cifras</h2>' }));
+      '<section style="margin-top:0"><h2>' + U.pan + '</h2><div class="cols2">' + X.secciones.map(function (s) { return '<p class="body"><b style="font:600 7pt/1 Inter,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--terra)">' + esc(s[0]) + '</b><br>' + (s[2] === 'pendiente' ? '<span class="pend" data-p="' + U.pend + '">' + esc(s[1]) + '</span>' : esc(s[1])) + '</p>'; }).join('') + '</div></section>' +
+      '<section><h2>' + U.impo + ' <small>' + U.read + '</small></h2><div class="box">' + X.implicancias.map(function (r) { return '<div class="it"><p>' + esc(r) + '</p></div>'; }).join('') + '</div></section>' + sourcesCompact(),
+      { kind: 'figs', id: 'm2', head: '<h2>' + U.mnum + '</h2>' }));
     FILL.m2 = R.cifras;
   }
   function sourcesCompact() { return '<section style="margin-top:10px">' + sources().replace(/^<section>|<\/section>$/g, '') + '</section>'; }
@@ -239,7 +287,7 @@ Promise.all(['400 12px "Source Serif 4"', '600 12px "Source Serif 4"', 'italic 4
     }
     if (kind === 'quote') {
       slot.style.display = 'flex';
-      slot.innerHTML = '<div class="quote"><p>' + esc(cfg.texto) + '</p><small>' + esc(cfg.tema || '') + ' · publicada el ' + fd(cfg.fecha) + (cfg.url ? ' · ' + esc(cfg.url) : '') + '</small></div>';
+      slot.innerHTML = '<div class="quote"><p>' + esc(cfg.texto) + '</p><small>' + esc(cfg.tema || '') + ' · ' + U.pub + ' ' + fd(cfg.fecha) + (cfg.url ? ' · ' + esc(cfg.url) : '') + '</small></div>';
       slot.style.setProperty('--fq', Math.max(16, Math.min(34, H * 0.11)) + 'px');
     }
   });

@@ -1,0 +1,23 @@
+{
+  "codigo": "PD-20261207",
+  "tipo": "daily",
+  "edicion": 1,
+  "fecha": "2026-12-07",
+  "corte": "2026-12-07T18:00:00-03:00",
+  "titular": "Petróleo fecha a semana em baixa e a OCDE corta sua projeção para o Chile",
+  "bajada": "O mercado começa a semana com o petróleo abaixo de US$ 92, o frete marítimo em alta e sinais mistos para a mineração: menor atividade em 2026 e um novo investimento de grande porte em Vicuña.",
+  "resumen": [
+    ["Petróleo", "O Brent fechou na sexta-feira, 4 de dezembro, em US$ 91,63 por barril (−1,41%) e o WTI em US$ 83,15 (−1,43%), pressionados pela maior oferta dos Estados Unidos.", "The Star (Reuters)"],
+    ["Atividade", "A OCDE projeta que o PIB do Chile vai encolher 0,6% em 2026, 2,3 pontos abaixo de sua estimativa de junho, pela fraqueza da mineração; para 2027 espera alta de 2,3%.", "Reporte Minero"],
+    ["Mercados globais", "O S&P 500 caiu 1,5% na sexta-feira, para 7.297,07 pontos, após um relatório mostrar a perda de 6.000 empregos em novembro nos Estados Unidos; o ouro subiu 1,63%, para US$ 3.793,40 a onça.", "AP · Kitco"],
+    ["Fretes", "O índice WCI da Drewry subiu 7% na quinta-feira, dia 3, para US$ 4.308 por contêiner de 40 pés, puxado pela rota Xangai-Roterdã (+15%).", "Drewry"],
+    ["Mineração", "Lundin Mining e BHP aprovaram US$ 8,7 bilhões para a Etapa 1 de Vicuña, com primeira produção prevista para o segundo semestre de 2030.", "Reporte Minero"]
+  ],
+  "implicancias": [
+    ["Transporte rodoviário", "Se a queda do petróleo se mantiver, ela deve chegar ao diesel local pelos preços de paridade e pelo MEPCO, com defasagem. É um bom momento para verificar se as fórmulas de reajuste de fretes repassam as quedas com a mesma regra das altas."],
+    ["Importações da Ásia", "O frete Ásia-Europa ficou mais caro na última semana. Quem importa da Ásia pode revisar as premissas de frete e de prazos de entrega nos orçamentos de 2027."],
+    ["Fornecedores da mineração", "A contração projetada pela OCDE reflete a menor atividade da mineração, enquanto projetos como Vicuña sustentam o investimento de médio prazo. Para a cadeia de fornecedores, o sinal é de uma demanda mais seletiva no curto prazo."]
+  ],
+  "dolar_observado": { "valor": 1035.9, "fecha": "2026-12-07", "anterior": 1026.1, "fecha_anterior": "2026-12-04", "fuente": "Banco Central do Chile, via mindicador.cl" },
+  "nota_redaccion": "Resumo e implicações redigidos com apoio de inteligência artificial a partir das fontes citadas e traduzidos automaticamente da edição em espanhol; números verificados em cada fonte. As implicações são interpretação da MetisOps, não previsões nem recomendações de investimento."
+}

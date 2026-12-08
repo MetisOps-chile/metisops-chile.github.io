@@ -1,0 +1,456 @@
+{
+ "codigo": "PW-2026-49",
+ "lang": "en",
+ "tipo": "weekly",
+ "fecha": "2026-12-07",
+ "corte": "2026-12-07T18:00:00-03:00",
+ "textos": {
+  "codigo": "PW-2026-49",
+  "tipo": "weekly",
+  "edicion": 1,
+  "desde": "2026-11-30",
+  "hasta": "2026-12-04",
+  "base": "2026-11-27",
+  "fecha": "2026-12-07",
+  "corte": "2026-12-07T18:00:00-03:00",
+  "tema_semana": "Capital discipline",
+  "titular": "A week of lower crude, rising gold and rebounding freight",
+  "balance": [
+   "Between November 30 and December 4, the observed dollar fell 1.1% (from CLP 1,037.91 to CLP 1,026.10), copper slipped 1.6% to US$ 5.49 a pound, and Brent dropped 4.0% to US$ 91.63 a barrel. In the other direction, gold rose 3.8% and Drewry's container freight index 6.8%, after five consecutive weekly declines.",
+   "In Chile, October's Imacec fell 1.7%, its fourth month in negative territory, with unemployment at 10.0% in the August-October quarter. The OECD projects a 0.6% GDP contraction in 2026 because of weak mining. On the corporate side, Lundin Mining and BHP approved US$ 8.7 billion for Stage 1 of Vicuña."
+  ],
+  "dolar_observado": {
+   "inicio": 1037.91,
+   "fecha_inicio": "2026-11-27",
+   "fuente_inicio": "Duplos (observed dollar)",
+   "fin": 1026.1,
+   "fecha_fin": "2026-12-04",
+   "fuente_fin": "Central Bank of Chile, via mindicador.cl"
+  },
+  "sectorial": [
+   [
+    "Mining",
+    "Copper remains about 11% below its November 13 level (US$ 6.17), amid weaker mining activity in Chile. The approval of Vicuña shows that long-term investment is still moving ahead."
+   ],
+   [
+    "Energy and fuels",
+    "Crude ended the week lower on higher US supply. In Chile, from December 3 gasoline fell CLP 33.5 per litre and diesel was unchanged."
+   ],
+   [
+    "Logistics and ports",
+    "Ocean freight rebounded on the Asia-Europe route. A study commissioned by Camport identifies expanding Valparaíso as the most efficient option to handle one million additional TEU by 2050."
+   ]
+  ],
+  "riesgos": [
+   "A persistently lower copper price puts pressure on fiscal revenue and on mining companies' spending plans.",
+   "If the rebound in ocean freight lasts, it will raise the cost of imports from Asia with the lag built into transport contracts."
+  ],
+  "oportunidades": [
+   "Lower crude, if it reaches local diesel, eases road transport costs.",
+   "Construction at Vicuña, which ramps up from 2027, opens demand for services, transport and supplies."
+  ],
+  "agenda": [
+   [
+    "Monday, December 7",
+    "November CPI (INE)."
+   ],
+   [
+    "Wednesday, December 9",
+    "Weekly fuel price report (ENAP)."
+   ],
+   [
+    "Thursday, December 10",
+    "World Container Index (Drewry)."
+   ]
+  ],
+  "nota_redaccion": "Texts written with the support of artificial intelligence from the sources cited and machine-translated from the Spanish edition; figures checked against each source or calculated from the MetisOps Pulse daily record. Risks and opportunities are MetisOps' interpretation, not forecasts or investment advice."
+ },
+ "series": {},
+ "series_def": {},
+ "semana": [
+  {
+   "nombre": "Observed dollar",
+   "unidad": "CLP per US$",
+   "a_txt": "$1,037.91",
+   "a_d": "2026-11-27",
+   "b_txt": "$1,026.10",
+   "b_d": "2026-12-04",
+   "var": -1.1378635912555168,
+   "fuente": "Duplos (observed dollar); Central Bank of Chile, via mindicador.cl"
+  },
+  {
+   "nombre": "Copper",
+   "unidad": "US$ per lb",
+   "a_txt": "US$ 5.58",
+   "a_d": "2026-11-27",
+   "b_txt": "US$ 5.49",
+   "b_d": "2026-12-04",
+   "var": -1.6129032258064502,
+   "fuente": "Central Bank of Chile (LME)"
+  },
+  {
+   "nombre": "Brent crude",
+   "unidad": "US$ per barrel",
+   "a_txt": "US$ 95.44",
+   "a_d": "2026-11-27",
+   "b_txt": "US$ 91.63",
+   "b_d": "2026-12-04",
+   "var": -3.992036881810568,
+   "fuente": "The Star (Reuters), ICE"
+  },
+  {
+   "nombre": "WTI crude",
+   "unidad": "US$ per barrel",
+   "a_txt": "US$ 83.08",
+   "a_d": "2026-11-27",
+   "b_txt": "US$ 83.15",
+   "b_d": "2026-12-04",
+   "var": 0.08425613866154258,
+   "fuente": "The Star (Reuters), NYMEX"
+  },
+  {
+   "nombre": "Gold",
+   "unidad": "US$ per ounce",
+   "a_txt": "US$ 3,653.43",
+   "a_d": "2026-11-27",
+   "b_txt": "US$ 3,793.40",
+   "b_d": "2026-12-04",
+   "var": 3.8311942475974803,
+   "fuente": "Kitco"
+  },
+  {
+   "nombre": "Lithium carbonate",
+   "unidad": "US$ per tonne",
+   "a_txt": "US$ 12,927",
+   "a_d": "2026-11-26",
+   "b_txt": "US$ 13,070",
+   "b_d": "2026-12-04",
+   "var": 1.106211804749746,
+   "fuente": "GFEX vía metalcharts.org"
+  },
+  {
+   "nombre": "40ft container freight (WCI)",
+   "unidad": "US$ per FEU",
+   "a_txt": "US$ 4,032",
+   "a_d": "2026-11-26",
+   "b_txt": "US$ 4,308",
+   "b_d": "2026-12-03",
+   "var": 6.845238095238093,
+   "fuente": "Drewry"
+  },
+  {
+   "nombre": "Unidad de Fomento (UF)",
+   "unidad": "pesos",
+   "a_txt": "$41,419.22",
+   "a_d": "2026-11-27",
+   "b_txt": "$41,460.56",
+   "b_d": "2026-12-03",
+   "var": 0.09980873613746333,
+   "fuente": "Central Bank of Chile · SII"
+  }
+ ],
+ "minis": [
+  {
+   "nombre": "Dollar",
+   "unidad": "CLP per US$",
+   "color": "#222220",
+   "dec": 0,
+   "s": [
+    {
+     "d": "2026-11-16",
+     "v": 997.71
+    },
+    {
+     "d": "2026-11-18",
+     "v": 996.68
+    },
+    {
+     "d": "2026-11-19",
+     "v": 1012.1
+    },
+    {
+     "d": "2026-11-20",
+     "v": 1020.4
+    },
+    {
+     "d": "2026-11-23",
+     "v": 1017.17
+    },
+    {
+     "d": "2026-11-24",
+     "v": 1017.66
+    },
+    {
+     "d": "2026-11-26",
+     "v": 1044.08
+    },
+    {
+     "d": "2026-11-27",
+     "v": 1037.91
+    },
+    {
+     "d": "2026-11-30",
+     "v": 1033.62
+    },
+    {
+     "d": "2026-12-02",
+     "v": 1031.93
+    },
+    {
+     "d": "2026-12-03",
+     "v": 1024.61
+    },
+    {
+     "d": "2026-12-04",
+     "v": 1034.7
+    }
+   ]
+  },
+  {
+   "nombre": "Copper",
+   "unidad": "US$ per lb",
+   "color": "#A04832",
+   "dec": 2,
+   "s": [
+    {
+     "d": "2026-11-13",
+     "v": 6.17
+    },
+    {
+     "d": "2026-11-16",
+     "v": 6.06
+    },
+    {
+     "d": "2026-11-17",
+     "v": 5.99
+    },
+    {
+     "d": "2026-11-18",
+     "v": 5.78
+    },
+    {
+     "d": "2026-11-19",
+     "v": 5.7
+    },
+    {
+     "d": "2026-11-20",
+     "v": 5.55
+    },
+    {
+     "d": "2026-11-23",
+     "v": 5.51
+    },
+    {
+     "d": "2026-11-24",
+     "v": 5.46
+    },
+    {
+     "d": "2026-11-25",
+     "v": 5.31
+    },
+    {
+     "d": "2026-11-26",
+     "v": 5.43
+    },
+    {
+     "d": "2026-11-27",
+     "v": 5.58
+    },
+    {
+     "d": "2026-11-30",
+     "v": 5.52
+    },
+    {
+     "d": "2026-12-01",
+     "v": 5.58
+    },
+    {
+     "d": "2026-12-02",
+     "v": 5.58
+    },
+    {
+     "d": "2026-12-04",
+     "v": 5.49
+    }
+   ]
+  },
+  {
+   "nombre": "Brent crude",
+   "unidad": "US$ per barrel",
+   "color": "#45433F",
+   "dec": 0,
+   "s": [
+    {
+     "d": "2026-11-16",
+     "v": 95.89,
+     "f": "RTÉ (Reuters, ICE)"
+    },
+    {
+     "d": "2026-11-17",
+     "v": 93.14,
+     "f": "Rigzone (ICE)"
+    },
+    {
+     "d": "2026-11-18",
+     "v": 91.95,
+     "f": "Rigzone (ICE)"
+    },
+    {
+     "d": "2026-11-19",
+     "v": 91.98,
+     "f": "Rigzone (ICE)"
+    },
+    {
+     "d": "2026-11-20",
+     "v": 92.57,
+     "f": "Yahoo Finance (ICE)"
+    },
+    {
+     "d": "2026-11-23",
+     "v": 89.37,
+     "f": "Newsquawk (ICE)"
+    },
+    {
+     "d": "2026-11-24",
+     "v": 91.4,
+     "f": "Goodman Macro (ICE)"
+    },
+    {
+     "d": "2026-11-25",
+     "v": 90.91,
+     "f": "Investing.com (ICE)"
+    },
+    {
+     "d": "2026-11-26",
+     "v": 96.57,
+     "f": "The Nation (ICE)"
+    },
+    {
+     "d": "2026-11-27",
+     "v": 95.44,
+     "f": "Reuters (Hawaii Tribune-Herald), ICE"
+    },
+    {
+     "d": "2026-11-30",
+     "v": 96.37,
+     "f": "Grafa (Reuters), ICE"
+    },
+    {
+     "d": "2026-12-01",
+     "v": 92.15,
+     "f": "Trading Economics, ICE"
+    },
+    {
+     "d": "2026-12-02",
+     "v": 95.33,
+     "f": "Kitco, ICE"
+    },
+    {
+     "d": "2026-12-04",
+     "v": 91.63,
+     "f": "The Star (Reuters), ICE"
+    }
+   ]
+  },
+  {
+   "nombre": "40ft container freight",
+   "unidad": "US$ per FEU",
+   "color": "#92918B",
+   "dec": 0,
+   "s": [
+    {
+     "d": "2026-11-12",
+     "v": 4305,
+     "f": "Drewry"
+    },
+    {
+     "d": "2026-11-19",
+     "v": 4176,
+     "f": "Drewry"
+    },
+    {
+     "d": "2026-11-26",
+     "v": 4032,
+     "f": "Drewry"
+    },
+    {
+     "d": "2026-12-03",
+     "v": 4308,
+     "f": "Drewry"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "fecha": "2026-12-05",
+   "fuente": "The Star (Reuters)",
+   "url": "https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower",
+   "tema": "Oil",
+   "titular": "Oil ends the week lower on rising US supply",
+   "resumen": "On Friday Brent settled at US$ 91.63 a barrel (−1.41%) and WTI at US$ 83.15 (−1.43%)."
+  },
+  {
+   "fecha": "2026-12-04",
+   "fuente": "Pauta",
+   "url": "https://www.pauta.cl/actualidad/2026/12/04/dolar-termina-la-semana-sobre-los-1-030-las-claves-que-marcaran-el-comportamiento-de-la-divisa-en-los-proximos-dias.html",
+   "tema": "Dollar",
+   "titular": "The dollar ends the week above CLP 1,030",
+   "resumen": "The dollar closed Friday at CLP 1,034.7 (+CLP 6.7), pressured by falling copper; on Monday 7 the INE releases November CPI."
+  },
+  {
+   "fecha": "2026-12-04",
+   "fuente": "Reporte Minero",
+   "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/cobre-minimo-semanal-inteligencia-artificial-dolar",
+   "tema": "Copper",
+   "titular": "Copper hits weekly low on doubts over AI investment",
+   "resumen": "In London three-month copper fell 1.8% to US$ 12,201 a tonne, with a low of US$ 12,015, the weakest since November 27."
+  },
+  {
+   "fecha": "2026-12-04",
+   "fuente": "Kitco",
+   "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+   "tema": "US jobs",
+   "titular": "US loses 6,000 jobs in November and gold nears US$ 3,800",
+   "resumen": "Nonfarm payrolls fell by 6,000 against an expected +90,000, and spot gold rose 1.63% to US$ 3,793.40 an ounce."
+  },
+  {
+   "fecha": "2026-12-04",
+   "fuente": "MundoMarítimo",
+   "url": "https://www.mundomaritimo.cl/noticias/editor/58008",
+   "tema": "Ports",
+   "titular": "Chile's ports face the challenge of expanding capacity and modernising concessions",
+   "resumen": "A Camport-commissioned study identifies expanding Valparaíso as the most efficient option to handle an additional 1 million TEU in central Chile by 2050."
+  },
+  {
+   "fecha": "2026-12-04",
+   "fuente": "Reporte Minero",
+   "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/ocde-contraccion-economia-chile-2026-caida-mineria",
+   "tema": "Economy",
+   "titular": "OECD projects Chile's economy will shrink 0.6% in 2026",
+   "resumen": "The OECD cut its June forecast (1.7%) by 2.3 points on weak mining, which fell 12.9% in the third quarter; it expects 2.3% growth in 2027."
+  },
+  {
+   "fecha": "2026-12-03",
+   "fuente": "Bloomberg (Yahoo Finance)",
+   "url": "https://ca.finance.yahoo.com/news/bitcoin-falls-below-56-000-081401339.html",
+   "tema": "Crypto",
+   "titular": "Bitcoin falls below US$ 56,000 as selloff deepens",
+   "resumen": "Bitcoin fell as much as 5.5% to around US$ 55,847 early on Thursday."
+  },
+  {
+   "fecha": "2026-12-03",
+   "fuente": "Drewry",
+   "url": "https://www.drewry.co.uk/WCI",
+   "tema": "Freight",
+   "titular": "Container freight rises 7%, led by Asia-Europe",
+   "resumen": "Drewry's WCI rose 7% to US$ 4,308 per 40-foot container; Shanghai-Rotterdam climbed 15% to US$ 3,994."
+  }
+ ],
+ "pregunta": {
+  "texto": "If you assessed the capital not yet committed today, would you maintain your investment decision?",
+  "tema": "Capital discipline",
+  "fecha": "2026-11-24",
+  "url": ""
+ }
+}

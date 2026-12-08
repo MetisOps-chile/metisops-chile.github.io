@@ -1,5 +1,6 @@
 {
  "codigo": "PD-20261207",
+ "lang": "es",
  "tipo": "daily",
  "fecha": "2026-12-07",
  "corte": "2026-12-07T18:00:00-03:00",
@@ -351,49 +352,41 @@
  "chile": [
   {
    "nombre": "Dólar observado",
-   "fuente": "Banco Central de Chile",
    "valor_txt": "$1.035,90",
    "ref": "7 dic 2026"
   },
   {
    "nombre": "Euro",
-   "fuente": "Banco Central de Chile",
    "valor_txt": "$1.110,57",
    "ref": "3 dic 2026"
   },
   {
    "nombre": "Unidad de Fomento",
-   "fuente": "Banco Central de Chile · SII",
    "valor_txt": "$41.488,14",
    "ref": "7 dic 2026"
   },
   {
    "nombre": "UTM",
-   "fuente": "SII",
    "valor_txt": "$72.802",
    "ref": "dic 2026"
   },
   {
    "nombre": "IPC, var. mensual",
-   "fuente": "INE",
    "valor_txt": "0,5%",
    "ref": "oct 2026"
   },
   {
    "nombre": "TPM",
-   "fuente": "Banco Central de Chile",
    "valor_txt": "4,50%",
    "ref": "desde 27 oct 2026"
   },
   {
    "nombre": "Imacec, var. anual",
-   "fuente": "Banco Central de Chile",
    "valor_txt": "-1,7%",
    "ref": "oct 2026"
   },
   {
    "nombre": "Desempleo",
-   "fuente": "INE",
    "valor_txt": "10,0%",
    "ref": "trim. a oct 2026"
   }

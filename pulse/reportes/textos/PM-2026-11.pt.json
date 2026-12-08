@@ -1,0 +1,28 @@
+{
+  "codigo": "PM-2026-11",
+  "tipo": "monthly",
+  "prototipo": true,
+  "mes": "2026-11",
+  "fecha": "2026-12-07",
+  "corte": "2026-12-07T18:00:00-03:00",
+  "titular": "Novembro: o cobre corrige, a atividade enfraquece e o dólar sobe",
+  "aviso": "Amostra de design do Pulse Monthly. Não é uma edição publicada: as séries do MetisOps Pulse começam em meados de novembro e várias seções aguardam a integração de fontes oficiais.",
+  "resumen": [
+    "O cobre encerrou novembro com sua pior queda mensal desde 2011 e entrou em mercado de baixa após recuar 20% desde seu recorde.",
+    "A atividade seguiu fraca: o Imacec de outubro caiu 1,7% e o desemprego chegou a 10,0% no trimestre agosto-outubro.",
+    "O dólar fechou acima de CLP 1.040 em 26 de novembro, em paralelo com a queda do cobre, e em 27 de novembro o dólar observado foi de CLP 1.037,91.",
+    "O Congresso aprovou o Orçamento 2027 e o Governo fechou um reajuste do setor público de 4,6% nominal com 13 de 16 sindicatos."
+  ],
+  "secciones": [
+    ["Inflação e juros", "O IPC de outubro subiu 0,5% (INE). A taxa de política monetária se mantém em 4,50%. O IPC de novembro é divulgado em 7 de dezembro.", "ok"],
+    ["Comércio exterior", "Pendente: integrar exportações e importações mensais do Banco Central do Chile e do Serviço Nacional de Aduanas.", "pendiente"],
+    ["Mineração", "A Codelco projeta fechar 2026 com sua menor produção em três décadas. A CRU alerta que, pelo El Niño, o Chile pode perder até 225 mil toneladas de cobre em 2027.", "ok"],
+    ["Logística e energia", "O índice de contêineres da Drewry caiu cinco semanas seguidas até o fim de novembro. 32 instituições assinaram um Acordo Nacional pela Competitividade Logística. As contas de luz cairão em média 3,7% em janeiro de 2027.", "ok"],
+    ["Cenários", "Pendente: cenários pessimista, base e otimista com premissas explícitas para dólar, cobre e petróleo, construídos sobre séries oficiais de pelo menos cinco anos.", "pendiente"]
+  ],
+  "implicancias": [
+    "Orçamentos 2027: revisar o câmbio e o preço do cobre assumidos, porque novembro moveu ambos de forma significativa.",
+    "Contratos indexados: com um dólar mais alto, os contratos de fornecimento em dólares ou com cláusula cambial ficam mais caros em pesos."
+  ],
+  "nota_redaccion": "Amostra de design. Textos redigidos com apoio de inteligência artificial a partir de notícias verificadas na época pelo MetisOps Pulse e traduzidos automaticamente do espanhol."
+}

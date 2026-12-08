@@ -99,7 +99,7 @@
       'rep.lib': 'Published editions', 'rep.code': 'Edition', 'rep.type': 'Publication', 'rep.cut': 'Cut-off date', 'rep.dl': 'Download PDF', 'rep.soon': 'In preparation', 'rep.avail': 'Available', 'rep.proto': 'Design prototype',
       'rep.last': 'Edition {c} · cut-off {d}', 'rep.none': 'No editions published yet.',
       'rep.c.daily': 'The day’s economic picture.', 'rep.c.weekly': 'The economic week in perspective.', 'rep.c.monthly': 'Trends, scenarios and outlook.', 'rep.c.insights': 'Strategic intelligence and in-depth analysis.',
-      'rep.daily': 'Executive summary, market monitor, indicators, news and implications. Two pages (in Spanish).',
+      'rep.daily': 'Executive summary, market monitor, indicators, news and implications. Two pages.',
       'rep.weekly': 'The week in review: dollar, copper, oil and freight, with comparative charts and calendar.',
       'rep.monthly': 'Macro overview, inflation and rates, foreign trade, mining, logistics and energy, with scenarios.',
       'rep.insights': 'Special studies: Bioceanic Corridor, logistics competitiveness, the copper market, energy costs.',
@@ -148,7 +148,7 @@
       'rep.lib': 'Edições publicadas', 'rep.code': 'Edição', 'rep.type': 'Publicação', 'rep.cut': 'Data de corte', 'rep.dl': 'Baixar PDF', 'rep.soon': 'Em preparação', 'rep.avail': 'Disponível', 'rep.proto': 'Protótipo de design',
       'rep.last': 'Edição {c} · corte {d}', 'rep.none': 'Ainda não há edições publicadas.',
       'rep.c.daily': 'O panorama econômico do dia.', 'rep.c.weekly': 'A semana econômica em perspectiva.', 'rep.c.monthly': 'Tendências, cenários e perspectivas.', 'rep.c.insights': 'Inteligência estratégica e análise em profundidade.',
-      'rep.daily': 'Resumo executivo, monitor de mercados, indicadores, notícias e implicações. Duas páginas (em espanhol).',
+      'rep.daily': 'Resumo executivo, monitor de mercados, indicadores, notícias e implicações. Duas páginas.',
       'rep.weekly': 'Balanço da semana: dólar, cobre, petróleo e fretes, com gráficos comparativos e agenda.',
       'rep.monthly': 'Panorama macroeconômico, inflação e juros, comércio exterior, mineração, logística e energia, com cenários.',
       'rep.insights': 'Estudos especiais: Corredor Bioceânico, competitividade logística, mercado do cobre, custos de energia.',
@@ -506,6 +506,8 @@
     if (r.tipo === 'monthly' && r.mes) { var m = tr('mlong')[+r.mes.slice(5, 7) - 1]; return m.charAt(0).toUpperCase() + m.slice(1) + ' ' + r.mes.slice(0, 4); }
     return fdate(r.corte);
   }
+  // Archivo de la edición en el idioma elegido arriba (con respaldo en español).
+  function rfile(e, key) { var x = e && e.idiomas && e.idiomas[lang]; return x && x[key] ? x[key] : e[key]; }
   function renderReports() {
     var list = (reports && reports.ediciones) || [], latest = {}, protos = (reports && reports.prototipos) || {};
     list.forEach(function (r) { if (!latest[r.tipo] || r.corte > latest[r.tipo].corte || (r.corte === latest[r.tipo].corte && r.codigo > latest[r.tipo].codigo)) latest[r.tipo] = r; });
@@ -513,8 +515,8 @@
     if (grid) grid.innerHTML = [['daily', 'Daily'], ['weekly', 'Weekly'], ['monthly', 'Monthly']].map(function (k) {
       var r = latest[k[0]], p = !r && protos[k[0]], e = r || p || null;
       var st = r ? '<span class="er-st pub">' + tr('er.pub') + '</span>' : p ? '<span class="er-st proto">' + tr('er.proto') + '</span>' : '<span class="er-st soon">' + tr('rep.soon') + '</span>';
-      var href = e ? 'reportes/' + esc(e.archivo) : '';
-      var cover = e && e.portada ? '<a class="er-cover" href="' + href + '" target="_blank" rel="noopener" aria-label="' + tr('er.prev') + ' Pulse ' + k[1] + '"><img src="reportes/' + esc(e.portada) + '" alt="" loading="lazy" width="124" height="175"></a>'
+      var href = e ? 'reportes/' + esc(rfile(e, 'archivo')) : '';
+      var cover = e && e.portada ? '<a class="er-cover" href="' + href + '" target="_blank" rel="noopener" aria-label="' + tr('er.prev') + ' Pulse ' + k[1] + '"><img src="reportes/' + esc(rfile(e, 'portada')) + '" alt="" loading="lazy" width="124" height="175"></a>'
         : '<div class="er-cover empty"><span>Pulse<br><i>' + k[1] + '</i></span></div>';
       return '<article class="er-item">' + cover + '<div class="er-txt">' + st +
         '<h3>Pulse <i>' + k[1] + '</i></h3><p class="er-claim">' + tr('rep.c.' + k[0]) + '</p>' +
@@ -526,13 +528,13 @@
     var rows = list.slice().sort(function (a, b) { return a.corte < b.corte ? 1 : a.corte > b.corte ? -1 : (a.codigo < b.codigo ? 1 : -1); });
     Object.keys(protos).forEach(function (k) { rows.push(Object.assign({ proto: true }, protos[k])); });
     $('library').innerHTML = rows.length ? rows.map(function (r) {
-      return '<tr><td>' + esc(r.codigo) + (r.proto ? ' <small style="display:inline;color:var(--terra)">' + tr('er.proto') + '</small>' : '') + '</td><td>Pulse ' + esc(r.tipo.charAt(0).toUpperCase() + r.tipo.slice(1)) + '<small>' + esc(editionLabel(r)) + '</small></td><td>' + fdate(r.corte) + '</td><td class="r"><a href="reportes/' + esc(r.archivo) + '" target="_blank" rel="noopener">' + tr('er.prev') + '</a> · <a href="reportes/' + esc(r.archivo) + '" download>PDF ↓</a></td></tr>';
+      return '<tr><td>' + esc(r.codigo) + (r.proto ? ' <small style="display:inline;color:var(--terra)">' + tr('er.proto') + '</small>' : '') + '</td><td>Pulse ' + esc(r.tipo.charAt(0).toUpperCase() + r.tipo.slice(1)) + '<small>' + esc(editionLabel(r)) + '</small></td><td>' + fdate(r.corte) + '</td><td class="r"><a href="reportes/' + esc(rfile(r, 'archivo')) + '" target="_blank" rel="noopener">' + tr('er.prev') + '</a> · <a href="reportes/' + esc(rfile(r, 'archivo')) + '" download>PDF ↓</a></td></tr>';
     }).join('') : '<tr><td colspan="4">' + tr('rep.none') + '</td></tr>';
     $('reports').innerHTML = '<article class="rep-c"><span class="st">' + tr('rep.soon') + '</span><h3><span>Pulse</span>Insights</h3><p class="claim">' + tr('rep.c.insights') + '</p><p>' + tr('rep.insights') + '</p></article>';
     var d = latest.daily;
     $('rep-mini').innerHTML = '<h3>Pulse Daily</h3><p>' + tr('rep.c.daily') + (d ? ' ' + esc(editionLabel(d)) + '.' : '') + '</p>' +
-      (d ? '<a class="btn" href="reportes/' + esc(d.archivo) + '" download>' + tr('rep.dl') + ' ↓</a>' : '<a class="btn" href="#biblioteca">' + tr('u.rep') + ' →</a>');
-    ['sec-dl', 'u-dl'].forEach(function (id) { var a = $(id); if (a && d) { a.setAttribute('href', 'reportes/' + d.archivo); a.setAttribute('download', ''); } });
+      (d ? '<a class="btn" href="reportes/' + esc(rfile(d, 'archivo')) + '" download>' + tr('rep.dl') + ' ↓</a>' : '<a class="btn" href="#biblioteca">' + tr('u.rep') + ' →</a>');
+    ['sec-dl', 'u-dl'].forEach(function (id) { var a = $(id); if (a && d) { a.setAttribute('href', 'reportes/' + rfile(d, 'archivo')); a.setAttribute('download', ''); } });
   }
 
   // ---------------- Prensa del mundo ----------------

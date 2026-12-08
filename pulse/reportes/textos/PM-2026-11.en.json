@@ -1,0 +1,28 @@
+{
+  "codigo": "PM-2026-11",
+  "tipo": "monthly",
+  "prototipo": true,
+  "mes": "2026-11",
+  "fecha": "2026-12-07",
+  "corte": "2026-12-07T18:00:00-03:00",
+  "titular": "November: copper corrects, activity weakens and the dollar rises",
+  "aviso": "Design sample of Pulse Monthly. This is not a published edition: MetisOps Pulse series start in mid-November and several sections await the integration of official sources.",
+  "resumen": [
+    "Copper ended November with its worst monthly fall since 2011 and entered a bear market after dropping 20% from its record.",
+    "Activity remained weak: October's Imacec fell 1.7% and unemployment reached 10.0% in the August-October quarter.",
+    "The dollar closed above CLP 1,040 on November 26, alongside the fall in copper, and on November 27 the observed dollar was CLP 1,037.91.",
+    "Congress passed the 2027 Budget and the Government closed a 4.6% nominal public-sector pay adjustment with 13 of 16 unions."
+  ],
+  "secciones": [
+    ["Inflation and rates", "October CPI rose 0.5% (INE). The monetary policy rate stays at 4.50%. November CPI is released on December 7.", "ok"],
+    ["Foreign trade", "Pending: integrate monthly exports and imports from the Central Bank of Chile and the National Customs Service.", "pendiente"],
+    ["Mining", "Codelco expects to close 2026 with its lowest output in three decades. CRU warns that, due to El Niño, Chile could lose up to 225 thousand tonnes of copper in 2027.", "ok"],
+    ["Logistics and energy", "Drewry's container index fell for five consecutive weeks through late November. 32 institutions signed a National Agreement for Logistics Competitiveness. Electricity bills will fall 3.7% on average in January 2027.", "ok"],
+    ["Scenarios", "Pending: downside, base and upside scenarios with explicit assumptions for the dollar, copper and oil, built on official series of at least five years.", "pendiente"]
+  ],
+  "implicancias": [
+    "2027 budgets: review the exchange rate and copper price assumed, because November moved both significantly.",
+    "Indexed contracts: with a higher dollar, supply contracts in dollars or with an exchange-rate clause become more expensive in pesos."
+  ],
+  "nota_redaccion": "Design sample. Texts written with the support of artificial intelligence from news verified at the time by MetisOps Pulse and machine-translated from Spanish."
+}

@@ -1,0 +1,23 @@
+{
+  "codigo": "PD-20261207",
+  "tipo": "daily",
+  "edicion": 1,
+  "fecha": "2026-12-07",
+  "corte": "2026-12-07T18:00:00-03:00",
+  "titular": "Crude ends the week lower and the OECD cuts its forecast for Chile",
+  "bajada": "Markets start the week with oil below US$ 92, ocean freight rising and mixed signals for mining: weaker activity in 2026 and a new large-scale investment at Vicuña.",
+  "resumen": [
+    ["Oil", "Brent settled on Friday, December 4, at US$ 91.63 a barrel (−1.41%) and WTI at US$ 83.15 (−1.43%), weighed down by higher US supply.", "The Star (Reuters)"],
+    ["Activity", "The OECD projects Chile's GDP will shrink 0.6% in 2026, 2.3 points below its June estimate, because of weak mining; it expects 2.3% growth in 2027.", "Reporte Minero"],
+    ["Global markets", "The S&P 500 fell 1.5% on Friday to 7,297.07 points after a report showed the US lost 6,000 jobs in November; gold rose 1.63% to US$ 3,793.40 an ounce.", "AP · Kitco"],
+    ["Freight", "Drewry's WCI index rose 7% on Thursday the 3rd to US$ 4,308 per 40-foot container, led by the Shanghai-Rotterdam route (+15%).", "Drewry"],
+    ["Mining", "Lundin Mining and BHP approved US$ 8.7 billion for Stage 1 of Vicuña, with first production expected in the second half of 2030.", "Reporte Minero"]
+  ],
+  "implicancias": [
+    ["Road transport", "If lower crude prices hold, they should reach local diesel through import-parity prices and the MEPCO mechanism, with a lag. It is a good time to check that freight price-adjustment formulas pass on decreases under the same rule as increases."],
+    ["Imports from Asia", "Asia-Europe freight became more expensive last week. Companies importing from Asia may want to review freight and lead-time assumptions in their 2027 budgets."],
+    ["Mining suppliers", "The contraction projected by the OECD reflects weaker mining activity, while projects such as Vicuña sustain medium-term investment. For the supplier chain, the signal is more selective demand in the short term."]
+  ],
+  "dolar_observado": { "valor": 1035.9, "fecha": "2026-12-07", "anterior": 1026.1, "fecha_anterior": "2026-12-04", "fuente": "Central Bank of Chile, via mindicador.cl" },
+  "nota_redaccion": "Summary and implications written with the support of artificial intelligence from the sources cited and machine-translated from the Spanish edition; figures checked against each source. Implications are MetisOps' interpretation, not forecasts or investment advice."
+}
