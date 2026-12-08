@@ -1,25 +1,25 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "fallback": {
     "dolar": {
-      "valor": 1034.7,
-      "fecha": "2026-12-04"
+      "valor": 1028.39,
+      "fecha": "2026-12-09"
     },
     "euro": {
-      "valor": 1110.57,
-      "fecha": "2026-12-03"
+      "valor": 1116.81,
+      "fecha": "2026-12-07"
     },
     "uf": {
-      "valor": 41488.14,
-      "fecha": "2026-12-07"
+      "valor": 41495.04,
+      "fecha": "2026-12-08"
     },
     "utm": {
       "valor": 72802,
       "fecha": "2026-12-01"
     },
     "ipc": {
-      "valor": 0.5,
-      "fecha": "2026-10-01"
+      "valor": 0.6,
+      "fecha": "2026-11-01"
     },
     "tpm": {
       "valor": 4.5,
@@ -45,9 +45,9 @@
         "en": "Brent crude",
         "pt": "Petróleo Brent"
       },
-      "valor": 91.63,
-      "fecha": "2026-12-04",
-      "fuente": "The Star (Reuters), ICE"
+      "valor": 89.89,
+      "fecha": "2026-12-07",
+      "fuente": "Reuters, ICE"
     },
     {
       "nombre": {
@@ -55,9 +55,9 @@
         "en": "WTI crude",
         "pt": "Petróleo WTI"
       },
-      "valor": 83.15,
-      "fecha": "2026-12-04",
-      "fuente": "The Star (Reuters), NYMEX"
+      "valor": 81.59,
+      "fecha": "2026-12-07",
+      "fuente": "Reuters, NYMEX"
     },
     {
       "nombre": {
@@ -65,8 +65,8 @@
         "en": "Gold",
         "pt": "Ouro"
       },
-      "valor": 3793.4,
-      "fecha": "2026-12-04",
+      "valor": 3777.3,
+      "fecha": "2026-12-07",
       "fuente": "Kitco"
     },
     {
@@ -75,8 +75,8 @@
         "en": "Lithium carbonate (per tonne)",
         "pt": "Carbonato de lítio (por tonelada)"
       },
-      "valor": 13070,
-      "fecha": "2026-12-04",
+      "valor": 13059,
+      "fecha": "2026-12-08",
       "fuente": "GFEX vía metalcharts.org"
     },
     {
@@ -93,7 +93,7 @@
   "fx": [
     {
       "codigo": "EUR",
-      "clp": 1110.57,
+      "clp": 1118.07,
       "moneda": {
         "es": "Euro",
         "en": "Euro",
@@ -102,7 +102,7 @@
     },
     {
       "codigo": "GBP",
-      "clp": 1333.53,
+      "clp": 1336.6,
       "moneda": {
         "es": "Libra esterlina",
         "en": "British pound",
@@ -111,7 +111,7 @@
     },
     {
       "codigo": "BRL",
-      "clp": 183.31,
+      "clp": 180.73,
       "moneda": {
         "es": "Real brasileño",
         "en": "Brazilian real",
@@ -120,7 +120,7 @@
     },
     {
       "codigo": "CNY",
-      "clp": 153.5,
+      "clp": 154.24,
       "moneda": {
         "es": "Yuan chino",
         "en": "Chinese yuan",
@@ -129,7 +129,7 @@
     },
     {
       "codigo": "PEN",
-      "clp": 294.53,
+      "clp": 296.57,
       "moneda": {
         "es": "Sol peruano",
         "en": "Peruvian sol",
@@ -138,7 +138,7 @@
     },
     {
       "codigo": "MXN",
-      "clp": 52.35,
+      "clp": 51.87,
       "moneda": {
         "es": "Peso mexicano",
         "en": "Mexican peso",
@@ -147,7 +147,7 @@
     },
     {
       "codigo": "JPY",
-      "clp": 6.37,
+      "clp": 6.41,
       "moneda": {
         "es": "Yen japonés",
         "en": "Japanese yen",
@@ -165,7 +165,7 @@
     },
     {
       "codigo": "BTC",
-      "clp": 48019341,
+      "clp": 48912285,
       "moneda": {
         "es": "Bitcoin",
         "en": "Bitcoin",
@@ -175,23 +175,63 @@
   ],
   "news": [
     {
-      "fecha": "2026-12-05",
-      "fuente": "The Star (Reuters)",
-      "url": "https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower",
+      "fecha": "2026-12-07",
+      "fuente": "Reuters (vía Longbridge)",
+      "url": "https://longbridge.com/en/news/307996841",
       "tema": {
         "es": "Petróleo",
         "en": "Oil",
         "pt": "Petróleo"
       },
       "titular": {
-        "es": "El petróleo cierra la semana a la baja por mayor oferta de EE.UU.",
-        "en": "Oil ends the week lower on rising US supply",
-        "pt": "Petróleo fecha a semana em baixa com maior oferta dos EUA"
+        "es": "El Brent cae bajo US$ 90 por expectativas de mayor oferta",
+        "en": "Brent falls below US$ 90 on expectations of ample supply",
+        "pt": "Brent cai abaixo de US$ 90 com expectativa de mais oferta"
       },
       "resumen": {
-        "es": "El viernes el Brent cerró en US$ 91,63 por barril (−1,41%) y el WTI en US$ 83,15 (−1,43%).",
-        "en": "On Friday Brent settled at US$ 91.63 a barrel (−1.41%) and WTI at US$ 83.15 (−1.43%).",
-        "pt": "Na sexta-feira o Brent fechou em US$ 91,63 por barril (−1,41%) e o WTI em US$ 83,15 (−1,43%)."
+        "es": "El lunes el Brent cerró en US$ 89,89 por barril (−1,9%) y el WTI en US$ 81,59 (−1,9%), pese a los ataques a buques tanque.",
+        "en": "On Monday Brent settled at US$ 89.89 a barrel (−1.9%) and WTI at US$ 81.59 (−1.9%), despite attacks on tankers.",
+        "pt": "Na segunda-feira o Brent fechou em US$ 89,89 por barril (−1,9%) e o WTI em US$ 81,59 (−1,9%), apesar dos ataques a petroleiros."
+      }
+    },
+    {
+      "fecha": "2026-12-07",
+      "fuente": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm",
+      "tema": {
+        "es": "Oro",
+        "en": "Gold",
+        "pt": "Ouro"
+      },
+      "titular": {
+        "es": "El oro retrocede bajo US$ 3.800 antes de la decisión de la Fed",
+        "en": "Gold slips below US$ 3,800 ahead of the Fed decision",
+        "pt": "Ouro recua abaixo de US$ 3.800 antes da decisão do Fed"
+      },
+      "resumen": {
+        "es": "El oro spot bajó 0,44% a unos US$ 3.777,30 la onza mientras se profundizaba la caída de Wall Street.",
+        "en": "Spot gold fell 0.44% to about US$ 3,777.30 an ounce as the Wall Street selloff deepened.",
+        "pt": "O ouro à vista caiu 0,44%, para cerca de US$ 3.777,30 a onça, enquanto se aprofundava a queda de Wall Street."
+      }
+    },
+    {
+      "fecha": "2026-12-07",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/07/argentina-entra-en-disputa-con-chile-por-logistica-para-exportacion-ante-megaproyecto-minero.shtml",
+      "tema": {
+        "es": "Logística",
+        "en": "Logistics",
+        "pt": "Logística"
+      },
+      "titular": {
+        "es": "Argentina disputa a Chile la logística de exportación de su nueva minería",
+        "en": "Argentina challenges Chile for the export logistics of its new mining projects",
+        "pt": "Argentina disputa com o Chile a logística de exportação de sua nova mineração"
+      },
+      "resumen": {
+        "es": "Autoridades de Santa Fe promueven la salida por el Paraná y el Atlántico, ante proyectos que sumarían casi 22 millones de toneladas anuales de carga entre 2027 y 2035.",
+        "en": "Santa Fe officials are promoting exports via the Paraná river and the Atlantic, as projects could add almost 22 million tonnes of cargo a year between 2027 and 2035.",
+        "pt": "Autoridades de Santa Fe promovem a saída pelo Paraná e pelo Atlântico, diante de projetos que somariam quase 22 milhões de toneladas anuais de carga entre 2027 e 2035."
       }
     },
     {
@@ -235,63 +275,23 @@
       }
     },
     {
-      "fecha": "2026-12-04",
-      "fuente": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
-      "tema": {
-        "es": "Empleo EE.UU.",
-        "en": "US jobs",
-        "pt": "Emprego EUA"
-      },
-      "titular": {
-        "es": "EE.UU. pierde 6.000 empleos en noviembre y el oro se acerca a US$ 3.800",
-        "en": "US loses 6,000 jobs in November and gold nears US$ 3,800",
-        "pt": "EUA perdem 6.000 empregos em novembro e o ouro se aproxima de US$ 3.800"
-      },
-      "resumen": {
-        "es": "Las nóminas no agrícolas cayeron en 6.000 puestos frente a +90.000 esperados, y el oro spot subió 1,63% a US$ 3.793,40 la onza.",
-        "en": "Nonfarm payrolls fell by 6,000 against an expected +90,000, and spot gold rose 1.63% to US$ 3,793.40 an ounce.",
-        "pt": "A folha de pagamento não agrícola caiu 6.000 vagas, contra +90.000 esperadas, e o ouro à vista subiu 1,63%, para US$ 3.793,40 a onça."
-      }
-    },
-    {
-      "fecha": "2026-12-04",
-      "fuente": "Reporte Minero",
-      "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/cobre-minimo-semanal-inteligencia-artificial-dolar",
-      "tema": {
-        "es": "Cobre",
-        "en": "Copper",
-        "pt": "Cobre"
-      },
-      "titular": {
-        "es": "El cobre toca su mínimo semanal por dudas sobre la inversión en IA",
-        "en": "Copper hits weekly low on doubts over AI investment",
-        "pt": "Cobre atinge mínima semanal por dúvidas sobre investimento em IA"
-      },
-      "resumen": {
-        "es": "En Londres el cobre a tres meses bajó 1,8% a US$ 12.201 por tonelada, con un mínimo de US$ 12.015, el menor desde el 27 de noviembre.",
-        "en": "In London three-month copper fell 1.8% to US$ 12,201 a tonne, with a low of US$ 12,015, the weakest since November 27.",
-        "pt": "Em Londres o cobre de três meses caiu 1,8%, para US$ 12.201 por tonelada, com mínima de US$ 12.015, a menor desde 27 de novembro."
-      }
-    },
-    {
       "fecha": "2026-12-03",
-      "fuente": "Reporte Minero",
-      "url": "https://reporteminero.cl/noticia/noticias/2026/12/lundin-mining-bhp-aprueban-8700-millones-etapa-1-vicuna-josemaria",
+      "fuente": "Drewry",
+      "url": "https://www.drewry.co.uk/WCI",
       "tema": {
-        "es": "Minería",
-        "en": "Mining",
-        "pt": "Mineração"
+        "es": "Fletes",
+        "en": "Freight",
+        "pt": "Fretes"
       },
       "titular": {
-        "es": "Lundin Mining y BHP aprueban US$ 8.700 millones para la Etapa 1 de Vicuña",
-        "en": "Lundin Mining and BHP approve US$ 8.7 billion for Vicuña Stage 1",
-        "pt": "Lundin Mining e BHP aprovam US$ 8,7 bilhões para a Etapa 1 de Vicuña"
+        "es": "El índice de fletes de contenedores de Drewry sube 7% en la semana",
+        "en": "Drewry's container freight index rises 7% on the week",
+        "pt": "Índice de fretes de contêineres da Drewry sobe 7% na semana"
       },
       "resumen": {
-        "es": "La inversión, 22% mayor que la estimación de 2025, apunta a unas 200.000 toneladas anuales de cobre con primera producción en la segunda mitad de 2030.",
-        "en": "The investment, 22% above the 2025 estimate, targets about 200,000 tonnes of copper a year, with first production in the second half of 2030.",
-        "pt": "O investimento, 22% acima da estimativa de 2025, mira cerca de 200.000 toneladas anuais de cobre, com primeira produção no segundo semestre de 2030."
+        "es": "El World Container Index compuesto llegó a US$ 4.308 por contenedor de 40 pies el 3 de diciembre, 7% más que la semana anterior.",
+        "en": "The composite World Container Index reached US$ 4,308 per 40ft container on December 3, up 7% from the previous week.",
+        "pt": "O World Container Index composto chegou a US$ 4.308 por contêiner de 40 pés em 3 de dezembro, 7% acima da semana anterior."
       }
     }
   ],
@@ -351,19 +351,19 @@
         "pt": "Estados Unidos"
       },
       "codigo": "US",
-      "medio": "AP (Associated Press), vía News4JAX",
+      "medio": "AP (vía PBS NewsHour)",
       "estatal": false,
-      "fecha": "2026-12-06",
-      "url": "https://www.news4jax.com/business/2026/12/07/fact-focus-trump-claims-there-is-no-real-inflation-demands-fed-cut-rates/",
+      "fecha": "2026-12-07",
+      "url": "https://www.pbs.org/newshour/economy/wall-street-was-up-all-night-as-first-day-of-23-hour-trading-kicks-off",
       "titular": {
-        "es": "Trump exige un recorte 'gigante' de tasas mientras la Fed se prepara para subirlas",
-        "en": "Trump demands a 'giant' rate cut as the Fed prepares to hike",
-        "pt": "Trump exige corte 'gigante' de juros enquanto o Fed se prepara para subi-los"
+        "es": "Wall Street estrena negociación de acciones 23 horas al día, cinco días por semana",
+        "en": "Wall Street launches 23-hour stock trading, five days a week",
+        "pt": "Wall Street estreia negociação de ações 23 horas por dia, cinco dias por semana"
       },
       "resumen": {
-        "es": "AP contrasta los dichos de Trump: la inflación subyacente del PCE subió 3,3% anual en octubre, su mayor ritmo en tres años, y se espera que la Fed suba su tasa este miércoles.",
-        "en": "AP fact-checks Trump: core PCE inflation rose 3.3% year on year in October, its fastest pace in three years, and the Fed is widely expected to raise rates this Wednesday.",
-        "pt": "A AP checa as falas de Trump: a inflação subjacente do PCE subiu 3,3% em 12 meses em outubro, o maior ritmo em três anos, e espera-se que o Fed eleve os juros nesta quarta-feira."
+        "es": "Las bolsas estadounidenses abrieron la sesión nocturna el domingo a las 21:00 (hora del Este) y las operaciones nocturnas ya representaban 0,8% del total en el segundo trimestre, frente a 0,1% en 2021.",
+        "en": "US exchanges opened the overnight session on Sunday at 9 p.m. Eastern, and overnight trades already made up 0.8% of all trading in the second quarter, up from 0.1% in 2021.",
+        "pt": "As bolsas americanas abriram a sessão noturna no domingo às 21h (horário do Leste), e as operações noturnas já representavam 0,8% do total no segundo trimestre, ante 0,1% em 2021."
       }
     },
     {
@@ -373,19 +373,19 @@
         "pt": "Reino Unido"
       },
       "codigo": "GB",
-      "medio": "The Independent",
+      "medio": "Western Morning News (diario regional británico)",
       "estatal": false,
-      "fecha": "2026-12-07",
-      "url": "https://kiosknews.app/article/355fa774c725794d",
+      "fecha": "2026-12-08",
+      "url": "https://westernmorning.news/2026/12/08/black-friday-fails-to-provide-boost-for-retailers-as-cost-of-living-dominates/",
       "titular": {
-        "es": "Diputados británicos respaldan acuerdo con la UE que aportaría £9.000 millones anuales",
-        "en": "UK MPs back EU reset deal worth £9bn a year to the economy",
-        "pt": "Deputados britânicos apoiam acordo com a UE que renderia £9 bilhões por ano"
+        "es": "Black Friday no logra impulsar al comercio británico: ventas suben apenas 0,6% en noviembre",
+        "en": "Black Friday fails to lift UK retailers as November sales rise just 0.6%",
+        "pt": "Black Friday não impulsiona varejo britânico; vendas sobem só 0,6% em novembro"
       },
       "resumen": {
-        "es": "El gobierno estima que el acuerdo de reinicio con la UE sumaría casi £9.000 millones al año a la economía: £5.100 millones por el pacto agroalimentario y £3.800 millones por el de emisiones.",
-        "en": "The government estimates the EU reset deal would add almost £9bn a year to the economy: £5.1bn from the food and drink agreement and £3.8bn from the emissions agreement.",
-        "pt": "O governo estima que o acordo de reaproximação com a UE somaria quase £9 bilhões por ano à economia: £5,1 bilhões do pacto agroalimentar e £3,8 bilhões do pacto de emissões."
+        "es": "Según el BRC y KPMG, las ventas minoristas del Reino Unido crecieron 0,6% anual en noviembre, frente a 1,4% un año antes, con alimentos +2,6% y no alimentos -1,1%.",
+        "en": "According to the BRC and KPMG, UK retail sales rose 0.6% year on year in November, down from 1.4% a year earlier, with food up 2.6% and non-food down 1.1%.",
+        "pt": "Segundo o BRC e a KPMG, as vendas no varejo do Reino Unido cresceram 0,6% em novembro na comparação anual, ante 1,4% um ano antes, com alimentos +2,6% e não alimentos -1,1%."
       }
     },
     {
@@ -397,17 +397,17 @@
       "codigo": "ES",
       "medio": "El Español (Invertia)",
       "estatal": false,
-      "fecha": "2026-12-07",
-      "url": "https://www.elespanol.com/invertia/empresas/energia/20261207/gasoducto-medgaz-exprime-maximo-capacidad-bate-record-historico-asegurar-suministro-argelia/1003744483638_0.html",
+      "fecha": "2026-12-08",
+      "url": "https://www.elespanol.com/invertia/observatorios/vivienda/20261208/banca-busca-cerrar-objetivos-abre-puerta-negociar-hipotecas-baratas-amenaza-bce/1003744484508_0.html",
       "titular": {
-        "es": "El gasoducto Medgaz opera a su máximo de 10,9 bcm para asegurar gas argelino",
-        "en": "Medgaz pipeline runs at 10.9 bcm maximum to secure Algerian gas for Spain",
-        "pt": "Gasoduto Medgaz opera no máximo de 10,9 bcm para garantir gás argelino"
+        "es": "Bancos españoles abren la puerta a hipotecas más baratas ante alza esperada del BCE",
+        "en": "Spanish banks open door to cheaper mortgages ahead of expected ECB hike",
+        "pt": "Bancos espanhóis abrem porta a hipotecas mais baratas diante de alta esperada do BCE"
       },
       "resumen": {
-        "es": "El gasoducto con Argelia transportará unos 9,32 bcm en 2026 y cubre cerca del 31% de las importaciones de gas natural de España, pero el permiso para operar a 10,9 bcm vence en abril.",
-        "en": "The Algeria pipeline will carry about 9.32 bcm in 2026 and covers roughly 31% of Spain's natural gas imports, but its permit to run at 10.9 bcm expires in April.",
-        "pt": "O gasoduto com a Argélia transportará cerca de 9,32 bcm em 2026 e cobre perto de 31% das importações de gás natural da Espanha, mas a licença para operar a 10,9 bcm vence em abril."
+        "es": "El Euríbor cerró noviembre en 3,314%, su mayor nivel desde julio de 2024, y el mercado espera que el BCE suba su tasa 25 puntos base, a 2,75%, el 17 de diciembre.",
+        "en": "Euribor ended November at 3.314%, its highest since July 2024, and markets expect the ECB to raise its rate by 25 basis points to 2.75% on December 17.",
+        "pt": "O Euribor fechou novembro em 3,314%, maior nível desde julho de 2024, e o mercado espera que o BCE eleve sua taxa em 25 pontos-base, para 2,75%, em 17 de dezembro."
       }
     },
     {
@@ -417,19 +417,19 @@
         "pt": "Rússia"
       },
       "codigo": "RU",
-      "medio": "Interfax",
+      "medio": "Reuters (agencia con sede en Reino Unido)",
       "estatal": false,
-      "fecha": "2026-12-07",
-      "url": "https://www.interfax.ru/business/1133898",
+      "fecha": "2026-12-08",
+      "url": "https://wncy.com/2026/12/08/exclusive-russia-readies-ground-for-central-bank-chief-to-stay-on-and-handle-ukraine-war-fallout/",
       "titular": {
-        "es": "Reservas internacionales de Rusia caen 4,7% en noviembre, a US$687.100 millones",
-        "en": "Russia's international reserves fall 4.7% in November to $687.1 billion",
-        "pt": "Reservas internacionais da Rússia caem 4,7% em novembro, para US$ 687,1 bilhões"
+        "es": "Rusia prepara el terreno para que Nabiullina siga al frente del banco central",
+        "en": "Russia readies ground for Nabiullina to stay on as central bank chief",
+        "pt": "Rússia prepara terreno para Nabiullina continuar à frente do banco central"
       },
       "resumen": {
-        "es": "Las reservas bajaron US$33.800 millones en noviembre, arrastradas por una caída de 11,3% en el valor del oro monetario, según el Banco Central de Rusia.",
-        "en": "Reserves fell by $33.8 billion in November, dragged down by an 11.3% drop in the value of monetary gold, according to the Bank of Russia.",
-        "pt": "As reservas caíram US$ 33,8 bilhões em novembro, puxadas por uma queda de 11,3% no valor do ouro monetário, segundo o Banco Central da Rússia."
+        "es": "Según Reuters, las autoridades rusas preparan la permanencia de Elvira Nabiullina, cuyo tercer mandato vence el 24 de junio, con la tasa clave en 14% tras dos reuniones sin recortes.",
+        "en": "According to Reuters, Russian authorities are preparing for Elvira Nabiullina, whose third term ends on June 24, to stay on, with the key rate at 14% after two meetings without cuts.",
+        "pt": "Segundo a Reuters, as autoridades russas preparam a permanência de Elvira Nabiullina, cujo terceiro mandato termina em 24 de junho, com a taxa básica em 14% após duas reuniões sem cortes."
       }
     },
     {
@@ -442,16 +442,16 @@
       "medio": "Handelsblatt",
       "estatal": false,
       "fecha": "2026-12-07",
-      "url": "https://www.handelsblatt.com/unternehmen/industrie/konjunktur-industrie-mit-unerwartetem-auftragsminus/100275581.html",
+      "url": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-wie-es-die-15-grossen-industriebranchen-zerreisst/100274929.html",
       "titular": {
-        "es": "Pedidos industriales de Alemania caen 3,1% en octubre, contra un alza esperada",
-        "en": "German industrial orders fall 3.1% in October, against an expected rise",
-        "pt": "Pedidos industriais da Alemanha caem 3,1% em outubro, contra alta esperada"
+        "es": "Industria alemana suma cinco años sin crecer: BDI prevé caída de 1,5% en 2026",
+        "en": "German industry heads for fifth year without growth as BDI sees 1.5% drop",
+        "pt": "Indústria alemã ruma ao quinto ano sem crescer; BDI prevê queda de 1,5% em 2026"
       },
       "resumen": {
-        "es": "Los pedidos cayeron 3,1% mensual, frente a un alza de 1,0% prevista por economistas; los del sector automotriz bajaron 7,9% y los de maquinaria 8,6%.",
-        "en": "Orders fell 3.1% month on month, versus a 1.0% rise expected by economists; automotive orders dropped 7.9% and machinery orders 8.6%.",
-        "pt": "Os pedidos caíram 3,1% no mês, ante alta de 1,0% prevista por economistas; os do setor automotivo recuaram 7,9% e os de máquinas 8,6%."
+        "es": "La BDI proyecta que la producción industrial alemana caerá 1,5% en 2026, mientras el sector pierde unos 15.000 empleos al mes y la fabricación de autos va 15% bajo 2019.",
+        "en": "The BDI expects German industrial output to fall 1.5% in 2026, while the sector sheds about 15,000 jobs a month and car production runs 15% below 2019.",
+        "pt": "A BDI projeta que a produção industrial alemã cairá 1,5% em 2026, enquanto o setor perde cerca de 15.000 empregos por mês e a fabricação de carros está 15% abaixo de 2019."
       }
     },
     {
@@ -461,19 +461,19 @@
         "pt": "Japão"
       },
       "codigo": "JP",
-      "medio": "Reuters",
+      "medio": "Kyodo (vía Reuters/The Standard, Hong Kong)",
       "estatal": false,
-      "fecha": "2026-12-07",
-      "url": "https://kfgo.com/2026/12/07/japans-q3-gdp-contracts-more-than-initially-estimated-on-weak-exports/",
+      "fecha": "2026-12-06",
+      "url": "https://www.thestandard.com.hk/finance/article/350590/BOJ-has-told-Japan-government-it-plans-to-raise-rate-to-15-percent-next-week-Kyodo-reports",
       "titular": {
-        "es": "PIB de Japón se contrae 0,8% anualizado en el tercer trimestre, peor de lo estimado",
-        "en": "Japan's Q3 GDP shrinks 0.8% annualised, worse than first estimated",
-        "pt": "PIB do Japão contrai 0,8% anualizado no terceiro trimestre, pior que o estimado"
+        "es": "Banco de Japón anticipa al gobierno alza de tasa a 1,5% la próxima semana",
+        "en": "BOJ tells government it plans to raise rates to 1.5% next week",
+        "pt": "Banco do Japão avisa governo que elevará juros a 1,5% na próxima semana"
       },
       "resumen": {
-        "es": "La revisión mostró una caída anualizada de 0,8% (frente a -0,1% preliminar) por la debilidad exportadora, y el mercado espera que el Banco de Japón suba su tasa a 1,5% la próxima semana.",
-        "en": "The revision showed a 0.8% annualised contraction (versus a preliminary -0.1%) due to weak exports, and markets expect the Bank of Japan to raise its rate to 1.5% next week.",
-        "pt": "A revisão mostrou contração anualizada de 0,8% (ante -0,1% preliminar) pela fraqueza das exportações, e o mercado espera que o Banco do Japão eleve os juros para 1,5% na próxima semana."
+        "es": "Según Kyodo, el Banco de Japón subiría su tasa de 1,25% a 1,5% en su reunión del 17 y 18 de diciembre, y el mercado ve 1,75% o 2% hacia junio.",
+        "en": "According to Kyodo, the Bank of Japan would raise its rate from 1.25% to 1.5% at its December 17-18 meeting, and markets see 1.75% or 2% by June.",
+        "pt": "Segundo a Kyodo, o Banco do Japão elevaria sua taxa de 1,25% para 1,5% na reunião de 17 e 18 de dezembro, e o mercado vê 1,75% ou 2% até junho."
       }
     },
     {
@@ -483,19 +483,19 @@
         "pt": "China"
       },
       "codigo": "CN",
-      "medio": "Caixin Global",
-      "estatal": false,
-      "fecha": "2026-12-07",
-      "url": "https://www.caixinglobal.com/2026-12-07/china-growth-could-hit-45-in-2027-as-domestic-demand-takes-lead-102512728.html",
+      "medio": "Xinhua",
+      "estatal": true,
+      "fecha": "2026-12-08",
+      "url": "https://english.news.cn/20261208/7848ad2f41854618a6e493a14c4dffaf/c.html",
       "titular": {
-        "es": "China podría crecer 4,5% en 2027 con la demanda interna como motor",
-        "en": "China growth could hit 4.5% in 2027 as domestic demand takes the lead",
-        "pt": "China pode crescer 4,5% em 2027 com a demanda interna como motor"
+        "es": "Comercio exterior de China crece 20,8% entre enero y noviembre",
+        "en": "China's foreign trade expands 20.8% in first 11 months",
+        "pt": "Comércio exterior da China cresce 20,8% de janeiro a novembro"
       },
       "resumen": {
-        "es": "Xiong Yi, economista jefe de Deutsche Bank para la Gran China, prevé que el PIB chino crezca 4,5% en 2027, con la demanda interna reemplazando a las exportaciones como principal impulsor.",
-        "en": "Xiong Yi, Deutsche Bank's chief Greater China economist, expects China's GDP to grow 4.5% in 2027, with domestic demand replacing exports as the main driver.",
-        "pt": "Xiong Yi, economista-chefe do Deutsche Bank para a Grande China, prevê que o PIB chinês cresça 4,5% em 2027, com a demanda interna substituindo as exportações como principal motor."
+        "es": "El comercio de bienes de China sumó 49,8 billones de yuanes (unos US$ 7,43 billones) en enero-noviembre, con importaciones +24,6% y exportaciones +18,1%.",
+        "en": "China's goods trade reached 49.8 trillion yuan (about US$7.43 trillion) in January-November, with imports up 24.6% and exports up 18.1%.",
+        "pt": "O comércio de bens da China somou 49,8 trilhões de yuans (cerca de US$ 7,43 trilhões) de janeiro a novembro, com importações +24,6% e exportações +18,1%."
       }
     },
     {
@@ -508,16 +508,16 @@
       "medio": "Iran International (opositor, con sede en Londres)",
       "estatal": false,
       "fecha": "2026-12-06",
-      "url": "https://www.iranintl.com/en/202612067219",
+      "url": "https://www.iranintl.com/en/202612067914",
       "titular": {
-        "es": "Director de la CIA prevé que Irán se quede sin ingresos petroleros a fin de año",
-        "en": "CIA chief says Iran's oil revenue will dry up by year-end",
-        "pt": "Diretor da CIA prevê que o Irã fique sem receita do petróleo até o fim do ano"
+        "es": "Vicepresidente de Irán: hasta un alza de 1% en precios afecta a la sociedad",
+        "en": "Iran's vice president warns even a 1% price rise hurts society",
+        "pt": "Vice-presidente do Irã: até uma alta de 1% nos preços afeta a sociedade"
       },
       "resumen": {
-        "es": "El director de la CIA, John Ratcliffe, afirmó que Irán perderá la totalidad de sus ingresos por petróleo hacia fin de año, algo inédito en 47 años.",
-        "en": "CIA Director John Ratcliffe said Iran will lose all of its oil revenue by year-end, a first in 47 years.",
-        "pt": "O diretor da CIA, John Ratcliffe, afirmou que o Irã perderá toda a sua receita do petróleo até o fim do ano, algo inédito em 47 anos."
+        "es": "Mohammad Reza Aref pidió coordinar al gobierno y al sector privado para frenar las alzas y reconoció que la pasta sigue entre 12% y 13% sobre su precio original pese a una rebaja reciente.",
+        "en": "Mohammad Reza Aref called for government and private-sector coordination to curb price increases and acknowledged that pasta remains 12% to 13% above its original price despite a recent cut.",
+        "pt": "Mohammad Reza Aref pediu coordenação entre governo e setor privado para conter as altas e reconheceu que o macarrão segue entre 12% e 13% acima do preço original, apesar de um corte recente."
       }
     },
     {
@@ -530,16 +530,16 @@
       "medio": "Arab News",
       "estatal": false,
       "fecha": "2026-12-07",
-      "url": "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509",
+      "url": "https://www.arabnews.com/business/pif-launches-global-ports-and-logistics-co-in-132bn-push-3015541",
       "titular": {
-        "es": "Petróleo sube más de US$1 por barril tras ataques a buques tanque",
-        "en": "Oil rises over $1 a barrel on supply concerns and tanker attacks",
-        "pt": "Petróleo sobe mais de US$ 1 por barril após ataques a petroleiros"
+        "es": "PIF lanza compañía global de puertos y logística para atraer US$13.200 millones",
+        "en": "PIF launches global ports and logistics company to attract $13.2 billion",
+        "pt": "PIF lança empresa global de portos e logística para atrair US$ 13,2 bilhões"
       },
       "resumen": {
-        "es": "El Brent subió US$1,42 (1,55%) a US$93,05 por barril y el WTI US$1,27 a US$84,42, por temores sobre el suministro tras los ataques a buques tanque.",
-        "en": "Brent rose $1.42 (1.55%) to $93.05 a barrel and WTI gained $1.27 to $84.42 on supply fears after attacks on tankers.",
-        "pt": "O Brent subiu US$ 1,42 (1,55%), para US$ 93,05 por barril, e o WTI avançou US$ 1,27, para US$ 84,42, por temores de oferta após ataques a petroleiros."
+        "es": "El fondo soberano saudí espera más de US$13.200 millones en inversión privada en cinco años y un aporte acumulado de US$6.700 millones al PIB hacia fines de 2030.",
+        "en": "The Saudi sovereign fund expects more than $13.2 billion in private investment over five years and a cumulative $6.7 billion contribution to GDP by the end of 2030.",
+        "pt": "O fundo soberano saudita espera mais de US$ 13,2 bilhões em investimento privado em cinco anos e uma contribuição acumulada de US$ 6,7 bilhões ao PIB até o fim de 2030."
       }
     },
     {
@@ -549,19 +549,19 @@
         "pt": "Itália"
       },
       "codigo": "IT",
-      "medio": "Milano Finanza",
+      "medio": "ANSA",
       "estatal": false,
       "fecha": "2026-12-07",
-      "url": "https://www.milanofinanza.it/news/stellantis-taglia-la-produzione-a-mirafiori-si-scendera-a-un-solo-turno-da-gennaio-202612071149233922",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_ace4e082-321a-4ed2-b32a-c202fde39502.html",
       "titular": {
-        "es": "Stellantis reduce a un solo turno la producción en Mirafiori desde enero",
-        "en": "Stellantis cuts Mirafiori output to a single shift from January",
-        "pt": "Stellantis reduz produção em Mirafiori a um único turno a partir de janeiro"
+        "es": "Giorgetti: el alza de tasas costará a Italia 14.000 millones de euros más",
+        "en": "Giorgetti: higher interest rates will cost Italy 14 billion euros more",
+        "pt": "Giorgetti: alta dos juros custará à Itália 14 bilhões de euros a mais"
       },
       "resumen": {
-        "es": "Stellantis bajará a un solo turno las carrocerías de su planta de Mirafiori, en Turín, desde enero de 2027 y no renovará 330 contratos temporales, según el sindicato Fiom.",
-        "en": "Stellantis will move the body shops at its Mirafiori plant in Turin to a single shift from January 2027 and will not renew 330 temporary contracts, according to the Fiom union.",
-        "pt": "A Stellantis passará as carrocerias da fábrica de Mirafiori, em Turim, para um único turno a partir de janeiro de 2027 e não renovará 330 contratos temporários, segundo o sindicato Fiom."
+        "es": "El ministro de Economía dijo que la subida de las tasas de interés costará 14.000 millones de euros adicionales entre este año y el próximo, y citó fraudes de más de 10.000 millones ligados al Superbonus.",
+        "en": "The economy minister said rising interest rates will cost an extra 14 billion euros between this year and next, and cited more than 10 billion euros in fraud linked to the Superbonus.",
+        "pt": "O ministro da Economia disse que a alta dos juros custará 14 bilhões de euros adicionais entre este ano e o próximo e citou fraudes de mais de 10 bilhões ligadas ao Superbonus."
       }
     },
     {
@@ -574,16 +574,16 @@
       "medio": "Daily News Egypt",
       "estatal": false,
       "fecha": "2026-12-07",
-      "url": "https://dailynewsegypt.com/2026/12/07/al-sisi-inaugurates-upgraded-sokhna-port-as-egypt-invests-egp-2trn-in-transport-infrastructure/",
+      "url": "https://dailynewsegypt.com/2026/12/07/egypt-targets-15-markets-through-machinery-equipment-buyers-mission/",
       "titular": {
-        "es": "Egipto inaugura el renovado puerto de Sokhna e invierte EGP 2 billones en transporte",
-        "en": "Egypt opens upgraded Sokhna Port, invests EGP 2 trillion in transport",
-        "pt": "Egito inaugura porto de Sokhna renovado e investe EGP 2 trilhões em transporte"
+        "es": "Egipto apunta a 15 mercados para exportar maquinaria y equipos",
+        "en": "Egypt targets 15 markets for machinery and equipment exports",
+        "pt": "Egito mira 15 mercados para exportar máquinas e equipamentos"
       },
       "resumen": {
-        "es": "Al-Sisi afirmó que Egipto ha invertido más de EGP 2 billones en infraestructura de transporte y que por el Canal de Suez pasa cerca del 12% del comercio mundial.",
-        "en": "Al-Sisi said Egypt has invested more than EGP 2 trillion in transport infrastructure and that about 12% of global trade passes through the Suez Canal.",
-        "pt": "Al-Sisi afirmou que o Egito investiu mais de EGP 2 trilhões em infraestrutura de transporte e que cerca de 12% do comércio mundial passa pelo Canal de Suez."
+        "es": "Quince empresas egipcias se reúnen con 35 compradores de 15 países árabes y africanos; las exportaciones del sector subieron de US$57 millones en 2022 a US$160 millones en 2025 y suman US$103 millones a octubre de 2026.",
+        "en": "Fifteen Egyptian companies are meeting 35 buyers from 15 Arab and African countries; sector exports rose from $57 million in 2022 to $160 million in 2025 and reached $103 million through October 2026.",
+        "pt": "Quinze empresas egípcias se reúnem com 35 compradores de 15 países árabes e africanos; as exportações do setor subiram de US$ 57 milhões em 2022 para US$ 160 milhões em 2025 e somam US$ 103 milhões até outubro de 2026."
       }
     },
     {
@@ -593,19 +593,19 @@
         "pt": "África do Sul"
       },
       "codigo": "ZA",
-      "medio": "Daily Maverick",
+      "medio": "Business Day",
       "estatal": false,
-      "fecha": "2026-12-07",
-      "url": "https://www.dailymaverick.co.za/article/2026-12-07-ports-cyberattack-and-how-troubled-durban-terminal-dodged-the-bullet-almost/",
+      "fecha": "2026-12-08",
+      "url": "https://businessday.co.za/companies/2026-12-08-not-sweet-enough-northern-star-rejects-gold-fields-revised-offer",
       "titular": {
-        "es": "Ciberataque obliga a Transnet a declarar fuerza mayor en terminales portuarios",
-        "en": "Cyberattack forces Transnet to declare force majeure at port terminals",
-        "pt": "Ataque cibernético obriga Transnet a declarar força maior em terminais portuários"
+        "es": "Northern Star rechaza oferta mejorada de Gold Fields por más de R455.000 millones",
+        "en": "Northern Star rejects Gold Fields' revised offer worth over R455bn",
+        "pt": "Northern Star rejeita oferta revisada da Gold Fields de mais de 455 bilhões de rands"
       },
       "resumen": {
-        "es": "Transnet Port Terminals declaró fuerza mayor el 6 de diciembre tras detectar malware, y para la noche del lunes 7 dos terminales de Durban ya operaban con normalidad.",
-        "en": "Transnet Port Terminals declared force majeure on 6 December after detecting malware, and by Monday night, 7 December, two Durban terminals were back to normal operations.",
-        "pt": "A Transnet Port Terminals declarou força maior em 6 de dezembro após detectar malware, e na noite de segunda-feira, 7, dois terminais de Durban já operavam normalmente."
+        "es": "La minera australiana rechazó la segunda propuesta de la sudafricana, que sube la oferta en unos R42.000 millones (A$3.600 millones sobre la de septiembre) y estima sinergias de US$4.000 a 5.000 millones.",
+        "en": "The Australian miner rejected the South African group's second proposal, which raises the bid by about R42bn (A$3.6bn above September's) and estimates synergies of $4bn to $5bn.",
+        "pt": "A mineradora australiana rejeitou a segunda proposta da sul-africana, que eleva a oferta em cerca de 42 bilhões de rands (A$ 3,6 bilhões acima da de setembro) e estima sinergias de US$ 4 bilhões a 5 bilhões."
       }
     },
     {
@@ -615,19 +615,19 @@
         "pt": "Brasil"
       },
       "codigo": "BR",
-      "medio": "IstoÉ Dinheiro",
+      "medio": "O Globo (Agência O Globo, republicado por Tribuna do Sertão)",
       "estatal": false,
       "fecha": "2026-12-07",
-      "url": "https://istoedinheiro.com.br/boletim-focus-07-dezembro-2026-selic-inflacao-pib",
+      "url": "https://www.tribunadosertao.com.br/financas/2026/12/07/1039244-entenda-ponto-a-ponto-o-novo-pacote-fiscal-do-governo",
       "titular": {
-        "es": "Focus: el mercado mantiene la Selic en 13,75% y eleva la inflación proyectada",
-        "en": "Focus survey: market keeps Selic at 13.75%, raises inflation forecasts",
-        "pt": "Focus: mercado prevê Selic a 13,75% e eleva projeções para a inflação"
+        "es": "Gobierno de Brasil anuncia paquete fiscal de R$100.400 millones para 2027",
+        "en": "Brazil's government announces R$100.4 billion fiscal package for 2027",
+        "pt": "Governo anuncia pacote fiscal de R$ 100,4 bilhões para 2027"
       },
       "resumen": {
-        "es": "El mercado elevó la inflación esperada para 2026 a 5,18% y para 2027 a 5,32%, y recortó el crecimiento de 2027 a 0,71%, con la Selic en 13,75% a fin de año.",
-        "en": "The market raised its inflation forecast to 5.18% for 2026 and 5.32% for 2027 and cut 2027 growth to 0.71%, with the Selic at 13.75% at year-end.",
-        "pt": "O mercado elevou a inflação esperada para 5,18% em 2026 e 5,32% em 2027 e cortou o crescimento de 2027 para 0,71%, com a Selic em 13,75% no fim do ano."
+        "es": "El paquete combina R$78.400 millones en recortes de gasto y R$22.000 millones en ingresos, incluida un alza de la CSLL a los bancos de 20% a 25% y un nuevo tributo a las grandes tecnológicas.",
+        "en": "The package combines R$78.4 billion in spending cuts and R$22 billion in revenue measures, including raising the CSLL tax on banks from 20% to 25% and a new levy on big tech platforms.",
+        "pt": "O pacote combina R$ 78,4 bilhões em cortes de gastos e R$ 22 bilhões em receitas, incluindo alta da CSLL dos bancos de 20% para 25% e uma nova contribuição sobre as big techs."
       }
     },
     {
@@ -637,19 +637,19 @@
         "pt": "Chile"
       },
       "codigo": "CL",
-      "medio": "La Tercera (Pulso)",
+      "medio": "El Mercurio/Emol",
       "estatal": false,
       "fecha": "2026-12-07",
-      "url": "https://www.latercera.com/pulso/noticia/exportaciones-chilenas-a-noviembre-superan-todo-lo-enviado-en-2025-y-llegan-a-us-116-mil-millones/",
+      "url": "https://www.emol.com/noticias/Economia/2026/12/07/1219305/inflacion-noviembre-banco-central.html",
       "titular": {
-        "es": "Exportaciones chilenas a noviembre superan todo 2025 y llegan a US$116 mil millones",
-        "en": "Chile's exports through November top all of 2025, reaching $116 billion",
-        "pt": "Exportações chilenas até novembro superam todo 2025 e chegam a US$ 116 bilhões"
+        "es": "Tras IPC alto, el mercado prevé que la inflación cierre 2026 cerca de 5%",
+        "en": "After high CPI, market sees 2026 inflation ending near 5%",
+        "pt": "Após IPC alto, mercado prevê inflação perto de 5% no fim de 2026"
       },
       "resumen": {
-        "es": "Entre enero y noviembre las exportaciones sumaron US$116.880 millones (+19%), de los cuales US$62.342 millones fueron de cobre, cerca del 53% del total.",
-        "en": "From January to November exports totaled $116.88 billion (+19%), of which $62.342 billion was copper, about 53% of the total.",
-        "pt": "De janeiro a novembro as exportações somaram US$ 116,88 bilhões (+19%), dos quais US$ 62,342 bilhões foram de cobre, cerca de 53% do total."
+        "es": "El IPC de noviembre subió 0,6% mensual, sobre el 0,4% esperado, y llevó la inflación anual a 4,8%, su mayor nivel desde marzo de 2025.",
+        "en": "November CPI rose 0.6% month on month, above the expected 0.4%, lifting annual inflation to 4.8%, its highest level since March 2025.",
+        "pt": "O IPC de novembro subiu 0,6% no mês, acima dos 0,4% esperados, e levou a inflação anual a 4,8%, o maior nível desde março de 2025."
       }
     }
   ]

@@ -1,8 +1,32 @@
 {
   "nota": "Índices bursátiles para el monitor de mercados. Valores de cierre verificados en la fuente indicada; null cuando aún no hay fuente pública verificable.",
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "indices": [
-    { "id": "ipsa", "nombre": { "es": "S&P IPSA", "en": "S&P IPSA", "pt": "S&P IPSA" }, "valor": null, "var_pct": null, "fecha": null, "fuente": null, "url": null },
-    { "id": "sp500", "nombre": { "es": "S&P 500", "en": "S&P 500", "pt": "S&P 500" }, "valor": 7297.07, "var_pct": -1.47, "fecha": "2026-12-04", "fuente": "AP vía La Nación", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/" }
+    {
+      "id": "ipsa",
+      "nombre": {
+        "es": "S&P IPSA",
+        "en": "S&P IPSA",
+        "pt": "S&P IPSA"
+      },
+      "valor": null,
+      "var_pct": null,
+      "fecha": null,
+      "fuente": null,
+      "url": null
+    },
+    {
+      "id": "sp500",
+      "nombre": {
+        "es": "S&P 500",
+        "en": "S&P 500",
+        "pt": "S&P 500"
+      },
+      "valor": 7222.54,
+      "var_pct": -1.02,
+      "fecha": "2026-12-07",
+      "fuente": "AP vía KRMG",
+      "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
+    }
   ]
 }
