@@ -2,7 +2,7 @@ name: Santiago weather observation
 on:
   workflow_dispatch:
   schedule:
-    - cron: '13,43 * * * *'
+    - cron: '13,28,43,58 * * * *'
   push:
     branches: [main]
     paths:
@@ -21,7 +21,11 @@ jobs:
       - name: Validate and retrieve station SCEL
         run: |
           python -m py_compile pulse/tools/santiago_weather.py
-          python pulse/tools/santiago_weather.py > "$RUNNER_TEMP/santiago.json"
+          for attempt in 1 2 3; do
+            if python pulse/tools/santiago_weather.py > "$RUNNER_TEMP/santiago.json"; then exit 0; fi
+            if [ "$attempt" -lt 3 ]; then sleep 20; fi
+          done
+          exit 1
       - name: Update public observation branch only
         run: |
           git fetch origin pulse-weather-data
