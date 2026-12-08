@@ -440,8 +440,8 @@ footer a, footer .fb { color: var(--on-dark); }
 .mo-weather small a { color:inherit; }
 .er-grid { gap:14px; padding-top:18px; }
 .er-item,.er-item + .er-item { --edition:#233e50; padding:16px; border:1px solid var(--rule); border-top:3px solid var(--edition); border-radius:10px; background:rgba(255,255,255,.57); box-shadow:0 5px 16px rgba(32,28,24,.045); grid-template-columns:minmax(70px,110px) minmax(0,1fr); gap:14px; }
-.er-weekly { --edition:#94523d; }
-.er-monthly { --edition:#535a70; }
+.er-item.er-weekly { --edition:#94523d; }
+.er-item.er-monthly { --edition:#535a70; }
 .er-cover { border-radius:3px; overflow:hidden; box-shadow:2px 5px 12px rgba(35,30,25,.13); }
 .er-cover img { width:100%; }
 .er-txt h3 { font-size:clamp(21px,2vw,26px); }
