@@ -468,6 +468,16 @@
   .hero-lead { max-width: 36em; }
   .dx-price div:nth-child(2) { background: var(--band); }
   .dx-menu button[aria-selected="true"] { background: var(--band); }
+
+  .mo-app-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,300px);gap:24px;align-items:center;padding-top:20px;padding-bottom:20px}
+  .mo-app-panel h2{font-size:clamp(24px,3.4vw,36px);line-height:1.2;margin:8px 0 10px}
+  .mo-app-panel p:not(.eyebrow){max-width:54ch;line-height:1.6}
+  .mo-app-actions{display:grid;gap:10px;min-width:0}
+  .mo-app-link{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:12px 15px;font:inherit;font-weight:600;border:1px solid #172b33;border-radius:6px;background:#172b33;color:white;text-decoration:none;cursor:pointer}
+  .mo-app-link:focus-visible{outline:2px solid #a34a35;outline-offset:3px}
+  .mo-app-disabled{background:transparent;color:inherit;border:1px solid currentColor;opacity:.55;cursor:not-allowed}
+  .mo-app-actions small{font-size:12px;line-height:1.45}
+  @media(max-width:720px){.mo-app-panel{grid-template-columns:1fr;gap:12px}}
 </style>
 </head>
 <body>
@@ -561,6 +571,21 @@
 <div class="ticker" aria-label="Indicadores">
   <div class="wrap"><div class="tick-row" id="ticker"></div><a class="tick-more" href="pulso.html" data-i18n="tick.more">Pulso económico →</a></div>
 </div>
+
+<section class="band home-only" id="metisops-app" aria-labelledby="metisops-app-title">
+  <div class="wrap mo-app-panel">
+    <div>
+      <p class="eyebrow">METISOPS PULSE</p>
+      <h2 id="metisops-app-title" data-i18n="app.title">Inteligencia económica, estés donde estés.</h2>
+      <p data-i18n="app.desc">Consulta mercados, indicadores y reportes de MetisOps desde tu navegador.</p>
+    </div>
+    <div class="mo-app-actions">
+      <a class="mo-app-link" href="pulse/" data-i18n="app.open">Abrir MetisOps</a>
+      <button type="button" class="mo-app-link mo-app-disabled" disabled data-i18n="app.download">Descargar MetisOps para Android</button>
+      <small data-i18n="app.status">Descarga Android pendiente de firma y publicación.</small>
+    </div>
+  </div>
+</section>
 
 <section class="band home-only" id="servicios">
   <div class="wrap">
@@ -791,6 +816,7 @@
       'hero.post': 'Read this week’s LinkedIn post →',
       'hero.tag': 'Operational strategy. <em>Excellence in execution.</em>',
       'hero.lead': 'Specialised advisory in industrial operations, logistics and projects. We bring together technical analysis, business insight and management discipline to strengthen organisational performance.',
+      'app.title': 'Economic intelligence, wherever you are.', 'app.desc': 'Explore MetisOps markets, indicators and reports in your browser.', 'app.open': 'Open MetisOps', 'app.download': 'Download MetisOps for Android', 'app.status': 'Android download pending signing and publication.',
       'hero.btn1': 'Request an initial meeting', 'hero.btn2': 'Areas of expertise',
       'tick.more': 'Economic pulse →',
       'srv.h2': 'Four areas, <em>one method.</em>',
@@ -832,6 +858,7 @@
       'hero.post': 'Leia a publicação desta semana no LinkedIn →',
       'hero.tag': 'Estratégia operacional. <em>Excelência na execução.</em>',
       'hero.lead': 'Assessoria especializada em operações industriais, logística e projetos. Integramos análise técnica, visão de negócio e gestão para fortalecer o desempenho das organizações.',
+      'app.title': 'Inteligência econômica, onde você estiver.', 'app.desc': 'Consulte mercados, indicadores e relatórios da MetisOps no navegador.', 'app.open': 'Abrir MetisOps', 'app.download': 'Baixar MetisOps para Android', 'app.status': 'Download Android pendente de assinatura e publicação.',
       'hero.btn1': 'Solicitar reunião de avaliação', 'hero.btn2': 'Áreas de especialização',
       'tick.more': 'Pulso econômico →',
       'srv.h2': 'Quatro áreas, <em>um só método.</em>',
