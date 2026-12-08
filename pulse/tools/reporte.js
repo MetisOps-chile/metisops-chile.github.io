@@ -17,6 +17,8 @@ if (!code) { console.error('Indique el código, por ejemplo PD-20261207'); proce
 const X = rd('pulse/reportes/textos/' + code + '.json');
 const data = rd('data.json'), H = rd('pulse/data/historial.json').series, M = rd('pulse/data/mercados.json');
 
+const MESC = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const fd = d => d ? (+d.slice(8, 10)) + ' ' + MESC[+d.slice(5, 7) - 1] : '—';
 const nf = (n, d) => new Intl.NumberFormat('es-CL', { minimumFractionDigits: d, maximumFractionDigits: d }).format(n);
 const ser = (k, tok) => (H[k] || []).filter(p => !tok || String(p[2] || '').includes(tok)).map(p => ({ d: p[0], v: p[1], f: p[2] }));
 const at = (s, d) => { let r = null; for (const p of s) if (p.d <= d) r = p; return r; };
@@ -46,10 +48,10 @@ function chile() {
     { nombre: 'Euro', fuente: 'Banco Central de Chile', valor_txt: '$' + nf(F.euro.valor, 2), ref: dd(F.euro.fecha) },
     { nombre: 'Unidad de Fomento', fuente: 'Banco Central de Chile · SII', valor_txt: '$' + nf(F.uf.valor, 2), ref: dd(F.uf.fecha) },
     { nombre: 'UTM', fuente: 'SII', valor_txt: '$' + nf(F.utm.valor, 0), ref: mo(F.utm.fecha) },
-    { nombre: 'IPC, variación mensual', fuente: 'INE', valor_txt: nf(F.ipc.valor, 1) + '%', ref: mo(F.ipc.fecha) },
-    { nombre: 'Tasa de Política Monetaria', fuente: 'Banco Central de Chile', valor_txt: nf(F.tpm.valor, 2) + '%', ref: 'desde ' + dd(F.tpm.fecha) },
-    { nombre: 'Imacec, variación anual', fuente: 'Banco Central de Chile', valor_txt: nf(F.imacec.valor, 1) + '%', ref: mo(F.imacec.fecha) },
-    { nombre: 'Desempleo', fuente: 'INE', valor_txt: nf(F.tasa_desempleo.valor, 1) + '%', ref: 'trim. móvil a ' + mo(F.tasa_desempleo.fecha) }
+    { nombre: 'IPC, var. mensual', fuente: 'INE', valor_txt: nf(F.ipc.valor, 1) + '%', ref: mo(F.ipc.fecha) },
+    { nombre: 'TPM', fuente: 'Banco Central de Chile', valor_txt: nf(F.tpm.valor, 2) + '%', ref: 'desde ' + dd(F.tpm.fecha) },
+    { nombre: 'Imacec, var. anual', fuente: 'Banco Central de Chile', valor_txt: nf(F.imacec.valor, 1) + '%', ref: mo(F.imacec.fecha) },
+    { nombre: 'Desempleo', fuente: 'INE', valor_txt: nf(F.tasa_desempleo.valor, 1) + '%', ref: 'trim. a ' + mo(F.tasa_desempleo.fecha) }
   ];
 }
 function newsFromHistory(from, to, max) {
@@ -80,6 +82,9 @@ if (X.tipo === 'daily') {
   R.series = { dolar: ser('dolar'), libra_cobre: ser('libra_cobre'), brent: ser('brent') };
   R.series_def = { dolar: 'observado o cierre según fuente diaria' };
   R.news = (data.news || []).map(simpleNews);
+  // Cifras grandes de la segunda página: seis indicadores del monitor con su variación y referencia.
+  R.cifras = ['USD/CLP', 'Cobre', 'Petróleo Brent', 'S&P 500', 'Oro', 'Flete contenedor 40\''].map(n => R.monitor.find(m => m.nombre === n)).filter(Boolean)
+    .map(m => ({ l: m.nombre, v: m.valor_txt, c: m.var, n: m.unidad + ' · ' + fd(m.fecha) + (m.desde ? ' · vs. ' + fd(m.desde) : '') }));
   R.fx = (data.fx || []).map(f => ({ codigo: f.codigo, nombre: f.moneda.es, clp: f.clp }));
 }
 if (X.tipo === 'weekly') {
@@ -107,10 +112,24 @@ if (X.tipo === 'weekly') {
   ];
   const next = new Date(X.hasta + 'T12:00:00Z'); next.setUTCDate(next.getUTCDate() + 1);
   R.news = newsFromHistory(X.desde, next.toISOString().slice(0, 10), 8).map(simpleNews);
+  // Pregunta de la semana vigente de MetisOps (data.json → semana), con su publicación de origen.
+  const pub = (data.publicaciones || [])[0] || {};
+  R.pregunta = { texto: data.semana.pregunta.es, tema: data.semana.tema, fecha: pub.fecha || data.semana.desde, url: data.semana.post_url || pub.url || '' };
 }
 if (X.tipo === 'monthly') {
   const inM = s => s.filter(p => p.d.slice(0, 7) === X.mes);
   R.series = { libra_cobre: inM(ser('libra_cobre')), dolar: inM(ser('dolar')) };
+  const span = (k, nombre, dec, pre, unidad, tok) => { const s = inM(ser(k, tok)); const a = s[0], z = s[s.length - 1];
+    return { l: nombre, v: pre + nf(z.v, dec), c: pct(a, z), n: unidad + ' · ' + fd(a.d) + ' → ' + fd(z.d) }; };
+  const F = data.fallback;
+  R.cifras = [
+    span('libra_cobre', 'Cobre', 2, 'US$ ', 'US$ por libra'),
+    span('wci', 'Flete contenedor 40\'', 0, 'US$ ', 'US$ por FEU (Drewry)'),
+    span('brent', 'Petróleo Brent', 2, 'US$ ', 'US$ por barril'),
+    { l: 'IPC de octubre', v: nf(F.ipc.valor, 1) + '%', n: 'variación mensual · INE' },
+    { l: 'Imacec de octubre', v: nf(F.imacec.valor, 1) + '%', n: 'variación anual · Banco Central de Chile' },
+    { l: 'Desempleo', v: nf(F.tasa_desempleo.valor, 1) + '%', n: 'trimestre agosto-octubre · INE' }
+  ];
 }
 
 (async () => {
@@ -118,11 +137,16 @@ if (X.tipo === 'monthly') {
   const year = X.fecha.slice(0, 4), dir = path.join(ROOT, 'pulse', 'reportes', year);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, code + '.json'), JSON.stringify(R, null, 1));
-  const b = await chromium.launch(), p = await b.newPage();
+  // La diagramación se mide con el mismo ancho útil de la hoja A4 (210 − 2 × 16 mm = 178 mm ≈ 673 px).
+  const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 673, height: 1000 } });
+  await p.emulateMedia({ media: 'print' });
+  p.on('console', m => { if (process.env.DEBUG) console.log('  ', m.text()); });
   await p.addInitScript(r => { window.R = r; }, R);
   await p.goto('http://localhost:8765/pulse/reportes/plantilla.html');
   await p.waitForFunction('window.READY === true');
   await p.evaluate(() => document.fonts.ready);
+  const errs = await p.evaluate(() => window.LAYOUT_ERR || []);
+  if (errs.length) { console.error('Diagramación rechazada:\n - ' + errs.join('\n - ')); await b.close(); process.exit(2); }
   const name = { daily: 'Pulse Daily', weekly: 'Pulse Weekly', monthly: 'Pulse Monthly' }[X.tipo];
   await p.pdf({ path: path.join(dir, code + '.pdf'), format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true,
     headerTemplate: '<span></span>',

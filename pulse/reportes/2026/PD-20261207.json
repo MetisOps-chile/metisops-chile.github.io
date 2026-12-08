@@ -374,19 +374,19 @@
    "ref": "dic 2026"
   },
   {
-   "nombre": "IPC, variación mensual",
+   "nombre": "IPC, var. mensual",
    "fuente": "INE",
    "valor_txt": "0,5%",
    "ref": "oct 2026"
   },
   {
-   "nombre": "Tasa de Política Monetaria",
+   "nombre": "TPM",
    "fuente": "Banco Central de Chile",
    "valor_txt": "4,50%",
    "ref": "desde 27 oct 2026"
   },
   {
-   "nombre": "Imacec, variación anual",
+   "nombre": "Imacec, var. anual",
    "fuente": "Banco Central de Chile",
    "valor_txt": "-1,7%",
    "ref": "oct 2026"
@@ -395,7 +395,7 @@
    "nombre": "Desempleo",
    "fuente": "INE",
    "valor_txt": "10,0%",
-   "ref": "trim. móvil a oct 2026"
+   "ref": "trim. a oct 2026"
   }
  ],
  "news": [
@@ -446,6 +446,44 @@
    "tema": "Minería",
    "titular": "Lundin Mining y BHP aprueban US$ 8.700 millones para la Etapa 1 de Vicuña",
    "resumen": "La inversión, 22% mayor que la estimación de 2025, apunta a unas 200.000 toneladas anuales de cobre con primera producción en la segunda mitad de 2030."
+  }
+ ],
+ "cifras": [
+  {
+   "l": "USD/CLP",
+   "v": "$1.035,90",
+   "c": 0.9550726050092662,
+   "n": "pesos por US$ (observado) · 7 dic"
+  },
+  {
+   "l": "Cobre",
+   "v": "US$ 5,49",
+   "c": -1.6129032258064502,
+   "n": "US$ por libra · 4 dic · vs. 2 dic"
+  },
+  {
+   "l": "Petróleo Brent",
+   "v": "US$ 91,63",
+   "c": -3.8812545893213035,
+   "n": "US$ por barril · 4 dic · vs. 2 dic"
+  },
+  {
+   "l": "S&P 500",
+   "v": "7.297,07",
+   "c": -1.47,
+   "n": "puntos · 4 dic"
+  },
+  {
+   "l": "Oro",
+   "v": "US$ 3.793,40",
+   "c": 3.6533049157034814,
+   "n": "US$ por onza · 4 dic · vs. 2 dic"
+  },
+  {
+   "l": "Flete contenedor 40'",
+   "v": "US$ 4.308",
+   "c": 6.845238095238093,
+   "n": "US$ por FEU (Drewry WCI) · 3 dic · vs. 26 nov"
   }
  ],
  "fx": [

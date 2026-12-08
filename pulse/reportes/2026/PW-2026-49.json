@@ -444,5 +444,11 @@
    "titular": "El flete de contenedores sube 7% impulsado por la ruta Asia-Europa",
    "resumen": "El índice WCI de Drewry subió 7% a US$ 4.308 por contenedor de 40 pies; Shanghái-Rotterdam avanzó 15% a US$ 3.994."
   }
- ]
+ ],
+ "pregunta": {
+  "texto": "¿Si evaluara hoy el capital pendiente de comprometer, mantendría su decisión de inversión?",
+  "tema": "Disciplina de capital",
+  "fecha": "2026-11-24",
+  "url": ""
+ }
 }

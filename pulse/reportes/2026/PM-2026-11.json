@@ -141,5 +141,40 @@
    }
   ]
  },
- "series_def": {}
+ "series_def": {},
+ "cifras": [
+  {
+   "l": "Cobre",
+   "v": "US$ 5,52",
+   "c": -10.534846029173428,
+   "n": "US$ por libra · 13 nov → 30 nov"
+  },
+  {
+   "l": "Flete contenedor 40'",
+   "v": "US$ 4.032",
+   "c": -6.341463414634141,
+   "n": "US$ por FEU (Drewry) · 12 nov → 26 nov"
+  },
+  {
+   "l": "Petróleo Brent",
+   "v": "US$ 96,37",
+   "c": 0.5005735738867534,
+   "n": "US$ por barril · 16 nov → 30 nov"
+  },
+  {
+   "l": "IPC de octubre",
+   "v": "0,5%",
+   "n": "variación mensual · INE"
+  },
+  {
+   "l": "Imacec de octubre",
+   "v": "-1,7%",
+   "n": "variación anual · Banco Central de Chile"
+  },
+  {
+   "l": "Desempleo",
+   "v": "10,0%",
+   "n": "trimestre agosto-octubre · INE"
+  }
+ ]
 }

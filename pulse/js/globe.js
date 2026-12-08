@@ -7,15 +7,15 @@
   'use strict';
 
   var PERIOD_S = 60;            // segundos por revolución
-  var LON0 = -62;               // longitud inicial al centro: América del Sur
-  var LAT0 = -14;               // inclinación de la vista hacia el hemisferio sur
+  var LON0 = -78;               // longitud inicial al centro: el continente americano
+  var LAT0 = 8;                 // inclinación: ambas Américas visibles al inicio
   var MARK = { lon: -70.65, lat: -33.45 }; // Santiago de Chile
   var TERRA = [160 / 255, 72 / 255, 50 / 255]; // terracota aprobada (#A04832)
-  var INK = [34 / 255, 34 / 255, 32 / 255];      // negro tinta (#222220)
+  var INK = [52 / 255, 51 / 255, 48 / 255];      // tinta de grabado, levemente más clara que el negro de texto
 
   var VS = 'attribute vec2 p;varying vec2 v;void main(){v=p;gl_Position=vec4(p,0.,1.);}';
-  // Estilo grabado: mares con líneas paralelas, continentes con trama de puntos de imprenta,
-  // costas en tinta y retícula geográfica tenue. El sombreado solo cambia el grosor del trazo.
+  // Estilo grabado (referencia aprobada del banner): océano en papel, continentes en punteado de imprenta
+  // con ruido estocástico, retícula geográfica fina y borde tenue. El sombreado solo cambia el tamaño del punto.
   var FS = [
     '#ifdef GL_OES_standard_derivatives',
     '#extension GL_OES_standard_derivatives : enable',
@@ -24,6 +24,7 @@
     'varying vec2 v;uniform sampler2D t;uniform float lon;uniform float lat;uniform float px;uniform float dens;',
     'uniform vec3 mk;uniform vec3 terra;uniform vec3 bg;uniform vec3 ink;',
     'const float PI=3.14159265358979;',
+    'float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}',
     'float aa(float x){',
     '#ifdef GL_OES_standard_derivatives',
     '  return max(fwidth(x),1e-4);',
@@ -33,9 +34,9 @@
     '}',
     'void main(){',
     '  float r=length(v);',
-    '  float edge=1.-smoothstep(1.-px*1.2,1.+px*.2,r);',
-    '  float rim=(1.-smoothstep(px*.9,px*1.9,abs(r-1.+px*.6)));',
     '  if(r>1.+px*2.){gl_FragColor=vec4(0.);return;}',
+    '  float edge=1.-smoothstep(1.-px*1.2,1.+px*.2,r);',
+    '  float rim=(1.-smoothstep(px*.6,px*1.6,abs(r-1.+px*.5)))*.45;',
     '  float z=sqrt(max(0.,1.-r*r));',
     '  float cl=cos(lat),sl=sin(lat);',
     '  float y2=v.y*cl+z*sl; float z2=-v.y*sl+z*cl;',
@@ -43,33 +44,27 @@
     '  vec2 uv=vec2(fract((lo+PI)/(2.*PI)),(PI*.5-la)/PI);',
     '  vec3 tx=texture2D(t,uv).rgb;',
     '  vec3 n=normalize(vec3(v.x,v.y,z));',
-    '  float lit=clamp(dot(n,normalize(vec3(-.5,.45,.74))),0.,1.);',
+    '  float lit=clamp(dot(n,normalize(vec3(-.45,.5,.74))),0.,1.);',
     '  float tone=clamp(1.-lit,0.,1.);',
-    '  float limb=1.-smoothstep(0.,.5,z);',
-    // Mar: líneas a lo largo de los paralelos (en coordenadas de pantalla para un trazo uniforme).
-    '  float f=v.y*dens*.5;',
-    '  float dl=abs(fract(f)-.5)*2.;',
-    '  float wl=mix(.06,.46,clamp(tone*.9+limb*.55,0.,1.));',
-    '  float sea=1.-smoothstep(1.-wl-aa(f)*2.,1.-wl+aa(f)*2.,1.-dl);',
-    // Tierra: trama de puntos fija a la superficie (rota con el planeta).
-    '  vec2 q=vec2(lo*cos(la),la)*dens*.36;',
-    '  vec2 cq=fract(q)-.5; float dq=length(cq);',
-    '  float rd=mix(.17,.46,clamp(.2+tone*.75+limb*.35,0.,1.));',
-    '  float aq=aa(q.x)*1.5;',
-    '  float dots=1.-smoothstep(rd-aq,rd+aq,dq);',
-    '  float landInk=max(dots*.95,.10);',
-    '  float a=mix(sea*.34,landInk,tx.r);',
-    '  a=max(a,tx.g*.95);',
-    '  a=max(a,tx.b*.22*(1.-tx.r));',
+    '  float limb=1.-smoothstep(0.,.45,z);',
+    // Punteado estocástico fijo a la superficie: celda con desplazamiento y tamaño aleatorios.
+    '  vec2 q=vec2(lo*cos(la),la)*dens*.5;',
+    '  vec2 id=floor(q); vec2 f=fract(q)-.5;',
+    '  vec2 jit=vec2(h21(id),h21(id+17.3))-.5;',
+    '  float dq=length(f-jit*.45);',
+    '  float rr=h21(id+3.1);',
+    '  float aq=aa(q.x)*1.2;',
+    '  float landT=clamp(.42+tone*.55+limb*.25+(rr-.5)*.35,0.,1.);',
+    '  float rd=mix(.10,.50,landT);',
+    '  float land=(1.-smoothstep(rd-aq,rd+aq,dq))*.92;',
+    '  float seaT=clamp(limb*.55+tone*.12,0.,1.);',
+    '  float rs=mix(0.,.30,seaT)*step(.55,rr);',
+    '  float sea=(1.-smoothstep(rs-aq,rs+aq,dq))*.45*step(.001,rs);',
+    '  float a=mix(sea,land,smoothstep(.35,.65,tx.r));',
+    '  a=max(a,tx.g*.30);',
+    '  a=max(a,tx.b*.30);',
     '  a=max(a,rim);',
     '  vec3 c=mix(bg,ink,a);',
-    '  vec3 w=vec3(cos(la)*sin(lo),sin(la),cos(la)*cos(lo));',
-    '  float d=acos(clamp(dot(w,mk),-1.,1.));',
-    '  float dot1=1.-smoothstep(.014,.014+px*2.,d);',
-    '  float ring=(1.-smoothstep(.034,.034+px*1.6,d))*smoothstep(.028,.028+px*1.6,d);',
-    '  float halo=1.-smoothstep(.014,.034,d);',
-    '  c=mix(c,bg,halo*(1.-dot1)*(1.-ring)*.85);',
-    '  c=mix(c,terra,max(dot1,ring*.9));',
     '  float al=max(edge,rim);',
     '  gl_FragColor=vec4(c*al,al);',
     '}'
@@ -165,8 +160,8 @@
     var lon = LON0 - 360 * (this.elapsed / PERIOD_S);
     gl.uniform1f(this.u.lon, rad(lon));
     gl.uniform1f(this.u.px, 2 / d);
-    // Densidad del trazo: una línea cada ~5,5 px CSS, sin importar el tamaño del globo ni la densidad de pantalla.
-    gl.uniform1f(this.u.dens, Math.max(50, d / (5.5 * Math.min(global.devicePixelRatio || 1, 2))));
+    // Densidad del punteado: un punto cada ~3,6 px CSS, sin importar el tamaño del globo ni la densidad de pantalla.
+    gl.uniform1f(this.u.dens, Math.max(50, d / (3.6 * Math.min(global.devicePixelRatio || 1, 2))));
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
   };
 

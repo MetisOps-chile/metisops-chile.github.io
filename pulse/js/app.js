@@ -13,8 +13,8 @@
     es: {
       'proto': 'Prototipo', 'vs': 'vs.', 'u.rep': 'Reportes', 'u.cons': 'Consultoría', 'u.dl': 'Descargar Pulse Daily', 'ed.num': 'Edición N.º {n}',
       'hero.msg': 'Mercados, economía y tendencias que impactan la industria.', 'hero.cap': 'Santiago de Chile', 'hero.pause': 'Pausar', 'hero.play': 'Girar',
-      'hero.globe': 'Planeta Tierra en estilo de grabado, centrado en América, con Santiago de Chile marcado en terracota.',
-      'ov.usd': 'USD/CLP · 12 meses', 'ov.cu': 'Cobre · 12 meses', 'ov.src': 'Fuente: Banco Central de Chile',
+      'hero.globe': 'Planeta Tierra en estilo de grabado, centrado en América, con gráficos del cobre y del dólar.',
+      'ov.usd': 'Dólar, promedio mensual', 'ov.cu': 'Cobre: velas semanales y tendencia, 12 meses', 'ov.src': 'Fuente: Banco Central de Chile', 'ov.cu2': 'Cobre: velas diarias y tendencia, desde nov. 2026', 'ov.usd2': 'Dólar diario', 'ov.src2': 'Registro MetisOps Pulse (BCCh)', 'side.chart2': 'Dólar y cobre desde noviembre', 'feat.note2': 'Base 100 = primer dato común. Registro diario de MetisOps Pulse (Banco Central de Chile; dólar observado o cierre según la fuente diaria).',
       'sec.all': 'Portada', 'sec.mercados': 'Mercados', 'sec.macro': 'Macroeconomía', 'sec.commodities': 'Commodities', 'sec.industria': 'Industria', 'sec.logistica': 'Logística', 'sec.global': 'Economía Global',
       'mon.h': 'Monitor de mercados', 'mon.series': 'Serie', 'mon.na': 'Fuente pendiente', 'mon.prev': 'vs. anterior',
       'side.ind': 'Indicadores de Chile', 'side.all': 'Ver detalle →', 'side.chart': 'Dólar y cobre, 12 meses',
@@ -62,8 +62,8 @@
     en: {
       'proto': 'Prototype', 'vs': 'vs.', 'u.rep': 'Reports', 'u.cons': 'Consulting', 'u.dl': 'Download Pulse Daily', 'ed.num': 'Edition No. {n}',
       'hero.msg': 'Markets, the economy and the trends that shape industry.', 'hero.cap': 'Santiago, Chile', 'hero.pause': 'Pause', 'hero.play': 'Rotate',
-      'hero.globe': 'Planet Earth in engraving style, centred on the Americas, with Santiago, Chile, marked in terracotta.',
-      'ov.usd': 'USD/CLP · 12 months', 'ov.cu': 'Copper · 12 months', 'ov.src': 'Source: Central Bank of Chile',
+      'hero.globe': 'Planet Earth in engraving style, centred on the Americas, with copper and dollar charts.',
+      'ov.usd': 'Dollar, monthly average', 'ov.cu': 'Copper: weekly candles and trend, 12 months', 'ov.src': 'Source: Central Bank of Chile', 'ov.cu2': 'Copper: daily candles and trend, since Nov 2026', 'ov.usd2': 'Daily dollar', 'ov.src2': 'MetisOps Pulse record (Central Bank of Chile)', 'side.chart2': 'Dollar and copper since November', 'feat.note2': 'Base 100 = first common value. MetisOps Pulse daily record (Central Bank of Chile; observed dollar or close per daily source).',
       'sec.all': 'Front page', 'sec.mercados': 'Markets', 'sec.macro': 'Macroeconomics', 'sec.commodities': 'Commodities', 'sec.industria': 'Industry', 'sec.logistica': 'Logistics', 'sec.global': 'Global Economy',
       'mon.h': 'Market monitor', 'mon.series': 'Series', 'mon.na': 'Source pending', 'mon.prev': 'vs. previous',
       'side.ind': 'Chile indicators', 'side.all': 'Details →', 'side.chart': 'Dollar and copper, 12 months',
@@ -111,8 +111,8 @@
     pt: {
       'proto': 'Protótipo', 'vs': 'vs.', 'u.rep': 'Relatórios', 'u.cons': 'Consultoria', 'u.dl': 'Baixar Pulse Daily', 'ed.num': 'Edição n.º {n}',
       'hero.msg': 'Mercados, economia e tendências que impactam a indústria.', 'hero.cap': 'Santiago do Chile', 'hero.pause': 'Pausar', 'hero.play': 'Girar',
-      'hero.globe': 'Planeta Terra em estilo de gravura, centrado nas Américas, com Santiago do Chile marcada em terracota.',
-      'ov.usd': 'USD/CLP · 12 meses', 'ov.cu': 'Cobre · 12 meses', 'ov.src': 'Fonte: Banco Central do Chile',
+      'hero.globe': 'Planeta Terra em estilo de gravura, centrado nas Américas, com gráficos do cobre e do dólar.',
+      'ov.usd': 'Dólar, média mensal', 'ov.cu': 'Cobre: velas semanais e tendência, 12 meses', 'ov.src': 'Fonte: Banco Central do Chile', 'ov.cu2': 'Cobre: velas diárias e tendência, desde nov. 2026', 'ov.usd2': 'Dólar diário', 'ov.src2': 'Registro MetisOps Pulse (BCCh)', 'side.chart2': 'Dólar e cobre desde novembro', 'feat.note2': 'Base 100 = primeiro dado comum. Registro diário do MetisOps Pulse (Banco Central do Chile; dólar observado ou fechamento conforme a fonte diária).',
       'sec.all': 'Capa', 'sec.mercados': 'Mercados', 'sec.macro': 'Macroeconomia', 'sec.commodities': 'Commodities', 'sec.industria': 'Indústria', 'sec.logistica': 'Logística', 'sec.global': 'Economia Global',
       'mon.h': 'Monitor de mercados', 'mon.series': 'Série', 'mon.na': 'Fonte pendente', 'mon.prev': 'vs. anterior',
       'side.ind': 'Indicadores do Chile', 'side.all': 'Ver detalhe →', 'side.chart': 'Dólar e cobre, 12 meses',
@@ -293,6 +293,12 @@
     return [{ d: s[s.length - 2][0], v: s[s.length - 2][1] }, { d: s[s.length - 1][0], v: s[s.length - 1][1] }];
   }
   var COM_IDS = ['brent', 'wti', 'oro', 'litio', 'wci'];
+  // Serie para gráficos: la de la fuente en vivo si está disponible; si no, el registro propio de MetisOps Pulse.
+  function chartSeries(id, from) {
+    var s = hist[id];
+    if (s && s.length > 20) return { s: D.clip(s, from, D.today()), own: false };
+    return { s: (hjson[id] || []).map(function (p) { return { d: p[0], v: p[1] }; }), own: true };
+  }
 
   // ---------------- Monitor de mercados ----------------
   function renderMonitor() {
@@ -374,36 +380,57 @@
   function renderFeatured() {
     var host = $('feat-chart'); if (!host) return;
     var to = D.today(), from = D.addMonths(to, -12), ss = [];
-    [['dolar', COLORS[1]], ['libra_cobre', COLORS[0]]].forEach(function (x) {
-      var s = D.base100(D.clip(hist[x[0]] || [], from, to));
-      if (s.length) ss.push({ label: x[0] === 'dolar' ? 'USD/CLP' : pick(D.BY.libra_cobre.name), color: x[1], s: s });
+    var own = false, raw = [['dolar', COLORS[1]], ['libra_cobre', COLORS[0]]].map(function (x) { var r = chartSeries(x[0], from); if (r.own) own = true; return [x, r.s]; });
+    var st = raw.reduce(function (m, r) { return r[1].length && r[1][0].d > m ? r[1][0].d : m; }, from);
+    raw.forEach(function (r) {
+      var s = D.base100(D.clip(r[1], st, to)), x = r[0];
+      if (s.length > 2) ss.push({ label: x[0] === 'dolar' ? 'USD/CLP' : pick(D.BY.libra_cobre.name), color: x[1], s: s });
     });
+    $('feat-h').textContent = tr(own ? 'side.chart2' : 'side.chart');
     if (!ss.length) { host.innerHTML = '<p class="empty">' + (loadingKpis ? tr('an.loading') : tr('an.err')) + '</p>'; $('feat-legend').innerHTML = ''; $('feat-note').textContent = ''; return; }
     featChart = C.lineChart(host, { series: ss, lang: lang, height: 220, ref: 100, fmt: function (v) { return nf(v, 0); }, date: function (d) { return fdate(d); } });
     $('feat-legend').innerHTML = ss.map(function (s) { return '<span><i style="background:' + s.color + '"></i>' + esc(s.label) + '</span>'; }).join('');
-    $('feat-note').textContent = tr('feat.note');
+    $('feat-note').textContent = tr(own ? 'feat.note2' : 'feat.note');
   }
-  // Gráfico discreto sobre el globo: dólar (gris) y cobre (línea terracota), 12 meses, cada uno en su escala.
+  // Gráficos discretos sobre el globo (como en el banner aprobado), siempre con datos reales:
+  // velas del cobre (semanales con 12 meses de serie; diarias con el registro propio), su tendencia en terracota
+  // (media móvil) y barras con el dólar promedio por mes (o por día con el registro propio).
   function renderOverlay() {
     var box = $('overlay'); if (!box) return;
     var to = D.today(), from = D.addMonths(to, -12);
-    var a = D.clip(hist.dolar || [], from, to), b = D.clip(hist.libra_cobre || [], from, to);
-    if (a.length < 10 || b.length < 10) { box.innerHTML = ''; $('ov-leg').innerHTML = ''; return; }
-    var W = 600, H = 180, t0 = Date.parse(from), t1 = Date.parse(to);
-    function path(s, top, h) {
-      var lo = Infinity, hi = -Infinity; s.forEach(function (p) { lo = Math.min(lo, p.v); hi = Math.max(hi, p.v); });
-      return s.map(function (p, i) { var x = (Date.parse(p.d) - t0) / (t1 - t0) * W, y = top + h - (p.v - lo) / (hi - lo || 1) * h; return (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1); }).join('');
+    var A1 = chartSeries('dolar', from), B1 = chartSeries('libra_cobre', from), own = A1.own || B1.own;
+    var cu = B1.s, us = A1.s;
+    if (cu.length < 5 || us.length < 5) { box.innerHTML = ''; $('ov-leg').innerHTML = ''; $('ov-leg-m').innerHTML = ''; return; }
+    var candles = [], bars = [];
+    if (!own) {
+      var wk = {}; cu.forEach(function (p) { var t = new Date(p.d + 'T12:00:00Z'), k = D.addDays(p.d, -((t.getUTCDay() + 6) % 7)); (wk[k] = wk[k] || []).push(p.v); });
+      Object.keys(wk).sort().forEach(function (k) { var a = wk[k]; candles.push({ o: a[0], c: a[a.length - 1], h: Math.max.apply(null, a), l: Math.min.apply(null, a) }); });
+      var mo = {}; us.forEach(function (p) { var k = p.d.slice(0, 7); (mo[k] = mo[k] || []).push(p.v); });
+      Object.keys(mo).sort().forEach(function (k) { var a = mo[k]; bars.push(a.reduce(function (x, y) { return x + y; }, 0) / a.length); });
+    } else {
+      for (var i = 1; i < cu.length; i++) candles.push({ o: cu[i - 1].v, c: cu[i].v, h: Math.max(cu[i - 1].v, cu[i].v), l: Math.min(cu[i - 1].v, cu[i].v) });
+      bars = us.map(function (p) { return p.v; });
     }
-    var ticks = ''; for (var i = 0; i <= 12; i++) { var x = i / 12 * W; ticks += '<line x1="' + x + '" x2="' + x + '" y1="' + (H - 4) + '" y2="' + H + '" stroke="#92918B" stroke-width=".8"/>'; }
-    box.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + (H + 16) + '" preserveAspectRatio="none">' +
-      '<line x1="0" x2="' + W + '" y1="' + H + '" y2="' + H + '" stroke="#222220" stroke-width=".8"/>' + ticks +
-      '<path d="' + path(a, 70, 92) + '" fill="none" stroke="#92918B" stroke-width="1.2" vector-effect="non-scaling-stroke"/>' +
-      '<path d="' + path(b, 30, 120) + '" fill="none" stroke="#A04832" stroke-width="1.8" vector-effect="non-scaling-stroke"/>' +
-      '</svg>';
-    $('ov-leg').innerHTML = '' +
-      '<span><i style="display:inline-block;width:14px;height:2px;background:#A04832;vertical-align:middle;margin-right:6px"></i>' + tr('ov.cu') + '</span>' +
-      '<span><i style="display:inline-block;width:14px;height:1px;background:#92918B;vertical-align:middle;margin-right:6px"></i>' + tr('ov.usd') + '</span>' +
-      '<span>' + tr('ov.src') + '</span>';
+    var n = candles.length, W = 600, H = 220, x0 = 10, x1 = W - 6, cw = (x1 - x0) / n;
+    var lo = Infinity, hi = -Infinity; candles.forEach(function (k) { lo = Math.min(lo, k.l); hi = Math.max(hi, k.h); });
+    function Y(v) { return 14 + (1 - (v - lo) / (hi - lo || 1)) * 120; }
+    var w = Math.min(7, Math.max(1.5, cw * .5)), g = '';
+    for (var gx = 1; gx < 4; gx++) g += '<line x1="' + (W * gx / 4).toFixed(1) + '" x2="' + (W * gx / 4).toFixed(1) + '" y1="0" y2="' + H + '" stroke="#92918B" stroke-width=".6" stroke-dasharray="1.5 3"/>';
+    for (var gy = 1; gy < 4; gy++) g += '<line x1="0" x2="' + W + '" y1="' + (H * gy / 4).toFixed(1) + '" y2="' + (H * gy / 4).toFixed(1) + '" stroke="#92918B" stroke-width=".6" stroke-dasharray="1.5 3"/>';
+    var bl = Math.min.apply(null, bars), bh = Math.max.apply(null, bars), bw = (x1 - x0) / bars.length;
+    var bs = bars.map(function (v, i) { var h = 6 + (v - bl) / (bh - bl || 1) * 52, bww = Math.min(9, Math.max(1, bw * .64)); return '<rect x="' + (x0 + (i + .5) * bw - bww / 2).toFixed(1) + '" y="' + (H - h).toFixed(1) + '" width="' + bww.toFixed(1) + '" height="' + h.toFixed(1) + '" fill="#BCB5A9" opacity=".55"/>'; }).join('');
+    var cs = candles.map(function (k, i) {
+      var cx = x0 + (i + .5) * cw, top = Y(Math.max(k.o, k.c)), bot = Y(Math.min(k.o, k.c));
+      return '<line x1="' + cx.toFixed(1) + '" x2="' + cx.toFixed(1) + '" y1="' + Y(k.h).toFixed(1) + '" y2="' + Y(k.l).toFixed(1) + '" stroke="#6E6C66" stroke-width=".9"/>' +
+        '<rect x="' + (cx - w / 2).toFixed(1) + '" y="' + top.toFixed(1) + '" width="' + w.toFixed(1) + '" height="' + Math.max(1, bot - top).toFixed(1) + '" fill="' + (k.c >= k.o ? '#F5EFE4' : '#92918B') + '" stroke="#6E6C66" stroke-width=".8"/>';
+    }).join('');
+    var mw = own ? 3 : 8, tl = [];
+    for (var j = 0; j < n; j++) { var sl = candles.slice(Math.max(0, j - mw + 1), j + 1); tl.push((x0 + (j + .5) * cw).toFixed(1) + ',' + Y(sl.reduce(function (a, k) { return a + k.c; }, 0) / sl.length).toFixed(1)); }
+    box.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none">' + g + bs + cs +
+      '<polyline points="' + tl.join(' ') + '" fill="none" stroke="#A04832" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>';
+    var leg = '<span><i style="height:2px;background:#A04832"></i>' + tr(own ? 'ov.cu2' : 'ov.cu') + '</span>' +
+      '<span><i style="height:7px;background:#BCB5A9"></i>' + tr(own ? 'ov.usd2' : 'ov.usd') + '</span><span>' + tr(own ? 'ov.src2' : 'ov.src') + '</span>';
+    $('ov-leg').innerHTML = leg; $('ov-leg-m').innerHTML = leg;
   }
 
   // ---------------- Indicadores de Chile ----------------

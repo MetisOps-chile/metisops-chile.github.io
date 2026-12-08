@@ -18,7 +18,7 @@
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="preconnect" href="https://mindicador.cl" crossorigin>
-<link rel="stylesheet" href="pulse.css?v=3">
+<link rel="stylesheet" href="pulse.css?v=4">
 </head>
 <body>
 
@@ -35,25 +35,25 @@
 </div>
 
 <header class="mast">
-  <div class="wrap">
-    <div class="mast-l">
-      <a class="logo" href="../" aria-label="MetisOps">
-        <img src="../logo-mark.png" alt="" width="52" height="45">
-        <div><b>MetisOps</b></div>
-      </a>
-      <h1 class="title">Pulse</h1>
-      <div class="desc-row">
-        <p class="descr" style="margin:0">Economic Intelligence</p>
-        <p class="msg" data-i18n="hero.msg">Mercados, economía y tendencias que impactan la industria.</p>
-      </div>
+  <div class="wrap mast-in">
+    <div class="mast-top">
+      <a class="logo" href="../" aria-label="MetisOps"><img src="../logo-mark.png" alt="" width="58" height="51"><span class="logo-sep" aria-hidden="true"></span><b>MetisOps</b></a>
+      <span class="mast-rule" aria-hidden="true"></span>
     </div>
-    <figure class="globe-box" style="margin:0">
-      <canvas id="globe" width="560" height="560" role="img" data-i18n-aria="hero.globe" aria-label="Planeta Tierra en estilo de grabado, centrado en América, con Santiago de Chile marcado en terracota."></canvas>
-      <div class="overlay" id="overlay" aria-hidden="true"></div>
+    <div class="mast-l">
+      <div class="brandblock">
+        <h1 class="title">Pulse</h1>
+        <p class="descr">Economic Intelligence</p>
+      </div>
+      <p class="msg" data-i18n="hero.msg">Mercados, economía y tendencias que impactan la industria.</p>
       <div class="ov-leg" id="ov-leg" aria-hidden="true"></div>
-      <figcaption class="globe-cap"><i></i><span data-i18n="hero.cap">Santiago de Chile</span></figcaption>
+    </div>
+    <figure class="globe-box" aria-label="Planeta Tierra en estilo de grabado con gráficos económicos" data-i18n-aria="hero.globe">
+      <div class="gl-wrap"><canvas id="globe" width="560" height="560" aria-hidden="true"></canvas></div>
+      <div class="overlay" id="overlay" aria-hidden="true"></div>
       <div class="globe-ctl"><button type="button" id="globe-btn" aria-pressed="false"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1" y="1" width="3" height="8" fill="currentColor"/><rect x="6" y="1" width="3" height="8" fill="currentColor"/></svg><span data-i18n="hero.pause">Pausar</span></button></div>
     </figure>
+    <div class="ov-leg m" id="ov-leg-m" aria-hidden="true"></div>
   </div>
 </header>
 
@@ -198,7 +198,7 @@
 
 <script src="js/series.js?v=3"></script>
 <script src="js/charts.js?v=3"></script>
-<script src="js/globe.js?v=3"></script>
-<script src="js/app.js?v=3"></script>
+<script src="js/globe.js?v=4"></script>
+<script src="js/app.js?v=4"></script>
 </body>
 </html>
