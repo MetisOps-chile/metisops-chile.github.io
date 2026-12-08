@@ -1,0 +1,58 @@
+{
+  "codigo": "PD-20261208",
+  "tipo": "daily",
+  "edicion": 2,
+  "fecha": "2026-12-08",
+  "corte": "2026-12-08T08:00:00-03:00",
+  "titular": "Petróleo cai abaixo de US$ 90 e a inflação de novembro surpreende para cima no Chile",
+  "bajada": "A semana de decisões dos bancos centrais começa com o Brent abaixo de US$ 90, Wall Street em queda e um IPC local acima do esperado, em um feriado no Chile.",
+  "resumen": [
+    [
+      "Petróleo",
+      "O Brent fechou na segunda-feira, 7 de dezembro, em US$ 89,89 por barril (−1,9%) e o WTI em US$ 81,59 (−1,9%), apesar dos ataques a petroleiros.",
+      "Reuters"
+    ],
+    [
+      "Inflação",
+      "O IPC de novembro subiu 0,6% no mês, acima dos 0,4% esperados, e levou a inflação anual a 4,8%, o maior nível desde março de 2025.",
+      "Emol"
+    ],
+    [
+      "Mercados globais",
+      "O S&P 500 caiu 1,02% na segunda-feira, para 7.222,54 pontos, antes da decisão do Fed; o ouro à vista recuou 0,44%, para cerca de US$ 3.777,30 a onça.",
+      "AP · Kitco"
+    ],
+    [
+      "Juros no mundo",
+      "Segundo a Kyodo, o Banco do Japão elevaria sua taxa de 1,25% para 1,5% em 17 e 18 de dezembro; na Europa, espera-se que o BCE a eleve para 2,75% no dia 17.",
+      "Kyodo · El Español"
+    ],
+    [
+      "Logística",
+      "A Argentina promove a exportação de sua nova mineração pelo Paraná e pelo Atlântico, diante de projetos que somariam quase 22 milhões de toneladas anuais de carga entre 2027 e 2035.",
+      "BioBioChile"
+    ]
+  ],
+  "implicancias": [
+    [
+      "Custos de transporte",
+      "A queda do petróleo chega ao diesel local com defasagem, pelos preços de paridade e pelo MEPCO. Convém verificar se os reajustes de fretes repassam as quedas com a mesma regra das altas."
+    ],
+    [
+      "Financiamento e contratos",
+      "Inflação mais alta e bancos centrais elevando juros encarecem o crédito. Contratos em UF e projetos com financiamento a taxa variável merecem revisão das premissas para 2027."
+    ],
+    [
+      "Corredores logísticos",
+      "A disputa pela carga da mineração argentina testa a oferta dos portos do norte do Chile. Para operadores e fornecedores logísticos, o sinal é planejar capacidade com contratos de longo prazo."
+    ]
+  ],
+  "dolar_observado": {
+    "valor": 1028.39,
+    "fecha": "2026-12-09",
+    "anterior": 1035.9,
+    "fecha_anterior": "2026-12-07",
+    "fuente": "Banco Central do Chile, via tasas.cl e dolarapeso.cl"
+  },
+  "nota_redaccion": "Resumo e implicações redigidos com apoio de inteligência artificial a partir das fontes citadas e traduzidos automaticamente da edição em espanhol; números verificados em cada fonte. 8 de dezembro é feriado no Chile: o dólar observado indicado é o último publicado, válido para 9 de dezembro. As implicações são interpretação da MetisOps, não previsões nem recomendações de investimento."
+}

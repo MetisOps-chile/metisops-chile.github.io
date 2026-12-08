@@ -1,0 +1,58 @@
+{
+  "codigo": "PD-20261208",
+  "tipo": "daily",
+  "edicion": 2,
+  "fecha": "2026-12-08",
+  "corte": "2026-12-08T08:00:00-03:00",
+  "titular": "Crude falls below US$ 90 and November inflation surprises to the upside in Chile",
+  "bajada": "A week of central bank decisions starts with Brent below US$ 90, Wall Street lower and a local CPI above expectations, on a public holiday in Chile.",
+  "resumen": [
+    [
+      "Oil",
+      "Brent settled on Monday, December 7, at US$ 89.89 a barrel (−1.9%) and WTI at US$ 81.59 (−1.9%), despite attacks on tankers.",
+      "Reuters"
+    ],
+    [
+      "Inflation",
+      "November CPI rose 0.6% month on month, above the expected 0.4%, lifting annual inflation to 4.8%, its highest since March 2025.",
+      "Emol"
+    ],
+    [
+      "Global markets",
+      "The S&P 500 fell 1.02% on Monday to 7,222.54 points ahead of the Fed decision; spot gold eased 0.44% to about US$ 3,777.30 an ounce.",
+      "AP · Kitco"
+    ],
+    [
+      "Global rates",
+      "According to Kyodo, the Bank of Japan would raise its rate from 1.25% to 1.5% on December 17-18; in Europe the ECB is expected to raise its rate to 2.75% on the 17th.",
+      "Kyodo · El Español"
+    ],
+    [
+      "Logistics",
+      "Argentina is promoting exports of its new mining output via the Paraná river and the Atlantic, as projects could add almost 22 million tonnes of cargo a year between 2027 and 2035.",
+      "BioBioChile"
+    ]
+  ],
+  "implicancias": [
+    [
+      "Transport costs",
+      "Lower crude reaches local diesel with a lag, through import-parity prices and the MEPCO mechanism. It is worth checking that freight adjustments pass on decreases under the same rule as increases."
+    ],
+    [
+      "Financing and contracts",
+      "Higher inflation and central banks raising rates make credit more expensive. UF-indexed contracts and projects with floating-rate financing deserve a review of 2027 assumptions."
+    ],
+    [
+      "Logistics corridors",
+      "Competition for Argentine mining cargo tests the offer of northern Chilean ports. For logistics operators and suppliers, the signal is to plan capacity with long-term contracts."
+    ]
+  ],
+  "dolar_observado": {
+    "valor": 1028.39,
+    "fecha": "2026-12-09",
+    "anterior": 1035.9,
+    "fecha_anterior": "2026-12-07",
+    "fuente": "Central Bank of Chile, via tasas.cl and dolarapeso.cl"
+  },
+  "nota_redaccion": "Summary and implications written with the support of artificial intelligence from the sources cited and machine-translated from the Spanish edition; figures checked against each source. December 8 is a public holiday in Chile: the observed dollar shown is the latest published, valid for December 9. Implications are MetisOps' interpretation, not forecasts or investment advice."
+}

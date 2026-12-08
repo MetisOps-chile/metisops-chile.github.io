@@ -1,0 +1,538 @@
+{
+ "codigo": "PD-20261208",
+ "lang": "en",
+ "tipo": "daily",
+ "fecha": "2026-12-08",
+ "corte": "2026-12-08T08:00:00-03:00",
+ "textos": {
+  "codigo": "PD-20261208",
+  "tipo": "daily",
+  "edicion": 2,
+  "fecha": "2026-12-08",
+  "corte": "2026-12-08T08:00:00-03:00",
+  "titular": "Crude falls below US$ 90 and November inflation surprises to the upside in Chile",
+  "bajada": "A week of central bank decisions starts with Brent below US$ 90, Wall Street lower and a local CPI above expectations, on a public holiday in Chile.",
+  "resumen": [
+   [
+    "Oil",
+    "Brent settled on Monday, December 7, at US$ 89.89 a barrel (−1.9%) and WTI at US$ 81.59 (−1.9%), despite attacks on tankers.",
+    "Reuters"
+   ],
+   [
+    "Inflation",
+    "November CPI rose 0.6% month on month, above the expected 0.4%, lifting annual inflation to 4.8%, its highest since March 2025.",
+    "Emol"
+   ],
+   [
+    "Global markets",
+    "The S&P 500 fell 1.02% on Monday to 7,222.54 points ahead of the Fed decision; spot gold eased 0.44% to about US$ 3,777.30 an ounce.",
+    "AP · Kitco"
+   ],
+   [
+    "Global rates",
+    "According to Kyodo, the Bank of Japan would raise its rate from 1.25% to 1.5% on December 17-18; in Europe the ECB is expected to raise its rate to 2.75% on the 17th.",
+    "Kyodo · El Español"
+   ],
+   [
+    "Logistics",
+    "Argentina is promoting exports of its new mining output via the Paraná river and the Atlantic, as projects could add almost 22 million tonnes of cargo a year between 2027 and 2035.",
+    "BioBioChile"
+   ]
+  ],
+  "implicancias": [
+   [
+    "Transport costs",
+    "Lower crude reaches local diesel with a lag, through import-parity prices and the MEPCO mechanism. It is worth checking that freight adjustments pass on decreases under the same rule as increases."
+   ],
+   [
+    "Financing and contracts",
+    "Higher inflation and central banks raising rates make credit more expensive. UF-indexed contracts and projects with floating-rate financing deserve a review of 2027 assumptions."
+   ],
+   [
+    "Logistics corridors",
+    "Competition for Argentine mining cargo tests the offer of northern Chilean ports. For logistics operators and suppliers, the signal is to plan capacity with long-term contracts."
+   ]
+  ],
+  "dolar_observado": {
+   "valor": 1028.39,
+   "fecha": "2026-12-09",
+   "anterior": 1035.9,
+   "fecha_anterior": "2026-12-07",
+   "fuente": "Central Bank of Chile, via tasas.cl and dolarapeso.cl"
+  },
+  "nota_redaccion": "Summary and implications written with the support of artificial intelligence from the sources cited and machine-translated from the Spanish edition; figures checked against each source. December 8 is a public holiday in Chile: the observed dollar shown is the latest published, valid for December 9. Implications are MetisOps' interpretation, not forecasts or investment advice."
+ },
+ "series": {
+  "dolar": [
+   {
+    "d": "2026-11-16",
+    "v": 997.71
+   },
+   {
+    "d": "2026-11-18",
+    "v": 996.68
+   },
+   {
+    "d": "2026-11-19",
+    "v": 1012.1
+   },
+   {
+    "d": "2026-11-20",
+    "v": 1020.4
+   },
+   {
+    "d": "2026-11-23",
+    "v": 1017.17
+   },
+   {
+    "d": "2026-11-24",
+    "v": 1017.66
+   },
+   {
+    "d": "2026-11-26",
+    "v": 1044.08
+   },
+   {
+    "d": "2026-11-27",
+    "v": 1037.91
+   },
+   {
+    "d": "2026-11-30",
+    "v": 1033.62
+   },
+   {
+    "d": "2026-12-02",
+    "v": 1031.93
+   },
+   {
+    "d": "2026-12-03",
+    "v": 1024.61
+   },
+   {
+    "d": "2026-12-04",
+    "v": 1034.7
+   },
+   {
+    "d": "2026-12-09",
+    "v": 1028.39
+   }
+  ],
+  "libra_cobre": [
+   {
+    "d": "2026-11-13",
+    "v": 6.17
+   },
+   {
+    "d": "2026-11-16",
+    "v": 6.06
+   },
+   {
+    "d": "2026-11-17",
+    "v": 5.99
+   },
+   {
+    "d": "2026-11-18",
+    "v": 5.78
+   },
+   {
+    "d": "2026-11-19",
+    "v": 5.7
+   },
+   {
+    "d": "2026-11-20",
+    "v": 5.55
+   },
+   {
+    "d": "2026-11-23",
+    "v": 5.51
+   },
+   {
+    "d": "2026-11-24",
+    "v": 5.46
+   },
+   {
+    "d": "2026-11-25",
+    "v": 5.31
+   },
+   {
+    "d": "2026-11-26",
+    "v": 5.43
+   },
+   {
+    "d": "2026-11-27",
+    "v": 5.58
+   },
+   {
+    "d": "2026-11-30",
+    "v": 5.52
+   },
+   {
+    "d": "2026-12-01",
+    "v": 5.58
+   },
+   {
+    "d": "2026-12-02",
+    "v": 5.58
+   },
+   {
+    "d": "2026-12-04",
+    "v": 5.49
+   }
+  ],
+  "brent": [
+   {
+    "d": "2026-11-16",
+    "v": 95.89,
+    "f": "RTÉ (Reuters, ICE)"
+   },
+   {
+    "d": "2026-11-17",
+    "v": 93.14,
+    "f": "Rigzone (ICE)"
+   },
+   {
+    "d": "2026-11-18",
+    "v": 91.95,
+    "f": "Rigzone (ICE)"
+   },
+   {
+    "d": "2026-11-19",
+    "v": 91.98,
+    "f": "Rigzone (ICE)"
+   },
+   {
+    "d": "2026-11-20",
+    "v": 92.57,
+    "f": "Yahoo Finance (ICE)"
+   },
+   {
+    "d": "2026-11-23",
+    "v": 89.37,
+    "f": "Newsquawk (ICE)"
+   },
+   {
+    "d": "2026-11-24",
+    "v": 91.4,
+    "f": "Goodman Macro (ICE)"
+   },
+   {
+    "d": "2026-11-25",
+    "v": 90.91,
+    "f": "Investing.com (ICE)"
+   },
+   {
+    "d": "2026-11-26",
+    "v": 96.57,
+    "f": "The Nation (ICE)"
+   },
+   {
+    "d": "2026-11-27",
+    "v": 95.44,
+    "f": "Reuters (Hawaii Tribune-Herald), ICE"
+   },
+   {
+    "d": "2026-11-30",
+    "v": 96.37,
+    "f": "Grafa (Reuters), ICE"
+   },
+   {
+    "d": "2026-12-01",
+    "v": 92.15,
+    "f": "Trading Economics, ICE"
+   },
+   {
+    "d": "2026-12-02",
+    "v": 95.33,
+    "f": "Kitco, ICE"
+   },
+   {
+    "d": "2026-12-04",
+    "v": 91.63,
+    "f": "The Star (Reuters), ICE"
+   },
+   {
+    "d": "2026-12-07",
+    "v": 89.89,
+    "f": "Reuters, ICE"
+   }
+  ]
+ },
+ "series_def": {
+  "dolar": "observed rate or close per daily source"
+ },
+ "monitor": [
+  {
+   "nombre": "USD/CLP",
+   "unidad": "CLP per US$ (observed)",
+   "valor": 1028.39,
+   "valor_txt": "$1,028.39",
+   "fecha": "2026-12-09",
+   "fuente": "Central Bank of Chile, via tasas.cl and dolarapeso.cl",
+   "var": -0.7249734530360041,
+   "desde": "2026-12-07"
+  },
+  {
+   "nombre": "Copper",
+   "unidad": "US$ per lb",
+   "valor": 5.49,
+   "valor_txt": "US$ 5.49",
+   "fecha": "2026-12-04",
+   "fuente": "Central Bank of Chile",
+   "var": -1.6129032258064502,
+   "desde": "2026-12-02"
+  },
+  {
+   "nombre": "Brent crude",
+   "unidad": "US$ per barrel",
+   "valor": 89.89,
+   "valor_txt": "US$ 89.89",
+   "fecha": "2026-12-07",
+   "fuente": "Reuters, ICE",
+   "var": -1.898941394739706,
+   "desde": null
+  },
+  {
+   "nombre": "WTI crude",
+   "unidad": "US$ per barrel",
+   "valor": 81.59,
+   "valor_txt": "US$ 81.59",
+   "fecha": "2026-12-07",
+   "fuente": "Reuters, NYMEX",
+   "var": -1.8761274804570127,
+   "desde": null
+  },
+  {
+   "nombre": "S&P IPSA",
+   "unidad": "points",
+   "valor": null,
+   "fuente": "source pending",
+   "fecha": null
+  },
+  {
+   "nombre": "S&P 500",
+   "unidad": "points",
+   "valor": 7222.54,
+   "valor_txt": "7,222.54",
+   "var": -1.02,
+   "fecha": "2026-12-07",
+   "fuente": "AP vía KRMG"
+  },
+  {
+   "nombre": "Gold",
+   "unidad": "US$ per ounce",
+   "valor": 3777.3,
+   "valor_txt": "US$ 3,777.30",
+   "fecha": "2026-12-07",
+   "fuente": "Kitco",
+   "var": -0.4244213634206795,
+   "desde": null
+  },
+  {
+   "nombre": "Lithium carbonate",
+   "unidad": "US$ per tonne (GFEX)",
+   "valor": 13059,
+   "valor_txt": "US$ 13,059",
+   "fecha": "2026-12-08",
+   "fuente": "GFEX vía metalcharts.org",
+   "var": -0.08416220351951109,
+   "desde": "2026-12-04"
+  },
+  {
+   "nombre": "40ft container freight",
+   "unidad": "US$ per FEU (Drewry WCI)",
+   "valor": 4308,
+   "valor_txt": "US$ 4,308",
+   "fecha": "2026-12-03",
+   "fuente": "Drewry",
+   "var": 6.845238095238093,
+   "desde": "2026-11-26"
+  },
+  {
+   "nombre": "Unidad de Fomento (UF)",
+   "unidad": "pesos",
+   "valor": 41495.04,
+   "valor_txt": "$41,495.04",
+   "fecha": "2026-12-08",
+   "fuente": "Central Bank of Chile",
+   "var": 0.01663125895738915,
+   "desde": null
+  }
+ ],
+ "chile": [
+  {
+   "nombre": "Observed dollar",
+   "valor_txt": "$1,028.39",
+   "ref": "Dec 9 2026"
+  },
+  {
+   "nombre": "Euro",
+   "valor_txt": "$1,116.81",
+   "ref": "Dec 7 2026"
+  },
+  {
+   "nombre": "Unidad de Fomento (UF)",
+   "valor_txt": "$41,495.04",
+   "ref": "Dec 8 2026"
+  },
+  {
+   "nombre": "UTM",
+   "valor_txt": "$72,802",
+   "ref": "Dec 2026"
+  },
+  {
+   "nombre": "CPI, monthly change",
+   "valor_txt": "0.6%",
+   "ref": "Nov 2026"
+  },
+  {
+   "nombre": "Policy rate",
+   "valor_txt": "4.50%",
+   "ref": "since Oct 27 2026"
+  },
+  {
+   "nombre": "Imacec, y/y",
+   "valor_txt": "-1.7%",
+   "ref": "Oct 2026"
+  },
+  {
+   "nombre": "Unemployment",
+   "valor_txt": "10.0%",
+   "ref": "quarter to Oct 2026"
+  }
+ ],
+ "news": [
+  {
+   "fecha": "2026-12-07",
+   "fuente": "Reuters (vía Longbridge)",
+   "url": "https://longbridge.com/en/news/307996841",
+   "tema": "Oil",
+   "titular": "Brent falls below US$ 90 on expectations of ample supply",
+   "resumen": "On Monday Brent settled at US$ 89.89 a barrel (−1.9%) and WTI at US$ 81.59 (−1.9%), despite attacks on tankers."
+  },
+  {
+   "fecha": "2026-12-07",
+   "fuente": "Kitco",
+   "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm",
+   "tema": "Gold",
+   "titular": "Gold slips below US$ 3,800 ahead of the Fed decision",
+   "resumen": "Spot gold fell 0.44% to about US$ 3,777.30 an ounce as the Wall Street selloff deepened."
+  },
+  {
+   "fecha": "2026-12-07",
+   "fuente": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/07/argentina-entra-en-disputa-con-chile-por-logistica-para-exportacion-ante-megaproyecto-minero.shtml",
+   "tema": "Logistics",
+   "titular": "Argentina challenges Chile for the export logistics of its new mining projects",
+   "resumen": "Santa Fe officials are promoting exports via the Paraná river and the Atlantic, as projects could add almost 22 million tonnes of cargo a year between 2027 and 2035."
+  },
+  {
+   "fecha": "2026-12-04",
+   "fuente": "Reporte Minero",
+   "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/ocde-contraccion-economia-chile-2026-caida-mineria",
+   "tema": "Economy",
+   "titular": "OECD projects Chile's economy will shrink 0.6% in 2026",
+   "resumen": "The OECD cut its June forecast (1.7%) by 2.3 points on weak mining, which fell 12.9% in the third quarter; it expects 2.3% growth in 2027."
+  },
+  {
+   "fecha": "2026-12-04",
+   "fuente": "MundoMarítimo",
+   "url": "https://www.mundomaritimo.cl/noticias/editor/58008",
+   "tema": "Ports",
+   "titular": "Chile's ports face the challenge of expanding capacity and modernising concessions",
+   "resumen": "A Camport-commissioned study identifies expanding Valparaíso as the most efficient option to handle an additional 1 million TEU in central Chile by 2050."
+  },
+  {
+   "fecha": "2026-12-03",
+   "fuente": "Drewry",
+   "url": "https://www.drewry.co.uk/WCI",
+   "tema": "Freight",
+   "titular": "Drewry's container freight index rises 7% on the week",
+   "resumen": "The composite World Container Index reached US$ 4,308 per 40ft container on December 3, up 7% from the previous week."
+  }
+ ],
+ "cifras": [
+  {
+   "l": "USD/CLP",
+   "v": "$1,028.39",
+   "c": -0.7249734530360041,
+   "n": "CLP per US$ (observed) · Dec 9 · vs. Dec 7"
+  },
+  {
+   "l": "Copper",
+   "v": "US$ 5.49",
+   "c": -1.6129032258064502,
+   "n": "US$ per lb · Dec 4 · vs. Dec 2"
+  },
+  {
+   "l": "Brent crude",
+   "v": "US$ 89.89",
+   "c": -1.898941394739706,
+   "n": "US$ per barrel · Dec 7"
+  },
+  {
+   "l": "S&P 500",
+   "v": "7,222.54",
+   "c": -1.02,
+   "n": "points · Dec 7"
+  },
+  {
+   "l": "Gold",
+   "v": "US$ 3,777.30",
+   "c": -0.4244213634206795,
+   "n": "US$ per ounce · Dec 7"
+  },
+  {
+   "l": "40ft container freight",
+   "v": "US$ 4,308",
+   "c": 6.845238095238093,
+   "n": "US$ per FEU (Drewry WCI) · Dec 3 · vs. Nov 26"
+  }
+ ],
+ "fx": [
+  {
+   "codigo": "EUR",
+   "nombre": "Euro",
+   "clp": 1118.07
+  },
+  {
+   "codigo": "GBP",
+   "nombre": "British pound",
+   "clp": 1336.6
+  },
+  {
+   "codigo": "BRL",
+   "nombre": "Brazilian real",
+   "clp": 180.73
+  },
+  {
+   "codigo": "CNY",
+   "nombre": "Chinese yuan",
+   "clp": 154.24
+  },
+  {
+   "codigo": "PEN",
+   "nombre": "Peruvian sol",
+   "clp": 296.57
+  },
+  {
+   "codigo": "MXN",
+   "nombre": "Mexican peso",
+   "clp": 51.87
+  },
+  {
+   "codigo": "JPY",
+   "nombre": "Japanese yen",
+   "clp": 6.41
+  },
+  {
+   "codigo": "ARS",
+   "nombre": "Argentine peso",
+   "clp": 0.63
+  },
+  {
+   "codigo": "BTC",
+   "nombre": "Bitcoin",
+   "clp": 48912285
+  }
+ ]
+}
