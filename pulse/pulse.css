@@ -419,3 +419,44 @@ footer .wrap { border-top: 0; }
 footer a, footer .fb { color: var(--on-dark); }
 
 @media (max-width: 560px) { .u-dl { display: none; } }
+
+/* MetisOps editorial system: copper details, document edition marks, local weather. */
+.mast { background: radial-gradient(ellipse at 82% 15%, rgba(159,118,79,.10), transparent 55%), linear-gradient(118deg,#fffdf8 0%,var(--paper) 72%); }
+.mast-in { min-height: clamp(340px,30vw,430px); padding-top: 22px; }
+.mast-top { gap: clamp(10px,2vw,26px); align-items: center; }
+.mast-rule { margin-right: 0; opacity: .25; }
+.mast-l { padding-top: 22px; padding-bottom: 22px; }
+.title { font-size: clamp(78px,10vw,146px); }
+.msg { border-top-color: var(--rule); margin-top: 20px; padding-top: 16px; }
+.mo-weather { flex: 0 0 auto; min-width: 178px; max-width: 230px; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 8px; background: rgba(255,253,248,.93); color: var(--ink); font: 500 11px/1.35 var(--sans); box-shadow: 0 4px 18px rgba(35,30,25,.05); }
+.mo-weather-top,.mo-weather-main { display:flex; align-items:center; gap:8px; }
+.mo-weather-top { justify-content:space-between; }
+.mo-location { font-size: 10px; font-weight:700; letter-spacing:.11em; color:var(--gray-ink); }
+#mo-clock { font-variant-numeric:tabular-nums; }
+.mo-weather-main { margin:5px 0; }
+.mo-weather-main strong { font:500 25px/1 var(--serif); white-space:nowrap; }
+.mo-weather-icon svg { display:block;width:25px;height:25px;color:var(--terra); }
+.mo-weather small { display:block;font-size:9px;color:var(--gray-ink); }
+.mo-weather small a { color:inherit; }
+.er-grid { gap:14px; padding-top:18px; }
+.er-item,.er-item + .er-item { --edition:#233e50; padding:16px; border:1px solid var(--rule); border-top:3px solid var(--edition); border-radius:10px; background:rgba(255,255,255,.57); box-shadow:0 5px 16px rgba(32,28,24,.045); grid-template-columns:minmax(70px,110px) minmax(0,1fr); gap:14px; }
+.er-weekly { --edition:#94523d; }
+.er-monthly { --edition:#535a70; }
+.er-cover { border-radius:3px; overflow:hidden; box-shadow:2px 5px 12px rgba(35,30,25,.13); }
+.er-cover img { width:100%; }
+.er-txt h3 { font-size:clamp(21px,2vw,26px); }
+.er-act { gap:9px; margin-top:auto; padding-top:8px; }
+.mo-report-download { display:flex; align-items:center; gap:9px; padding:9px 10px; min-height:46px; background:var(--edition,#233e50); color:#fff; border:1px solid transparent; border-radius:6px; text-decoration:none; transition:transform .18s,box-shadow .18s; }
+.mo-report-download:hover { transform:translateY(-2px); box-shadow:0 5px 13px rgba(0,0,0,.15); }
+.mo-report-download b { font:600 12px/1.25 var(--sans); display:block; }
+.mo-report-download small { font:500 9px/1.2 var(--sans); letter-spacing:.09em; display:block; margin-top:3px; opacity:.82; }
+.mo-pdf-icon { width:28px;height:28px;flex:0 0 auto;vertical-align:middle; }
+.mo-library-download { display:inline-flex; gap:4px; align-items:center; text-decoration:none; font-weight:600; }
+.mo-library-download .mo-pdf-icon { width:21px;height:21px; }
+.rep-mini .btn[download] { display:inline-flex; align-items:center; gap:7px; }
+.mo-report-download:focus-visible,.mo-library-download:focus-visible { outline:2px solid var(--terra); outline-offset:3px; }
+@media (max-width: 1100px) and (min-width:901px){.er-item,.er-item + .er-item {grid-template-columns:1fr;}.er-cover{max-width:110px;}}
+@media(max-width:900px){.er-item,.er-item + .er-item{grid-template-columns:100px minmax(0,1fr);padding:14px;border:1px solid var(--rule);border-top:3px solid var(--edition);}}
+@media(max-width:860px){.mast-in{min-height:0;padding-top:14px;}.mast-l{padding:18px 0 8px;}.globe-box{height:min(72vw,350px);}.mo-weather{min-width:0;max-width:185px;}.mast-rule{display:none;}.mast-top{justify-content:space-between;}}
+@media(max-width:460px){.mast-top{gap:6px;}.logo{gap:7px;}.logo img{width:33px;}.logo b{font-size:19px;}.logo-sep{height:24px;}.mo-weather{padding:7px 8px;max-width:150px;}.mo-weather-main{gap:5px;}.mo-weather-main strong{font-size:21px;}.mo-weather-icon svg{width:19px;height:19px;}.mo-weather-top{gap:5px;}.mo-location{font-size:9px;}.title{font-size:clamp(68px,19vw,90px);}.descr{white-space:normal;letter-spacing:.17em;}.er-item,.er-item + .er-item{grid-template-columns:78px minmax(0,1fr);gap:10px;}}
+@media(prefers-reduced-motion:reduce){.mo-report-download{transition:none;}.mo-report-download:hover{transform:none;}}
