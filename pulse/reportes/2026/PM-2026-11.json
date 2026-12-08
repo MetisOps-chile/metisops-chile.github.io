@@ -1,0 +1,145 @@
+{
+ "codigo": "PM-2026-11",
+ "tipo": "monthly",
+ "fecha": "2026-12-07",
+ "corte": "2026-12-07T18:00:00-03:00",
+ "textos": {
+  "codigo": "PM-2026-11",
+  "tipo": "monthly",
+  "prototipo": true,
+  "mes": "2026-11",
+  "fecha": "2026-12-07",
+  "corte": "2026-12-07T18:00:00-03:00",
+  "titular": "Noviembre: el cobre corrige, la actividad se debilita y el dólar sube",
+  "aviso": "Muestra de diseño de Pulse Monthly. No es una edición publicada: las series de MetisOps Pulse comienzan a mediados de noviembre y varias secciones esperan la integración de fuentes oficiales.",
+  "resumen": [
+   "El cobre cerró noviembre con su peor caída mensual desde 2011 y entró en mercado bajista tras retroceder 20% desde su récord.",
+   "La actividad siguió débil: el Imacec de octubre cayó 1,7% y el desempleo llegó a 10,0% en el trimestre agosto-octubre.",
+   "El dólar cerró sobre $1.040 el 26 de noviembre, en paralelo con la caída del cobre, y el 27 de noviembre el dólar observado fue de $1.037,91.",
+   "El Congreso despachó el Presupuesto 2027 y el Gobierno cerró un reajuste del sector público de 4,6% nominal con 13 de 16 gremios."
+  ],
+  "secciones": [
+   [
+    "Inflación y tasas",
+    "El IPC de octubre subió 0,5% (INE). La Tasa de Política Monetaria se mantiene en 4,50%. El IPC de noviembre se publica el 7 de diciembre.",
+    "ok"
+   ],
+   [
+    "Comercio exterior",
+    "Pendiente: integrar exportaciones e importaciones mensuales del Banco Central de Chile y del Servicio Nacional de Aduanas.",
+    "pendiente"
+   ],
+   [
+    "Minería",
+    "Codelco proyecta cerrar 2026 con su producción más baja en tres décadas. CRU advierte que, por El Niño, Chile arriesga perder hasta 225 mil toneladas de cobre en 2027.",
+    "ok"
+   ],
+   [
+    "Logística y energía",
+    "El índice de contenedores de Drewry cayó cinco semanas consecutivas hasta fines de noviembre. 32 instituciones suscribieron un Acuerdo Nacional por la Competitividad Logística. Las cuentas de la luz bajarán en promedio 3,7% en enero de 2027.",
+    "ok"
+   ],
+   [
+    "Escenarios",
+    "Pendiente: escenarios pesimista, base y optimista con supuestos explícitos para dólar, cobre y petróleo, construidos sobre series oficiales de al menos cinco años.",
+    "pendiente"
+   ]
+  ],
+  "implicancias": [
+   "Presupuestos 2027: revisar el tipo de cambio y el precio del cobre supuestos, porque noviembre movió ambos de forma significativa.",
+   "Contratos indexados: con un dólar más alto, los contratos de suministro en dólares o con cláusula cambiaria se encarecen en pesos."
+  ],
+  "nota_redaccion": "Muestra de diseño. Textos redactados con apoyo de inteligencia artificial a partir de noticias verificadas en su momento por MetisOps Pulse."
+ },
+ "series": {
+  "libra_cobre": [
+   {
+    "d": "2026-11-13",
+    "v": 6.17
+   },
+   {
+    "d": "2026-11-16",
+    "v": 6.06
+   },
+   {
+    "d": "2026-11-17",
+    "v": 5.99
+   },
+   {
+    "d": "2026-11-18",
+    "v": 5.78
+   },
+   {
+    "d": "2026-11-19",
+    "v": 5.7
+   },
+   {
+    "d": "2026-11-20",
+    "v": 5.55
+   },
+   {
+    "d": "2026-11-23",
+    "v": 5.51
+   },
+   {
+    "d": "2026-11-24",
+    "v": 5.46
+   },
+   {
+    "d": "2026-11-25",
+    "v": 5.31
+   },
+   {
+    "d": "2026-11-26",
+    "v": 5.43
+   },
+   {
+    "d": "2026-11-27",
+    "v": 5.58
+   },
+   {
+    "d": "2026-11-30",
+    "v": 5.52
+   }
+  ],
+  "dolar": [
+   {
+    "d": "2026-11-16",
+    "v": 997.71
+   },
+   {
+    "d": "2026-11-18",
+    "v": 996.68
+   },
+   {
+    "d": "2026-11-19",
+    "v": 1012.1
+   },
+   {
+    "d": "2026-11-20",
+    "v": 1020.4
+   },
+   {
+    "d": "2026-11-23",
+    "v": 1017.17
+   },
+   {
+    "d": "2026-11-24",
+    "v": 1017.66
+   },
+   {
+    "d": "2026-11-26",
+    "v": 1044.08
+   },
+   {
+    "d": "2026-11-27",
+    "v": 1037.91
+   },
+   {
+    "d": "2026-11-30",
+    "v": 1033.62
+   }
+  ]
+ },
+ "series_def": {}
+}

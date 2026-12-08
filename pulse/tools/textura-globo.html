@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- Genera la textura del globo de MetisOps Pulse (equirectangular, 4096 x 2048).
+     Canales: R = tierra (relleno), G = línea de costa, B = retícula cada 15°.
+     Datos: Natural Earth (dominio público) vía world-atlas 2.0.2 (licencia ISC).
+     Uso: abrir en Chromium, llamar pass('land'), pass('coast') y pass('grat'), capturar cada canvas
+     en escala de grises y combinarlos como canales R, G y B de un PNG (tierra-4096.png);
+     luego reducir a 2048 x 1024 para móviles (tierra-2048.png). -->
+<html><body style="margin:0">
+<canvas id="c" width="4096" height="2048"></canvas>
+<script src="https://cdn.jsdelivr.net/npm/d3-array@3.2.4/dist/d3-array.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3-geo@3.1.1/dist/d3-geo.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+var land, c = document.getElementById('c'), x = c.getContext('2d');
+var p = d3.geoEquirectangular().scale(4096 / (2 * Math.PI)).translate([2048, 1024]).precision(0.1), g = d3.geoPath(p, x);
+fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/land-50m.json').then(function (r) { return r.json(); }).then(function (t) { land = topojson.feature(t, t.objects.land); window.ready = true; });
+window.pass = function (k) {
+  x.fillStyle = '#000'; x.fillRect(0, 0, 4096, 2048); x.beginPath();
+  if (k === 'land') { g(land); x.fillStyle = '#fff'; x.fill(); }
+  if (k === 'coast') { g(land); x.strokeStyle = '#fff'; x.lineWidth = 3.2; x.stroke(); }
+  if (k === 'grat') { g(d3.geoGraticule().step([15, 15])()); x.strokeStyle = '#fff'; x.lineWidth = 2.2; x.stroke(); }
+};
+</script></body></html>

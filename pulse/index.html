@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MetisOps Pulse · Economic Intelligence</title>
+<meta name="description" content="MetisOps Pulse: mercados, economía y tendencias que impactan la industria. Monitor de mercados, indicadores de Chile, analítica histórica, impacto en los negocios y reportes descargables.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F5EFE4">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MetisOps Pulse · Economic Intelligence">
+<meta property="og:description" content="Mercados, economía y tendencias que impactan la industria.">
+<meta property="og:url" content="https://www.metisops.cl/pulse/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="fonts/source-serif-4-latin-opsz-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="preconnect" href="https://mindicador.cl" crossorigin>
+<link rel="stylesheet" href="pulse.css?v=3">
+</head>
+<body>
+
+<div class="util">
+  <div class="wrap">
+    <p class="ed" style="margin:0"><b id="ed-date">—</b><span id="ed-num" class="hide-s"></span><span class="proto" data-i18n="proto">Prototipo</span></p>
+    <nav aria-label="Accesos">
+      <a class="hide-xs" href="#reportes" data-i18n="u.rep">Reportes</a>
+      <a class="hide-s" href="#analytics">Analytics</a>
+      <a class="hide-s" href="../" data-i18n="u.cons">Consultoría</a>
+      <span class="langs" role="group" aria-label="Idioma"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="pt">PT</button></span>
+    </nav>
+  </div>
+</div>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="mast-l">
+      <a class="logo" href="../" aria-label="MetisOps">
+        <img src="../logo-mark.png" alt="" width="52" height="45">
+        <div><b>MetisOps</b></div>
+      </a>
+      <h1 class="title">Pulse</h1>
+      <div class="desc-row">
+        <p class="descr" style="margin:0">Economic Intelligence</p>
+        <p class="msg" data-i18n="hero.msg">Mercados, economía y tendencias que impactan la industria.</p>
+      </div>
+    </div>
+    <figure class="globe-box" style="margin:0">
+      <canvas id="globe" width="560" height="560" role="img" data-i18n-aria="hero.globe" aria-label="Planeta Tierra en estilo de grabado, centrado en América, con Santiago de Chile marcado en terracota."></canvas>
+      <div class="overlay" id="overlay" aria-hidden="true"></div>
+      <div class="ov-leg" id="ov-leg" aria-hidden="true"></div>
+      <figcaption class="globe-cap"><i></i><span data-i18n="hero.cap">Santiago de Chile</span></figcaption>
+      <div class="globe-ctl"><button type="button" id="globe-btn" aria-pressed="false"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1" y="1" width="3" height="8" fill="currentColor"/><rect x="6" y="1" width="3" height="8" fill="currentColor"/></svg><span data-i18n="hero.pause">Pausar</span></button></div>
+    </figure>
+  </div>
+</header>
+
+<nav class="secnav" id="secnav" aria-label="Secciones">
+  <div class="wrap">
+    <a class="mini" href="#top" aria-label="MetisOps Pulse"><img src="../logo-mark-96.png" alt="" width="26" height="23"><b>Pulse</b></a>
+    <ul id="sections"></ul>
+    <a class="rep" href="#reportes" data-i18n="u.dl">Descargar Pulse Daily</a>
+  </div>
+</nav>
+
+<section class="monitor" aria-labelledby="h-mon">
+  <h2 class="sr" id="h-mon" data-i18n="mon.h">Monitor de mercados</h2>
+  <div class="wrap" id="monitor"></div>
+</section>
+
+<main id="top">
+<section class="front" id="portada" aria-label="Portada">
+  <div class="wrap">
+    <div class="front-main">
+      <article id="lead"></article>
+      <div class="heads" id="heads"></div>
+    </div>
+    <aside class="front-side">
+      <div class="side-block">
+        <div class="side-h"><h2 data-i18n="side.ind">Indicadores de Chile</h2><a href="#macro" data-i18n="side.all">Ver detalle →</a></div>
+        <table class="kv" id="side-kpis"></table>
+      </div>
+      <div class="side-block">
+        <div class="side-h"><h2 id="feat-h" data-i18n="side.chart">Dólar y cobre, 12 meses</h2><a href="#analytics">Analytics →</a></div>
+        <div class="chart" id="feat-chart" style="min-height:220px"></div>
+        <div class="legend" id="feat-legend"></div>
+        <p class="an-note" id="feat-note"></p>
+      </div>
+    </aside>
+  </div>
+  <div class="wrap">
+    <div class="row3" style="grid-column:1/-1">
+      <div><h2 data-i18n="r3.an">Análisis recientes</h2><div id="analisis"></div></div>
+      <div class="rep-mini"><h2 data-i18n="r3.rep">Reportes</h2><div id="rep-mini"></div></div>
+      <div><h2 data-i18n="r3.imp">Impacto en los negocios</h2><div id="imp-mini"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="macro" aria-labelledby="h-macro">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="label" data-i18n="macro.eye">Macroeconomía · Chile</p><h2 id="h-macro" data-i18n="macro.h">Indicadores económicos</h2>
+        <p data-i18n="macro.lead">Último valor publicado por la fuente oficial, con su fecha de referencia y sus variaciones. Nada se estima ni se completa: si un dato no se pudo actualizar, se muestra su última fecha disponible.</p></div>
+      <p class="status" id="status" data-live="0"><span class="dot"></span><span id="status-text">…</span></p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <p class="method" data-i18n="macro.method">Variaciones respecto de la observación anterior y de 7 días, 1 mes y 1 año antes del último dato. En niveles (dólar, euro, UF, UTM, cobre) se expresan en %; en tasas (IPC, TPM, Imacec, desempleo), en puntos porcentuales (pp). Datos del Banco Central de Chile, el INE y el SII, obtenidos a través de la API pública mindicador.cl.</p>
+  </div>
+</section>
+
+<section class="sec" id="commodities" aria-labelledby="h-com">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="label" data-i18n="com.eye">Commodities · divisas</p><h2 id="h-com" data-i18n="com.h">Materias primas, fletes y divisas</h2></div></div>
+    <div class="tables">
+      <div>
+        <h3 data-i18n="com.t">Materias primas y fletes</h3>
+        <table class="t"><thead><tr><th data-i18n="t.item">Indicador</th><th class="r" data-i18n="t.value">Valor (US$)</th><th class="r" data-i18n="t.chg">Var.</th><th class="r" data-i18n="t.date">Fecha</th></tr></thead><tbody id="tb-com"></tbody></table>
+        <p class="method" data-i18n="com.note">Variación respecto de la observación anterior registrada por MetisOps Pulse con la misma fuente. Sin dato comparable se muestra «—».</p>
+      </div>
+      <div>
+        <h3 data-i18n="fx.h">Divisas</h3>
+        <table class="t"><thead><tr><th data-i18n="t.cur">Moneda</th><th class="r" data-i18n="t.clp">Pesos chilenos</th><th class="r" data-i18n="t.chg">Var.</th></tr></thead><tbody id="tb-fx"></tbody></table>
+        <p class="method" id="fx-note"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="analytics" aria-labelledby="h-an">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="label">Pulse Analytics</p><h2 id="h-an" data-i18n="an.h">Series históricas</h2>
+      <p data-i18n="an.lead">Seleccione hasta cuatro indicadores y un período. Las series con unidades distintas se comparan en base 100; las tasas se miden en puntos porcentuales.</p></div></div>
+    <div class="an">
+      <aside class="an-side">
+        <section><h4 data-i18n="an.ind">Indicadores</h4><div class="chips" id="an-ind"></div></section>
+        <section><h4 data-i18n="an.per">Período</h4>
+          <div class="seg" id="an-per" role="group"></div>
+          <div class="custom" id="an-custom" hidden><label><span class="sr" data-i18n="an.from">Desde</span><input type="date" id="an-from"></label><label><span class="sr" data-i18n="an.to">Hasta</span><input type="date" id="an-to"></label></div>
+        </section>
+        <section><h4 data-i18n="an.view">Vista</h4>
+          <div class="seg" id="an-mode" role="group"></div>
+          <label class="check"><input type="checkbox" id="an-ma"> <span data-i18n="an.ma">Media móvil</span></label>
+        </section>
+      </aside>
+      <div class="an-main">
+        <div class="an-bar"><h3 id="an-title">—</h3><p id="an-sub"></p></div>
+        <div id="an-charts"><div class="chart"></div></div>
+        <div class="legend" id="an-legend"></div>
+        <p class="an-note" id="an-note"></p>
+        <div class="stats"><table class="t"><thead><tr><th data-i18n="st.ind">Indicador</th><th class="r" data-i18n="st.first">Inicio</th><th class="r" data-i18n="st.last">Último</th><th class="r" data-i18n="st.chg">Variación</th><th class="r" data-i18n="st.max">Máximo</th><th class="r" data-i18n="st.min">Mínimo</th><th class="r" data-i18n="st.vol">Volatilidad anual.</th></tr></thead><tbody id="an-stats"></tbody></table></div>
+        <div class="actions">
+          <button class="btn" type="button" id="an-csv" data-i18n="an.csv">Descargar datos (CSV)</button>
+          <button class="btn" type="button" id="an-png" data-i18n="an.png">Descargar gráfico (PNG)</button>
+        </div>
+        <p class="an-note" data-i18n="an.caveat">Que dos series se muevan juntas no demuestra que una cause a la otra. La volatilidad histórica es la desviación estándar de los retornos logarítmicos diarios, anualizada con 252 días hábiles.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="impacto" aria-labelledby="h-imp">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="label" data-i18n="imp.eye">Impacto en los negocios</p><h2 id="h-imp" data-i18n="imp.h">De la cifra a la decisión</h2>
+      <p data-i18n="imp.lead">Cómo se transmite cada variable a los costos, contratos e inversiones de una empresa. Describe mecanismos, no pronósticos: la magnitud depende de la estructura de cada organización.</p></div></div>
+    <div class="impact" id="impact"></div>
+  </div>
+</section>
+
+<section class="sec" id="reportes" aria-labelledby="h-rep">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="label" data-i18n="rep.eye">Reportes descargables</p><h2 id="h-rep" data-i18n="rep.h">Biblioteca Pulse</h2>
+      <p data-i18n="rep.lead">Reportes en PDF con fecha de corte. Cada edición conserva los datos con que fue publicada, aunque después las fuentes revisen sus cifras. Acceso libre, sin registro.</p></div></div>
+    <div class="reports" id="reports"></div>
+    <div class="library"><h3 data-i18n="rep.lib">Ediciones publicadas</h3>
+      <table class="t"><thead><tr><th data-i18n="rep.code">Edición</th><th data-i18n="rep.type">Publicación</th><th data-i18n="rep.cut">Fecha de corte</th><th class="r">PDF</th></tr></thead><tbody id="library"></tbody></table>
+    </div>
+  </div>
+</section>
+
+<section class="sec consult" aria-label="MetisOps Consulting">
+  <div class="wrap">
+    <p data-i18n="cons.p">Pulse muestra lo que ocurre. MetisOps Consulting ayuda a decidir qué hacer con ello: contratos, costos logísticos, inversiones y operaciones.</p>
+    <a class="btn solid" href="../#contacto" data-i18n="cons.cta">Conversar con MetisOps →</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="fb"><img src="../logo-mark.png" alt="" width="30" height="26"><b>Pulse</b></span>
+    <span data-i18n="foot.src">Fuentes: Banco Central de Chile, INE y SII (vía mindicador.cl); materias primas, divisas, mercados y noticias según la fuente indicada en cada dato. Información general; no constituye recomendación de inversión.</span>
+    <span>© 2026 MetisOps · <a href="https://www.metisops.cl">www.metisops.cl</a></span>
+  </div>
+</footer>
+
+<script src="js/series.js?v=3"></script>
+<script src="js/charts.js?v=3"></script>
+<script src="js/globe.js?v=3"></script>
+<script src="js/app.js?v=3"></script>
+</body>
+</html>

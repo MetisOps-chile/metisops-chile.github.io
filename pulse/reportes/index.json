@@ -1,0 +1,22 @@
+{
+  "nota": "Biblioteca de reportes de MetisOps Pulse. Cada edición conserva sus datos y su fecha de corte.",
+  "ediciones": [
+    {
+      "codigo": "PW-2026-49",
+      "tipo": "weekly",
+      "corte": "2026-12-07",
+      "archivo": "2026/PW-2026-49.pdf",
+      "datos": "2026/PW-2026-49.json"
+    },
+    {
+      "codigo": "PD-20261207",
+      "tipo": "daily",
+      "corte": "2026-12-07",
+      "archivo": "2026/PD-20261207.pdf",
+      "datos": "2026/PD-20261207.json"
+    }
+  ],
+  "prototipos": {
+    "monthly": "2026/PM-2026-11.pdf"
+  }
+}

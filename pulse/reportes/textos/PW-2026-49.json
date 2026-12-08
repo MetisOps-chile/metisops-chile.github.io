@@ -1,0 +1,35 @@
+{
+  "codigo": "PW-2026-49",
+  "tipo": "weekly",
+  "edicion": 1,
+  "desde": "2026-11-30",
+  "hasta": "2026-12-04",
+  "base": "2026-11-27",
+  "fecha": "2026-12-07",
+  "corte": "2026-12-07T18:00:00-03:00",
+  "titular": "Una semana de crudo a la baja, oro al alza y fletes que repuntan",
+  "balance": [
+    "Entre el 30 de noviembre y el 4 de diciembre, el dólar observado bajó 1,1% (de $1.037,91 a $1.026,10), el cobre retrocedió 1,6%, a US$ 5,49 la libra, y el Brent cayó 4,0%, a US$ 91,63 el barril. En sentido contrario, el oro subió 3,8% y el índice de fletes de contenedores de Drewry, 6,8%, tras cinco semanas consecutivas de baja.",
+    "En Chile, el Imacec de octubre cayó 1,7% y acumuló cuatro meses en rojo, con el desempleo en 10,0% en el trimestre agosto-octubre. La OCDE proyecta una contracción de 0,6% del PIB en 2026 por la debilidad minera. En el plano corporativo, Lundin Mining y BHP aprobaron US$ 8.700 millones para la Etapa 1 de Vicuña."
+  ],
+  "dolar_observado": { "inicio": 1037.91, "fecha_inicio": "2026-11-27", "fuente_inicio": "Duplos (dólar observado)", "fin": 1026.1, "fecha_fin": "2026-12-04", "fuente_fin": "Banco Central de Chile, vía mindicador.cl" },
+  "sectorial": [
+    ["Minería", "El cobre se mantiene cerca de 11% bajo su nivel del 13 de noviembre (US$ 6,17), en un contexto de menor actividad minera en Chile. La aprobación de Vicuña muestra que la inversión de largo plazo sigue en marcha."],
+    ["Energía y combustibles", "El crudo cerró la semana a la baja por mayor oferta de Estados Unidos. En Chile, desde el 3 de diciembre las bencinas bajaron $33,5 por litro y el diésel se mantuvo."],
+    ["Logística y puertos", "El flete marítimo repuntó por la ruta Asia-Europa. Un estudio encargado por Camport identifica la ampliación de Valparaíso como la opción más eficiente para atender un millón de TEU adicionales hacia 2050."]
+  ],
+  "riesgos": [
+    "Un cobre persistentemente más bajo presiona los ingresos fiscales y los planes de gasto de la minería.",
+    "El repunte del flete marítimo, si se prolonga, encarece las importaciones desde Asia con el rezago de los contratos de transporte."
+  ],
+  "oportunidades": [
+    "Un crudo más bajo, si llega al diésel local, alivia los costos de transporte terrestre.",
+    "La construcción de Vicuña, que se intensifica desde 2027, abre demanda de servicios, transporte y suministros."
+  ],
+  "agenda": [
+    ["Lunes 7 de diciembre", "IPC de noviembre (INE)."],
+    ["Miércoles 9 de diciembre", "Informe semanal de precios de combustibles (ENAP)."],
+    ["Jueves 10 de diciembre", "World Container Index (Drewry)."]
+  ],
+  "nota_redaccion": "Textos redactados con apoyo de inteligencia artificial a partir de las fuentes citadas; cifras verificadas contra cada fuente o calculadas a partir del registro diario de MetisOps Pulse. Riesgos y oportunidades son interpretación de MetisOps, no pronósticos ni recomendaciones de inversión."
+}
