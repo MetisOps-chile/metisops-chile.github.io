@@ -152,12 +152,16 @@ if (X.tipo === 'monthly') {
     headerTemplate: '<span></span>',
     footerTemplate: '<div style="width:100%;margin:0 16mm;display:flex;justify-content:space-between;font:7px Arial,sans-serif;color:#6E6C66;border-top:0.5px solid #BCB5A9;padding-top:4px"><span>MetisOps ' + name + ' · ' + code + '</span><span>www.metisops.cl</span><span>Página <span class="pageNumber"></span> de <span class="totalPages"></span></span></div>' });
   await b.close();
+  // Miniatura de la portada real (primera página) para el módulo Economic Reports.
+  execFileSync('pdftoppm', ['-png', '-r', '60', '-f', '1', '-l', '1', '-singlefile', path.join(dir, code + '.pdf'), path.join(dir, code)]);
   const idxPath = path.join(ROOT, 'pulse', 'reportes', 'index.json'), idx = JSON.parse(fs.readFileSync(idxPath, 'utf8'));
   const rel = year + '/' + code + '.pdf';
-  if (X.prototipo) { idx.prototipos = idx.prototipos || {}; idx.prototipos[X.tipo] = rel; }
+  const entry = { codigo: code, tipo: X.tipo, edicion: X.edicion || null, fecha: X.fecha, corte: X.corte.slice(0, 10), archivo: rel, portada: year + '/' + code + '.png', datos: year + '/' + code + '.json',
+    desde: X.desde || null, hasta: X.hasta || null, mes: X.mes || null };
+  if (X.prototipo) { idx.prototipos = idx.prototipos || {}; idx.prototipos[X.tipo] = entry; }
   else {
     idx.ediciones = (idx.ediciones || []).filter(e => e.codigo !== code);
-    idx.ediciones.push({ codigo: code, tipo: X.tipo, corte: X.corte.slice(0, 10), archivo: rel, datos: year + '/' + code + '.json' });
+    idx.ediciones.push(entry);
     idx.ediciones.sort((a, c) => (a.corte < c.corte ? 1 : -1));
   }
   fs.writeFileSync(idxPath, JSON.stringify(idx, null, 2) + '\n');

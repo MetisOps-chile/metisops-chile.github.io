@@ -11,7 +11,7 @@
 
   var T = {
     es: {
-      'proto': 'Prototipo', 'vs': 'vs.', 'u.rep': 'Reportes', 'u.cons': 'Consultoría', 'u.dl': 'Descargar Pulse Daily', 'ed.num': 'Edición N.º {n}',
+      'proto': 'Prototipo', 'vs': 'vs.', 'w.upd': 'Selección del {d}.', 'side.world': 'En la prensa del mundo', 'u.dl2': 'Último Pulse Daily ↓', 'u.lib': 'Biblioteca de reportes', 'u.world': 'Prensa mundial', 'er.sub': 'Inteligencia económica para la toma de decisiones.', 'er.lib': 'Biblioteca de ediciones →', 'er.pub': 'Publicado', 'er.proto': 'Prototipo', 'er.prev': 'Vista previa', 'er.dlproto': 'Descargar prototipo', 'er.week': 'Semana {n} · {a} al {b} de {y}', 'w.eye': 'Prensa internacional', 'w.h': 'El mundo en catorce diarios', 'w.lead': 'Cada día, una noticia económica de un diario de referencia de cada país: lo que leen los mercados en Washington, Londres, Madrid, Moscú, Berlín, Tokio, Pekín, Teherán, Riad, Roma, El Cairo, Johannesburgo, São Paulo y Santiago.', 'w.note': 'Se indica el medio de cada nota y si es de propiedad estatal o tiene una línea editorial conocida. Resúmenes de MetisOps Pulse; la noticia completa está en el enlace de cada titular.', 'w.state': 'medio estatal', 'illu': 'Ilustración: MetisOps Pulse', 'u.rep': 'Reportes', 'u.cons': 'Consultoría', 'u.dl': 'Descargar Pulse Daily', 'ed.num': 'Edición N.º {n}',
       'hero.msg': 'Mercados, economía y tendencias que impactan la industria.', 'hero.cap': 'Santiago de Chile', 'hero.pause': 'Pausar', 'hero.play': 'Girar',
       'hero.globe': 'Planeta Tierra en estilo de grabado, centrado en América, con gráficos del cobre y del dólar.',
       'ov.usd': 'Dólar, promedio mensual', 'ov.cu': 'Cobre: velas semanales y tendencia, 12 meses', 'ov.src': 'Fuente: Banco Central de Chile', 'ov.cu2': 'Cobre: velas diarias y tendencia, desde nov. 2026', 'ov.usd2': 'Dólar diario', 'ov.src2': 'Registro MetisOps Pulse (BCCh)', 'side.chart2': 'Dólar y cobre desde noviembre', 'feat.note2': 'Base 100 = primer dato común. Registro diario de MetisOps Pulse (Banco Central de Chile; dólar observado o cierre según la fuente diaria).',
@@ -37,7 +37,7 @@
       'an.caveat': 'Que dos series se muevan juntas no demuestra que una cause a la otra. La volatilidad histórica es la desviación estándar de los retornos logarítmicos diarios, anualizada con 252 días hábiles.',
       'p.1w': '1S', 'p.1m': '1M', 'p.3m': '3M', 'p.6m': '6M', 'p.1y': '1A', 'p.5y': '5A', 'p.cu': 'Rango',
       'm.value': 'Valor', 'm.b100': 'Base 100', 'm.cum': 'Var. acum.',
-      'an.loading': 'Cargando series…', 'an.err': 'No se pudo obtener la serie desde la fuente. Revise su conexión e intente de nuevo.', 'an.missing': 'Sin datos para: {y}.',
+      'an.loading': 'Cargando series…', 'an.err': 'No se pudo obtener la serie desde la fuente. Revise su conexión e intente de nuevo.', 'an.missing': 'Sin datos para: {y}.', 'an.own': 'Sin conexión con la fuente: {y} se muestra(n) con el registro diario de MetisOps Pulse desde noviembre de 2026.',
       'an.n.b100': 'Base 100 = primer dato del período de cada serie.', 'an.n.cum': 'Variación acumulada desde el primer dato del período.',
       'an.n.mix': 'Niveles y tasas no se pueden normalizar en una misma escala: se muestran en paneles separados.',
       'an.n.max': 'Máximo cuatro indicadores a la vez.', 'an.n.ma': 'Media móvil de {n} observaciones.', 'an.n.pngmix': 'Para descargar la imagen, elija indicadores comparables en un solo gráfico.',
@@ -51,8 +51,8 @@
       'rep.last': 'Edición {c} · corte {d}', 'rep.none': 'Aún no hay ediciones publicadas.',
       'rep.c.daily': 'El panorama económico del día.', 'rep.c.weekly': 'La semana económica en perspectiva.', 'rep.c.monthly': 'Tendencias, escenarios y perspectivas.', 'rep.c.insights': 'Inteligencia estratégica y análisis en profundidad.',
       'rep.daily': 'Resumen ejecutivo, monitor de mercados, indicadores, noticias e implicancias. Dos páginas.',
-      'rep.weekly': 'Balance de la semana: dólar, cobre, petróleo y fletes, con gráficos comparativos y agenda.',
-      'rep.monthly': 'Panorama macroeconómico, inflación y tasas, comercio exterior, minería, logística y energía, con escenarios. Ocho a doce páginas.',
+      'rep.weekly': 'Balance de la semana: dólar, cobre, petróleo y fletes, con gráficos comparativos, noticias y agenda.',
+      'rep.monthly': 'Panorama macroeconómico, inflación y tasas, comercio exterior, minería, logística y energía, con escenarios.',
       'rep.insights': 'Estudios especiales: Corredor Bioceánico, competitividad logística, mercado del cobre, costos de energía.',
       'cons.p': 'Pulse muestra lo que ocurre. MetisOps Consulting ayuda a decidir qué hacer con ello: contratos, costos logísticos, inversiones y operaciones.', 'cons.cta': 'Conversar con MetisOps →',
       'foot.src': 'Fuentes: Banco Central de Chile, INE y SII (vía mindicador.cl); materias primas, divisas, mercados y noticias según la fuente indicada en cada dato. Información general; no constituye recomendación de inversión.',
@@ -60,7 +60,7 @@
       'mlong': ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
     },
     en: {
-      'proto': 'Prototype', 'vs': 'vs.', 'u.rep': 'Reports', 'u.cons': 'Consulting', 'u.dl': 'Download Pulse Daily', 'ed.num': 'Edition No. {n}',
+      'proto': 'Prototype', 'vs': 'vs.', 'w.upd': 'Selection of {d}.', 'side.world': 'In the world press', 'u.dl2': 'Latest Pulse Daily ↓', 'u.lib': 'Report library', 'u.world': 'World press', 'er.sub': 'Economic intelligence for decision-making.', 'er.lib': 'Edition library →', 'er.pub': 'Published', 'er.proto': 'Prototype', 'er.prev': 'Preview', 'er.dlproto': 'Download prototype', 'er.week': 'Week {n} · {a} to {b}, {y}', 'w.eye': 'International press', 'w.h': 'The world in fourteen newspapers', 'w.lead': 'Every day, one economic story from a leading newspaper in each country: what markets are reading in Washington, London, Madrid, Moscow, Berlin, Tokyo, Beijing, Tehran, Riyadh, Rome, Cairo, Johannesburg, São Paulo and Santiago.', 'w.note': 'Each item names its outlet and flags state ownership or a known editorial line. Summaries by MetisOps Pulse; the full story is behind each headline link.', 'w.state': 'state-owned', 'illu': 'Illustration: MetisOps Pulse', 'u.rep': 'Reports', 'u.cons': 'Consulting', 'u.dl': 'Download Pulse Daily', 'ed.num': 'Edition No. {n}',
       'hero.msg': 'Markets, the economy and the trends that shape industry.', 'hero.cap': 'Santiago, Chile', 'hero.pause': 'Pause', 'hero.play': 'Rotate',
       'hero.globe': 'Planet Earth in engraving style, centred on the Americas, with copper and dollar charts.',
       'ov.usd': 'Dollar, monthly average', 'ov.cu': 'Copper: weekly candles and trend, 12 months', 'ov.src': 'Source: Central Bank of Chile', 'ov.cu2': 'Copper: daily candles and trend, since Nov 2026', 'ov.usd2': 'Daily dollar', 'ov.src2': 'MetisOps Pulse record (Central Bank of Chile)', 'side.chart2': 'Dollar and copper since November', 'feat.note2': 'Base 100 = first common value. MetisOps Pulse daily record (Central Bank of Chile; observed dollar or close per daily source).',
@@ -86,7 +86,7 @@
       'an.caveat': 'Two series moving together does not prove that one causes the other. Historical volatility is the standard deviation of daily log returns, annualised over 252 trading days.',
       'p.1w': '1W', 'p.1m': '1M', 'p.3m': '3M', 'p.6m': '6M', 'p.1y': '1Y', 'p.5y': '5Y', 'p.cu': 'Range',
       'm.value': 'Value', 'm.b100': 'Base 100', 'm.cum': 'Cum. chg.',
-      'an.loading': 'Loading series…', 'an.err': 'The series could not be retrieved from the source. Check your connection and try again.', 'an.missing': 'No data for: {y}.',
+      'an.loading': 'Loading series…', 'an.err': 'The series could not be retrieved from the source. Check your connection and try again.', 'an.missing': 'No data for: {y}.', 'an.own': 'Source unavailable: {y} shown from the MetisOps Pulse daily record since November 2026.',
       'an.n.b100': 'Base 100 = each series’ first value in the period.', 'an.n.cum': 'Cumulative change since the first value in the period.',
       'an.n.mix': 'Levels and rates cannot share one normalised scale: they are shown in separate panels.',
       'an.n.max': 'Up to four indicators at a time.', 'an.n.ma': '{n}-observation moving average.', 'an.n.pngmix': 'To download the image, choose indicators that fit in a single chart.',
@@ -101,7 +101,7 @@
       'rep.c.daily': 'The day’s economic picture.', 'rep.c.weekly': 'The economic week in perspective.', 'rep.c.monthly': 'Trends, scenarios and outlook.', 'rep.c.insights': 'Strategic intelligence and in-depth analysis.',
       'rep.daily': 'Executive summary, market monitor, indicators, news and implications. Two pages (in Spanish).',
       'rep.weekly': 'The week in review: dollar, copper, oil and freight, with comparative charts and calendar.',
-      'rep.monthly': 'Macro overview, inflation and rates, foreign trade, mining, logistics and energy, with scenarios. Eight to twelve pages.',
+      'rep.monthly': 'Macro overview, inflation and rates, foreign trade, mining, logistics and energy, with scenarios.',
       'rep.insights': 'Special studies: Bioceanic Corridor, logistics competitiveness, the copper market, energy costs.',
       'cons.p': 'Pulse shows what is happening. MetisOps Consulting helps decide what to do about it: contracts, logistics costs, investments and operations.', 'cons.cta': 'Talk to MetisOps →',
       'foot.src': 'Sources: Central Bank of Chile, INE and SII (via mindicador.cl); commodities, currencies, markets and news as credited for each item. General information; not investment advice.',
@@ -109,7 +109,7 @@
       'mlong': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
     },
     pt: {
-      'proto': 'Protótipo', 'vs': 'vs.', 'u.rep': 'Relatórios', 'u.cons': 'Consultoria', 'u.dl': 'Baixar Pulse Daily', 'ed.num': 'Edição n.º {n}',
+      'proto': 'Protótipo', 'vs': 'vs.', 'w.upd': 'Seleção de {d}.', 'side.world': 'Na imprensa mundial', 'u.dl2': 'Último Pulse Daily ↓', 'u.lib': 'Biblioteca de relatórios', 'u.world': 'Imprensa mundial', 'er.sub': 'Inteligência econômica para a tomada de decisões.', 'er.lib': 'Biblioteca de edições →', 'er.pub': 'Publicado', 'er.proto': 'Protótipo', 'er.prev': 'Visualizar', 'er.dlproto': 'Baixar protótipo', 'er.week': 'Semana {n} · {a} a {b} de {y}', 'w.eye': 'Imprensa internacional', 'w.h': 'O mundo em catorze jornais', 'w.lead': 'Todos os dias, uma notícia econômica de um jornal de referência de cada país: o que os mercados leem em Washington, Londres, Madri, Moscou, Berlim, Tóquio, Pequim, Teerã, Riad, Roma, Cairo, Joanesburgo, São Paulo e Santiago.', 'w.note': 'Indica-se o veículo de cada nota e se é estatal ou tem linha editorial conhecida. Resumos do MetisOps Pulse; a notícia completa está no link de cada manchete.', 'w.state': 'veículo estatal', 'illu': 'Ilustração: MetisOps Pulse', 'u.rep': 'Relatórios', 'u.cons': 'Consultoria', 'u.dl': 'Baixar Pulse Daily', 'ed.num': 'Edição n.º {n}',
       'hero.msg': 'Mercados, economia e tendências que impactam a indústria.', 'hero.cap': 'Santiago do Chile', 'hero.pause': 'Pausar', 'hero.play': 'Girar',
       'hero.globe': 'Planeta Terra em estilo de gravura, centrado nas Américas, com gráficos do cobre e do dólar.',
       'ov.usd': 'Dólar, média mensal', 'ov.cu': 'Cobre: velas semanais e tendência, 12 meses', 'ov.src': 'Fonte: Banco Central do Chile', 'ov.cu2': 'Cobre: velas diárias e tendência, desde nov. 2026', 'ov.usd2': 'Dólar diário', 'ov.src2': 'Registro MetisOps Pulse (BCCh)', 'side.chart2': 'Dólar e cobre desde novembro', 'feat.note2': 'Base 100 = primeiro dado comum. Registro diário do MetisOps Pulse (Banco Central do Chile; dólar observado ou fechamento conforme a fonte diária).',
@@ -135,7 +135,7 @@
       'an.caveat': 'Duas séries que se movem juntas não provam que uma cause a outra. A volatilidade histórica é o desvio-padrão dos retornos logarítmicos diários, anualizado com 252 dias úteis.',
       'p.1w': '1S', 'p.1m': '1M', 'p.3m': '3M', 'p.6m': '6M', 'p.1y': '1A', 'p.5y': '5A', 'p.cu': 'Período',
       'm.value': 'Valor', 'm.b100': 'Base 100', 'm.cum': 'Var. acum.',
-      'an.loading': 'Carregando séries…', 'an.err': 'Não foi possível obter a série da fonte. Verifique sua conexão e tente novamente.', 'an.missing': 'Sem dados para: {y}.',
+      'an.loading': 'Carregando séries…', 'an.err': 'Não foi possível obter a série da fonte. Verifique sua conexão e tente novamente.', 'an.missing': 'Sem dados para: {y}.', 'an.own': 'Fonte indisponível: {y} exibido(s) com o registro diário do MetisOps Pulse desde novembro de 2026.',
       'an.n.b100': 'Base 100 = primeiro dado do período de cada série.', 'an.n.cum': 'Variação acumulada desde o primeiro dado do período.',
       'an.n.mix': 'Níveis e taxas não podem ser normalizados na mesma escala: são exibidos em painéis separados.',
       'an.n.max': 'No máximo quatro indicadores por vez.', 'an.n.ma': 'Média móvel de {n} observações.', 'an.n.pngmix': 'Para baixar a imagem, escolha indicadores comparáveis em um único gráfico.',
@@ -150,7 +150,7 @@
       'rep.c.daily': 'O panorama econômico do dia.', 'rep.c.weekly': 'A semana econômica em perspectiva.', 'rep.c.monthly': 'Tendências, cenários e perspectivas.', 'rep.c.insights': 'Inteligência estratégica e análise em profundidade.',
       'rep.daily': 'Resumo executivo, monitor de mercados, indicadores, notícias e implicações. Duas páginas (em espanhol).',
       'rep.weekly': 'Balanço da semana: dólar, cobre, petróleo e fretes, com gráficos comparativos e agenda.',
-      'rep.monthly': 'Panorama macroeconômico, inflação e juros, comércio exterior, mineração, logística e energia, com cenários. Oito a doze páginas.',
+      'rep.monthly': 'Panorama macroeconômico, inflação e juros, comércio exterior, mineração, logística e energia, com cenários.',
       'rep.insights': 'Estudos especiais: Corredor Bioceânico, competitividade logística, mercado do cobre, custos de energia.',
       'cons.p': 'O Pulse mostra o que acontece. A MetisOps Consulting ajuda a decidir o que fazer: contratos, custos logísticos, investimentos e operações.', 'cons.cta': 'Conversar com a MetisOps →',
       'foot.src': 'Fontes: Banco Central do Chile, INE e SII (via mindicador.cl); matérias-primas, moedas, mercados e notícias conforme a fonte indicada em cada dado. Informação geral; não constitui recomendação de investimento.',
@@ -348,16 +348,23 @@
     var m = (it[lang] || it.es).m, cut = m.indexOf('. '), first = cut > 0 ? m.slice(0, cut + 1) : m;
     return '<div class="lead-imp"><p class="label">' + tr('lead.imp') + '</p><p>' + esc(first) + ' <a href="#impacto">→</a></p></div>';
   }
+  // Ilustración editorial (grabado propio de MetisOps) según el tema de la noticia.
+  var ILLU = [[/petr[oó]leo|crudo|opep|brent/i, 'petroleo'], [/combustible|bencina|di[eé]sel|gasolina/i, 'combustibles'], [/cobre/i, 'cobre'], [/litio/i, 'litio'],
+    [/^oro|\boro\b/i, 'oro'], [/puerto|flete|naviera|contenedor|log[ií]stic|transporte|mar[ií]tim/i, 'puertos'], [/miner|codelco|faena/i, 'mineria'],
+    [/d[oó]lar|divisa|cambio|peso/i, 'dolar'], [/bitcoin|cripto/i, 'cripto'], [/bolsa|acciones|mercado|ipsa|wall street|s&p/i, 'mercados'],
+    [/empleo|desempleo|trabajo|salari/i, 'empleo'], [/energ[ií]a|electric|luz|gas\b/i, 'energia'], [/tecnolog|inteligencia artificial|nvidia|chip/i, 'tecnologia'],
+    [/econom|pib|imacec|ipc|inflaci|ocde|fiscal|presupuesto|banco central|tasa/i, 'economia']];
+  function illu(n) { var t = (n.tema && n.tema.es || '') + ' ' + (n.titular && n.titular.es || ''); for (var i = 0; i < ILLU.length; i++) if (ILLU[i][0].test(t)) return 'img/temas/' + ILLU[i][1] + '.svg'; return 'img/temas/global.svg'; }
   function renderFront() {
     if (!data) return;
     var news = (data.news || []).filter(function (n) { return section === 'all' || newsSection(n).indexOf(section) >= 0; });
     var L = news[0];
-    $('lead').innerHTML = L ? '<p class="kick">' + esc(pick(L.tema)) + '<span>' + fdate(L.fecha) + '</span></p>' +
+    $('lead').innerHTML = L ? '<figure class="lead-img"><img src="' + illu(L) + '" alt="" width="480" height="300"><figcaption>' + tr('illu') + '</figcaption></figure><p class="kick">' + esc(pick(L.tema)) + '<span>' + fdate(L.fecha) + '</span></p>' +
       '<h2 class="lead-h"><a href="' + esc(/^https:\/\//.test(L.url) ? L.url : '#') + '" target="_blank" rel="noopener noreferrer">' + esc(pick(L.titular)) + '</a></h2>' +
       '<p class="lead-p">' + esc(pick(L.resumen)) + '</p><p class="byline">' + esc(L.fuente) + ' ↗</p>' + impactFor(L)
       : '<p class="empty">' + tr('lead.none') + '</p>';
     $('heads').innerHTML = news.slice(1).map(function (n) {
-      return '<article class="hd"><p class="kick" style="margin:0">' + esc(pick(n.tema)) + '<span>' + fshort(n.fecha) + '</span></p>' +
+      return '<article class="hd"><img class="hd-img" src="' + illu(n) + '" alt="" width="480" height="300" loading="lazy"><p class="kick" style="margin:0">' + esc(pick(n.tema)) + '<span>' + fshort(n.fecha) + '</span></p>' +
         '<h3 class="sec-h"><a href="' + esc(/^https:\/\//.test(n.url) ? n.url : '#') + '" target="_blank" rel="noopener noreferrer">' + esc(pick(n.titular)) + '</a></h3>' +
         '<p>' + esc(pick(n.resumen)) + '</p><p class="byline">' + esc(n.fuente) + ' ↗</p></article>';
     }).join('');
@@ -490,26 +497,60 @@
   }
 
   // ---------------- Reportes ----------------
-  function renderReports() {
-    var list = (reports && reports.ediciones) || [], latest = {};
-    list.forEach(function (r) { if (!latest[r.tipo] || r.corte > latest[r.tipo].corte) latest[r.tipo] = r; });
-    var protos = (reports && reports.prototipos) || {};
-    $('reports').innerHTML = [['daily', 'Daily'], ['weekly', 'Weekly'], ['monthly', 'Monthly'], ['insights', 'Insights']].map(function (k) {
-      var r = latest[k[0]], p = protos[k[0]];
-      var st = r ? '<span class="st on">' + tr('rep.avail') + '</span>' : p ? '<span class="st">' + tr('rep.proto') + '</span>' : '<span class="st">' + tr('rep.soon') + '</span>';
-      var btn = r ? '<p class="meta">' + tr('rep.last', { c: esc(r.codigo), d: fdate(r.corte) }) + '</p><a class="btn" href="reportes/' + esc(r.archivo) + '" download>' + tr('rep.dl') + ' ↓</a>'
-        : p ? '<a class="btn" href="reportes/' + esc(p) + '" download>' + tr('rep.proto') + ' (PDF) ↓</a>' : '';
-      return '<article class="rep-c">' + st + '<h3><span>Pulse</span>' + k[1] + '</h3><p class="claim">' + tr('rep.c.' + k[0]) + '</p><p>' + tr('rep.' + k[0]) + '</p>' + btn + '</article>';
-    }).join('');
-    var rows = list.slice().sort(function (a, b) { return a.corte < b.corte ? 1 : -1; });
-    $('library').innerHTML = rows.length ? rows.map(function (r) {
-      return '<tr><td>' + esc(r.codigo) + '</td><td>Pulse ' + esc(r.tipo.charAt(0).toUpperCase() + r.tipo.slice(1)) + '</td><td>' + fdate(r.corte) + '</td><td class="r"><a href="reportes/' + esc(r.archivo) + '" download>PDF ↓</a></td></tr>';
-    }).join('') : '<tr><td colspan="4">' + tr('rep.none') + '</td></tr>';
-    var d = latest.daily;
-    $('rep-mini').innerHTML = '<h3>Pulse Daily</h3><p>' + tr('rep.c.daily') + (d ? ' ' + tr('rep.last', { c: esc(d.codigo), d: fdate(d.corte) }) : '') + '</p>' +
-      (d ? '<a class="btn" href="reportes/' + esc(d.archivo) + '" download>' + tr('rep.dl') + ' ↓</a>' : '<a class="btn" href="#reportes">' + tr('u.rep') + ' →</a>');
-    var top = document.querySelector('.secnav .rep'); if (top && d) { top.setAttribute('href', 'reportes/' + d.archivo); top.setAttribute('download', ''); }
+  // Módulo Economic Reports (bajo el banner) y biblioteca histórica. Se arma desde reportes/index.json,
+  // así que cada edición nueva aparece sola, siempre la más reciente por publicación.
+  function editionLabel(r) {
+    if (!r) return '';
+    if (r.tipo === 'daily') { var d = r.fecha || r.corte, t = new Date(d + 'T12:00:00Z'); return tr('long', { w: tr('days')[t.getUTCDay()], d: t.getUTCDate(), m: tr('mlong')[t.getUTCMonth()], y: t.getUTCFullYear() }).replace(/^./, function (c) { return c.toUpperCase(); }); }
+    if (r.tipo === 'weekly') { var wk = /-(\d+)$/.exec(r.codigo); return tr('er.week', { n: wk ? +wk[1] : '', a: fshort(r.desde), b: fshort(r.hasta), y: (r.hasta || r.corte).slice(0, 4) }); }
+    if (r.tipo === 'monthly' && r.mes) { var m = tr('mlong')[+r.mes.slice(5, 7) - 1]; return m.charAt(0).toUpperCase() + m.slice(1) + ' ' + r.mes.slice(0, 4); }
+    return fdate(r.corte);
   }
+  function renderReports() {
+    var list = (reports && reports.ediciones) || [], latest = {}, protos = (reports && reports.prototipos) || {};
+    list.forEach(function (r) { if (!latest[r.tipo] || r.corte > latest[r.tipo].corte || (r.corte === latest[r.tipo].corte && r.codigo > latest[r.tipo].codigo)) latest[r.tipo] = r; });
+    var grid = $('er-grid');
+    if (grid) grid.innerHTML = [['daily', 'Daily'], ['weekly', 'Weekly'], ['monthly', 'Monthly']].map(function (k) {
+      var r = latest[k[0]], p = !r && protos[k[0]], e = r || p || null;
+      var st = r ? '<span class="er-st pub">' + tr('er.pub') + '</span>' : p ? '<span class="er-st proto">' + tr('er.proto') + '</span>' : '<span class="er-st soon">' + tr('rep.soon') + '</span>';
+      var href = e ? 'reportes/' + esc(e.archivo) : '';
+      var cover = e && e.portada ? '<a class="er-cover" href="' + href + '" target="_blank" rel="noopener" aria-label="' + tr('er.prev') + ' Pulse ' + k[1] + '"><img src="reportes/' + esc(e.portada) + '" alt="" loading="lazy" width="124" height="175"></a>'
+        : '<div class="er-cover empty"><span>Pulse<br><i>' + k[1] + '</i></span></div>';
+      return '<article class="er-item">' + cover + '<div class="er-txt">' + st +
+        '<h3>Pulse <i>' + k[1] + '</i></h3><p class="er-claim">' + tr('rep.c.' + k[0]) + '</p>' +
+        (e ? '<p class="er-date">' + esc(editionLabel(e)) + ' · ' + esc(e.codigo) + '</p>' : '') +
+        '<p class="er-desc">' + tr('rep.' + k[0]) + '</p>' +
+        (e ? '<div class="er-act"><a class="btn solid" href="' + href + '" download>' + (r ? tr('rep.dl') : tr('er.dlproto')) + ' ↓</a><a class="er-prev" href="' + href + '" target="_blank" rel="noopener">' + tr('er.prev') + ' ↗</a></div>' : '') +
+        '</div></article>';
+    }).join('');
+    var rows = list.slice().sort(function (a, b) { return a.corte < b.corte ? 1 : a.corte > b.corte ? -1 : (a.codigo < b.codigo ? 1 : -1); });
+    Object.keys(protos).forEach(function (k) { rows.push(Object.assign({ proto: true }, protos[k])); });
+    $('library').innerHTML = rows.length ? rows.map(function (r) {
+      return '<tr><td>' + esc(r.codigo) + (r.proto ? ' <small style="display:inline;color:var(--terra)">' + tr('er.proto') + '</small>' : '') + '</td><td>Pulse ' + esc(r.tipo.charAt(0).toUpperCase() + r.tipo.slice(1)) + '<small>' + esc(editionLabel(r)) + '</small></td><td>' + fdate(r.corte) + '</td><td class="r"><a href="reportes/' + esc(r.archivo) + '" target="_blank" rel="noopener">' + tr('er.prev') + '</a> · <a href="reportes/' + esc(r.archivo) + '" download>PDF ↓</a></td></tr>';
+    }).join('') : '<tr><td colspan="4">' + tr('rep.none') + '</td></tr>';
+    $('reports').innerHTML = '<article class="rep-c"><span class="st">' + tr('rep.soon') + '</span><h3><span>Pulse</span>Insights</h3><p class="claim">' + tr('rep.c.insights') + '</p><p>' + tr('rep.insights') + '</p></article>';
+    var d = latest.daily;
+    $('rep-mini').innerHTML = '<h3>Pulse Daily</h3><p>' + tr('rep.c.daily') + (d ? ' ' + esc(editionLabel(d)) + '.' : '') + '</p>' +
+      (d ? '<a class="btn" href="reportes/' + esc(d.archivo) + '" download>' + tr('rep.dl') + ' ↓</a>' : '<a class="btn" href="#biblioteca">' + tr('u.rep') + ' →</a>');
+    ['sec-dl', 'u-dl'].forEach(function (id) { var a = $(id); if (a && d) { a.setAttribute('href', 'reportes/' + d.archivo); a.setAttribute('download', ''); } });
+  }
+
+  // ---------------- Prensa del mundo ----------------
+  function renderWorld() {
+    var box = $('world'); if (!box) return;
+    var list = (data && data.prensa_mundial) || [];
+    if (!list.length) { $('mundo').hidden = true; return; }
+    $('mundo').hidden = false;
+    $('w-date').textContent = tr('w.upd', { d: fdate(data.actualizado) });
+    var side = $('side-world');
+    if (side) side.innerHTML = list.filter(function (n) { return !n.pendiente; }).slice(0, 6).map(function (n) { return '<div class="an-item"><p style="margin:0 0 3px" class="wn-c"><b>' + esc(pick(n.pais)) + '</b><span>' + esc(n.medio.split(' (')[0]) + '</span></p><a href="' + esc(/^https:\/\//.test(n.url) ? n.url : '#') + '" target="_blank" rel="noopener noreferrer">' + esc(pick(n.titular)) + '</a></div>'; }).join('');
+    box.innerHTML = list.filter(function (n) { return !n.pendiente; }).map(function (n) {
+      var u = /^https:\/\//.test(n.url) ? n.url : '#';
+      return '<article class="wn"><p class="wn-c"><b>' + esc(pick(n.pais)) + '</b><span>' + esc(n.medio) + (n.estatal ? ' · ' + tr('w.state') : '') + '</span></p>' +
+        '<h3><a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + esc(pick(n.titular)) + '</a></h3><p>' + esc(pick(n.resumen)) + '</p><p class="wn-d">' + fshort(n.fecha) + '</p></article>';
+    }).join('');
+  }
+
 
   // ---------------- Pulse Analytics ----------------
   var PERIODS = [['1w', 7], ['1m', 1], ['3m', 3], ['6m', 6], ['1y', 12], ['5y', 60], ['cu', 0]];
@@ -570,7 +611,8 @@
     Promise.all(A.sel.map(function (id) { return D.range(id, y0).catch(function () { return { id: id, s: [], missing: ['*'] }; }); })).then(function (rs) {
       if (req !== A.req) return;
       A.data = {}; A.missing = [];
-      rs.forEach(function (x) { A.data[x.id] = x.s; if (x.missing && x.missing.length) A.missing.push(pick(D.BY[x.id].name)); });
+      A.own = [];
+      rs.forEach(function (x) { A.data[x.id] = x.s; if (x.own) A.own.push(pick(D.BY[x.id].name)); else if (x.missing && x.missing.length) A.missing.push(pick(D.BY[x.id].name)); });
       drawAnalytics();
     });
   }
@@ -623,6 +665,7 @@
     if (list.some(function (x) { return x.c.hist; })) notes.push(tr('an.n.hist'));
     if (A.sel.length >= 4) notes.push(tr('an.n.max'));
     if (A.missing.length) notes.push(tr('an.missing', { y: A.missing.join(', ') }));
+    if (A.own && A.own.length) notes.push(tr('an.own', { y: A.own.join(', ') }));
     if (!n) notes.unshift(tr('an.err'));
     var note = $('an-note'); note.textContent = notes.join(' '); note.className = 'an-note' + (!n || A.missing.length ? ' warn' : '');
     $('an-legend').innerHTML = em === 'multi' ? '' : list.map(function (x) { return '<span><i style="background:' + x.color + '"></i>' + esc(pick(x.c.name)) + '</span>' + (x.ma ? '<span class="ma"><i style="border-color:' + x.color + '"></i>MM' + x.maw + '</span>' : ''); }).join('');
@@ -671,7 +714,7 @@
 
   function renderAll() {
     renderEdition(); renderSections(); renderMonitor(); renderFront(); renderSideKpis(); renderFeatured(); renderOverlay();
-    renderKpis(); renderTables(); renderImpact(); renderReports();
+    renderKpis(); renderTables(); renderImpact(); renderReports(); renderWorld();
     if (A.data && Object.keys(A.data).length) { buildControls(); drawAnalytics(); }
   }
 

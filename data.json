@@ -342,5 +342,315 @@
       },
       "url": "https://lnkd.in/p/dJsjBEuq"
     }
+  ],
+  "prensa_mundial": [
+    {
+      "pais": {
+        "es": "Estados Unidos",
+        "en": "United States",
+        "pt": "Estados Unidos"
+      },
+      "codigo": "US",
+      "medio": "AP (Associated Press), vía News4JAX",
+      "estatal": false,
+      "fecha": "2026-12-06",
+      "url": "https://www.news4jax.com/business/2026/12/07/fact-focus-trump-claims-there-is-no-real-inflation-demands-fed-cut-rates/",
+      "titular": {
+        "es": "Trump exige un recorte 'gigante' de tasas mientras la Fed se prepara para subirlas",
+        "en": "Trump demands a 'giant' rate cut as the Fed prepares to hike",
+        "pt": "Trump exige corte 'gigante' de juros enquanto o Fed se prepara para subi-los"
+      },
+      "resumen": {
+        "es": "AP contrasta los dichos de Trump: la inflación subyacente del PCE subió 3,3% anual en octubre, su mayor ritmo en tres años, y se espera que la Fed suba su tasa este miércoles.",
+        "en": "AP fact-checks Trump: core PCE inflation rose 3.3% year on year in October, its fastest pace in three years, and the Fed is widely expected to raise rates this Wednesday.",
+        "pt": "A AP checa as falas de Trump: a inflação subjacente do PCE subiu 3,3% em 12 meses em outubro, o maior ritmo em três anos, e espera-se que o Fed eleve os juros nesta quarta-feira."
+      }
+    },
+    {
+      "pais": {
+        "es": "Reino Unido",
+        "en": "United Kingdom",
+        "pt": "Reino Unido"
+      },
+      "codigo": "GB",
+      "medio": "The Independent",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://kiosknews.app/article/355fa774c725794d",
+      "titular": {
+        "es": "Diputados británicos respaldan acuerdo con la UE que aportaría £9.000 millones anuales",
+        "en": "UK MPs back EU reset deal worth £9bn a year to the economy",
+        "pt": "Deputados britânicos apoiam acordo com a UE que renderia £9 bilhões por ano"
+      },
+      "resumen": {
+        "es": "El gobierno estima que el acuerdo de reinicio con la UE sumaría casi £9.000 millones al año a la economía: £5.100 millones por el pacto agroalimentario y £3.800 millones por el de emisiones.",
+        "en": "The government estimates the EU reset deal would add almost £9bn a year to the economy: £5.1bn from the food and drink agreement and £3.8bn from the emissions agreement.",
+        "pt": "O governo estima que o acordo de reaproximação com a UE somaria quase £9 bilhões por ano à economia: £5,1 bilhões do pacto agroalimentar e £3,8 bilhões do pacto de emissões."
+      }
+    },
+    {
+      "pais": {
+        "es": "España",
+        "en": "Spain",
+        "pt": "Espanha"
+      },
+      "codigo": "ES",
+      "medio": "El Español (Invertia)",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://www.elespanol.com/invertia/empresas/energia/20261207/gasoducto-medgaz-exprime-maximo-capacidad-bate-record-historico-asegurar-suministro-argelia/1003744483638_0.html",
+      "titular": {
+        "es": "El gasoducto Medgaz opera a su máximo de 10,9 bcm para asegurar gas argelino",
+        "en": "Medgaz pipeline runs at 10.9 bcm maximum to secure Algerian gas for Spain",
+        "pt": "Gasoduto Medgaz opera no máximo de 10,9 bcm para garantir gás argelino"
+      },
+      "resumen": {
+        "es": "El gasoducto con Argelia transportará unos 9,32 bcm en 2026 y cubre cerca del 31% de las importaciones de gas natural de España, pero el permiso para operar a 10,9 bcm vence en abril.",
+        "en": "The Algeria pipeline will carry about 9.32 bcm in 2026 and covers roughly 31% of Spain's natural gas imports, but its permit to run at 10.9 bcm expires in April.",
+        "pt": "O gasoduto com a Argélia transportará cerca de 9,32 bcm em 2026 e cobre perto de 31% das importações de gás natural da Espanha, mas a licença para operar a 10,9 bcm vence em abril."
+      }
+    },
+    {
+      "pais": {
+        "es": "Rusia",
+        "en": "Russia",
+        "pt": "Rússia"
+      },
+      "codigo": "RU",
+      "medio": "Interfax",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://www.interfax.ru/business/1133898",
+      "titular": {
+        "es": "Reservas internacionales de Rusia caen 4,7% en noviembre, a US$687.100 millones",
+        "en": "Russia's international reserves fall 4.7% in November to $687.1 billion",
+        "pt": "Reservas internacionais da Rússia caem 4,7% em novembro, para US$ 687,1 bilhões"
+      },
+      "resumen": {
+        "es": "Las reservas bajaron US$33.800 millones en noviembre, arrastradas por una caída de 11,3% en el valor del oro monetario, según el Banco Central de Rusia.",
+        "en": "Reserves fell by $33.8 billion in November, dragged down by an 11.3% drop in the value of monetary gold, according to the Bank of Russia.",
+        "pt": "As reservas caíram US$ 33,8 bilhões em novembro, puxadas por uma queda de 11,3% no valor do ouro monetário, segundo o Banco Central da Rússia."
+      }
+    },
+    {
+      "pais": {
+        "es": "Alemania",
+        "en": "Germany",
+        "pt": "Alemanha"
+      },
+      "codigo": "DE",
+      "medio": "Handelsblatt",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://www.handelsblatt.com/unternehmen/industrie/konjunktur-industrie-mit-unerwartetem-auftragsminus/100275581.html",
+      "titular": {
+        "es": "Pedidos industriales de Alemania caen 3,1% en octubre, contra un alza esperada",
+        "en": "German industrial orders fall 3.1% in October, against an expected rise",
+        "pt": "Pedidos industriais da Alemanha caem 3,1% em outubro, contra alta esperada"
+      },
+      "resumen": {
+        "es": "Los pedidos cayeron 3,1% mensual, frente a un alza de 1,0% prevista por economistas; los del sector automotriz bajaron 7,9% y los de maquinaria 8,6%.",
+        "en": "Orders fell 3.1% month on month, versus a 1.0% rise expected by economists; automotive orders dropped 7.9% and machinery orders 8.6%.",
+        "pt": "Os pedidos caíram 3,1% no mês, ante alta de 1,0% prevista por economistas; os do setor automotivo recuaram 7,9% e os de máquinas 8,6%."
+      }
+    },
+    {
+      "pais": {
+        "es": "Japón",
+        "en": "Japan",
+        "pt": "Japão"
+      },
+      "codigo": "JP",
+      "medio": "Reuters",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://kfgo.com/2026/12/07/japans-q3-gdp-contracts-more-than-initially-estimated-on-weak-exports/",
+      "titular": {
+        "es": "PIB de Japón se contrae 0,8% anualizado en el tercer trimestre, peor de lo estimado",
+        "en": "Japan's Q3 GDP shrinks 0.8% annualised, worse than first estimated",
+        "pt": "PIB do Japão contrai 0,8% anualizado no terceiro trimestre, pior que o estimado"
+      },
+      "resumen": {
+        "es": "La revisión mostró una caída anualizada de 0,8% (frente a -0,1% preliminar) por la debilidad exportadora, y el mercado espera que el Banco de Japón suba su tasa a 1,5% la próxima semana.",
+        "en": "The revision showed a 0.8% annualised contraction (versus a preliminary -0.1%) due to weak exports, and markets expect the Bank of Japan to raise its rate to 1.5% next week.",
+        "pt": "A revisão mostrou contração anualizada de 0,8% (ante -0,1% preliminar) pela fraqueza das exportações, e o mercado espera que o Banco do Japão eleve os juros para 1,5% na próxima semana."
+      }
+    },
+    {
+      "pais": {
+        "es": "China",
+        "en": "China",
+        "pt": "China"
+      },
+      "codigo": "CN",
+      "medio": "Caixin Global",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://www.caixinglobal.com/2026-12-07/china-growth-could-hit-45-in-2027-as-domestic-demand-takes-lead-102512728.html",
+      "titular": {
+        "es": "China podría crecer 4,5% en 2027 con la demanda interna como motor",
+        "en": "China growth could hit 4.5% in 2027 as domestic demand takes the lead",
+        "pt": "China pode crescer 4,5% em 2027 com a demanda interna como motor"
+      },
+      "resumen": {
+        "es": "Xiong Yi, economista jefe de Deutsche Bank para la Gran China, prevé que el PIB chino crezca 4,5% en 2027, con la demanda interna reemplazando a las exportaciones como principal impulsor.",
+        "en": "Xiong Yi, Deutsche Bank's chief Greater China economist, expects China's GDP to grow 4.5% in 2027, with domestic demand replacing exports as the main driver.",
+        "pt": "Xiong Yi, economista-chefe do Deutsche Bank para a Grande China, prevê que o PIB chinês cresça 4,5% em 2027, com a demanda interna substituindo as exportações como principal motor."
+      }
+    },
+    {
+      "pais": {
+        "es": "Irán",
+        "en": "Iran",
+        "pt": "Irã"
+      },
+      "codigo": "IR",
+      "medio": "Iran International (opositor, con sede en Londres)",
+      "estatal": false,
+      "fecha": "2026-12-06",
+      "url": "https://www.iranintl.com/en/202612067219",
+      "titular": {
+        "es": "Director de la CIA prevé que Irán se quede sin ingresos petroleros a fin de año",
+        "en": "CIA chief says Iran's oil revenue will dry up by year-end",
+        "pt": "Diretor da CIA prevê que o Irã fique sem receita do petróleo até o fim do ano"
+      },
+      "resumen": {
+        "es": "El director de la CIA, John Ratcliffe, afirmó que Irán perderá la totalidad de sus ingresos por petróleo hacia fin de año, algo inédito en 47 años.",
+        "en": "CIA Director John Ratcliffe said Iran will lose all of its oil revenue by year-end, a first in 47 years.",
+        "pt": "O diretor da CIA, John Ratcliffe, afirmou que o Irã perderá toda a sua receita do petróleo até o fim do ano, algo inédito em 47 anos."
+      }
+    },
+    {
+      "pais": {
+        "es": "Arabia Saudita",
+        "en": "Saudi Arabia",
+        "pt": "Arábia Saudita"
+      },
+      "codigo": "SA",
+      "medio": "Arab News",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509",
+      "titular": {
+        "es": "Petróleo sube más de US$1 por barril tras ataques a buques tanque",
+        "en": "Oil rises over $1 a barrel on supply concerns and tanker attacks",
+        "pt": "Petróleo sobe mais de US$ 1 por barril após ataques a petroleiros"
+      },
+      "resumen": {
+        "es": "El Brent subió US$1,42 (1,55%) a US$93,05 por barril y el WTI US$1,27 a US$84,42, por temores sobre el suministro tras los ataques a buques tanque.",
+        "en": "Brent rose $1.42 (1.55%) to $93.05 a barrel and WTI gained $1.27 to $84.42 on supply fears after attacks on tankers.",
+        "pt": "O Brent subiu US$ 1,42 (1,55%), para US$ 93,05 por barril, e o WTI avançou US$ 1,27, para US$ 84,42, por temores de oferta após ataques a petroleiros."
+      }
+    },
+    {
+      "pais": {
+        "es": "Italia",
+        "en": "Italy",
+        "pt": "Itália"
+      },
+      "codigo": "IT",
+      "medio": "Milano Finanza",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://www.milanofinanza.it/news/stellantis-taglia-la-produzione-a-mirafiori-si-scendera-a-un-solo-turno-da-gennaio-202612071149233922",
+      "titular": {
+        "es": "Stellantis reduce a un solo turno la producción en Mirafiori desde enero",
+        "en": "Stellantis cuts Mirafiori output to a single shift from January",
+        "pt": "Stellantis reduz produção em Mirafiori a um único turno a partir de janeiro"
+      },
+      "resumen": {
+        "es": "Stellantis bajará a un solo turno las carrocerías de su planta de Mirafiori, en Turín, desde enero de 2027 y no renovará 330 contratos temporales, según el sindicato Fiom.",
+        "en": "Stellantis will move the body shops at its Mirafiori plant in Turin to a single shift from January 2027 and will not renew 330 temporary contracts, according to the Fiom union.",
+        "pt": "A Stellantis passará as carrocerias da fábrica de Mirafiori, em Turim, para um único turno a partir de janeiro de 2027 e não renovará 330 contratos temporários, segundo o sindicato Fiom."
+      }
+    },
+    {
+      "pais": {
+        "es": "Egipto",
+        "en": "Egypt",
+        "pt": "Egito"
+      },
+      "codigo": "EG",
+      "medio": "Daily News Egypt",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://dailynewsegypt.com/2026/12/07/al-sisi-inaugurates-upgraded-sokhna-port-as-egypt-invests-egp-2trn-in-transport-infrastructure/",
+      "titular": {
+        "es": "Egipto inaugura el renovado puerto de Sokhna e invierte EGP 2 billones en transporte",
+        "en": "Egypt opens upgraded Sokhna Port, invests EGP 2 trillion in transport",
+        "pt": "Egito inaugura porto de Sokhna renovado e investe EGP 2 trilhões em transporte"
+      },
+      "resumen": {
+        "es": "Al-Sisi afirmó que Egipto ha invertido más de EGP 2 billones en infraestructura de transporte y que por el Canal de Suez pasa cerca del 12% del comercio mundial.",
+        "en": "Al-Sisi said Egypt has invested more than EGP 2 trillion in transport infrastructure and that about 12% of global trade passes through the Suez Canal.",
+        "pt": "Al-Sisi afirmou que o Egito investiu mais de EGP 2 trilhões em infraestrutura de transporte e que cerca de 12% do comércio mundial passa pelo Canal de Suez."
+      }
+    },
+    {
+      "pais": {
+        "es": "Sudáfrica",
+        "en": "South Africa",
+        "pt": "África do Sul"
+      },
+      "codigo": "ZA",
+      "medio": "Daily Maverick",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-07-ports-cyberattack-and-how-troubled-durban-terminal-dodged-the-bullet-almost/",
+      "titular": {
+        "es": "Ciberataque obliga a Transnet a declarar fuerza mayor en terminales portuarios",
+        "en": "Cyberattack forces Transnet to declare force majeure at port terminals",
+        "pt": "Ataque cibernético obriga Transnet a declarar força maior em terminais portuários"
+      },
+      "resumen": {
+        "es": "Transnet Port Terminals declaró fuerza mayor el 6 de diciembre tras detectar malware, y para la noche del lunes 7 dos terminales de Durban ya operaban con normalidad.",
+        "en": "Transnet Port Terminals declared force majeure on 6 December after detecting malware, and by Monday night, 7 December, two Durban terminals were back to normal operations.",
+        "pt": "A Transnet Port Terminals declarou força maior em 6 de dezembro após detectar malware, e na noite de segunda-feira, 7, dois terminais de Durban já operavam normalmente."
+      }
+    },
+    {
+      "pais": {
+        "es": "Brasil",
+        "en": "Brazil",
+        "pt": "Brasil"
+      },
+      "codigo": "BR",
+      "medio": "IstoÉ Dinheiro",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://istoedinheiro.com.br/boletim-focus-07-dezembro-2026-selic-inflacao-pib",
+      "titular": {
+        "es": "Focus: el mercado mantiene la Selic en 13,75% y eleva la inflación proyectada",
+        "en": "Focus survey: market keeps Selic at 13.75%, raises inflation forecasts",
+        "pt": "Focus: mercado prevê Selic a 13,75% e eleva projeções para a inflação"
+      },
+      "resumen": {
+        "es": "El mercado elevó la inflación esperada para 2026 a 5,18% y para 2027 a 5,32%, y recortó el crecimiento de 2027 a 0,71%, con la Selic en 13,75% a fin de año.",
+        "en": "The market raised its inflation forecast to 5.18% for 2026 and 5.32% for 2027 and cut 2027 growth to 0.71%, with the Selic at 13.75% at year-end.",
+        "pt": "O mercado elevou a inflação esperada para 5,18% em 2026 e 5,32% em 2027 e cortou o crescimento de 2027 para 0,71%, com a Selic em 13,75% no fim do ano."
+      }
+    },
+    {
+      "pais": {
+        "es": "Chile",
+        "en": "Chile",
+        "pt": "Chile"
+      },
+      "codigo": "CL",
+      "medio": "La Tercera (Pulso)",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://www.latercera.com/pulso/noticia/exportaciones-chilenas-a-noviembre-superan-todo-lo-enviado-en-2025-y-llegan-a-us-116-mil-millones/",
+      "titular": {
+        "es": "Exportaciones chilenas a noviembre superan todo 2025 y llegan a US$116 mil millones",
+        "en": "Chile's exports through November top all of 2025, reaching $116 billion",
+        "pt": "Exportações chilenas até novembro superam todo 2025 e chegam a US$ 116 bilhões"
+      },
+      "resumen": {
+        "es": "Entre enero y noviembre las exportaciones sumaron US$116.880 millones (+19%), de los cuales US$62.342 millones fueron de cobre, cerca del 53% del total.",
+        "en": "From January to November exports totaled $116.88 billion (+19%), of which $62.342 billion was copper, about 53% of the total.",
+        "pt": "De janeiro a novembro as exportações somaram US$ 116,88 bilhões (+19%), dos quais US$ 62,342 bilhões foram de cobre, cerca de 53% do total."
+      }
+    }
   ]
 }

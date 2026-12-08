@@ -312,3 +312,109 @@ footer .fb { display: flex; align-items: center; gap: 10px; color: var(--ink); }
 footer .fb img { width: 30px; }
 footer .fb b { font: italic 600 18px/1 var(--serif); }
 @media (max-width: 800px) { footer .wrap { grid-template-columns: 1fr; } }
+
+/* =========================================================================
+   Ritmo de color por sección (paleta aprobada): marfil, papel claro, gris cálido,
+   terracota suave, terracota pleno y bandas en negro tinta.
+   ========================================================================= */
+:root { --band-light: #FBF8F2; --band-warm: #E9E1D3; --band-terra: #EBD9CD; --band-dark: #222220; --on-dark: #F5EFE4; --on-dark-2: #CFC7B9; --on-dark-rule: rgba(245, 239, 228, .18); --up-d: #8DBB95; --down-d: #E59A8B; --terra-d: #D98D74; }
+.u-dl { font-weight: 600; color: var(--terra); }
+
+/* Economic Reports: sección de publicaciones bajo el banner */
+.er { background: var(--band-light); border-bottom: 1px solid var(--ink); padding: 26px 0 30px; }
+.er-head { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 4px 22px; border-bottom: 1px solid var(--ink); padding-bottom: 12px; }
+.er-kick { grid-column: 1 / -1; margin: 0; font: 600 11px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--terra); }
+.er-head h2 { font: 400 clamp(34px, 4.4vw, 56px)/1 var(--serif); letter-spacing: -.02em; margin: 6px 0 0; }
+.er-sub { font: italic 400 clamp(16px, 1.7vw, 21px)/1.3 var(--serif); color: var(--gray-ink); margin: 0; }
+.er-lib { font: 600 12.5px/1 var(--sans); text-decoration: none; border-bottom: 1px solid var(--warm); padding-bottom: 2px; white-space: nowrap; }
+.er-lib:hover { color: var(--terra); border-color: var(--terra); }
+.er-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.er-item { display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 18px; padding: 20px 22px 4px 0; }
+.er-item + .er-item { padding-left: 22px; border-left: 1px solid var(--rule); }
+.er-cover { display: block; align-self: start; border: 1px solid var(--warm); background: #fff; line-height: 0; transition: transform .2s; }
+.er-cover:hover { transform: translateY(-2px); border-color: var(--ink); }
+.er-cover img { width: 124px; height: auto; display: block; }
+.er-cover.empty { height: 175px; display: flex; align-items: center; justify-content: center; text-align: center; font: 400 20px/1.1 var(--serif); color: var(--gray-ink); background: var(--paper); }
+.er-txt { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.er-st { align-self: flex-start; font: 600 9.5px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; padding: 4px 6px; border: 1px solid; }
+.er-st.pub { color: var(--up); border-color: var(--up); }
+.er-st.proto { color: var(--terra); border-color: var(--terra); }
+.er-st.soon { color: var(--gray-ink); border-color: var(--warm); }
+.er-txt h3 { font: 600 27px/1 var(--serif); margin: 4px 0 0; }
+.er-txt h3 i { color: var(--terra); }
+.er-claim { font: italic 400 15px/1.3 var(--serif); margin: 0; }
+.er-date { font: 600 12px/1.35 var(--sans); margin: 2px 0 0; }
+.er-desc { font: 400 13px/1.45 var(--sans); color: var(--ink-2); margin: 0; }
+.er-act { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 8px; }
+.er-act .btn { padding: 11px 15px; font-size: 13px; }
+.er-prev { font: 600 12px/1 var(--sans); color: var(--ink-2); text-decoration: none; border-bottom: 1px solid var(--warm); padding-bottom: 2px; }
+.er-prev:hover { color: var(--terra); border-color: var(--terra); }
+@media (max-width: 1080px) { .er-item { grid-template-columns: 96px minmax(0, 1fr); gap: 14px; } .er-cover img { width: 96px; } }
+@media (max-width: 900px) {
+  .er-grid { grid-template-columns: 1fr; }
+  .er-item, .er-item + .er-item { padding: 18px 0; border-left: 0; }
+  .er-item + .er-item { border-top: 1px solid var(--rule); }
+  .er-item { grid-template-columns: 110px minmax(0, 1fr); } .er-cover img { width: 110px; }
+  .er-head { grid-template-columns: 1fr; } .er-lib { justify-self: start; }
+}
+
+/* Ilustraciones de noticias */
+.lead-img { margin: 0 0 18px; border-bottom: 1px solid var(--rule); padding-bottom: 6px; }
+.lead-img img { width: 100%; height: auto; aspect-ratio: 16 / 8; object-fit: cover; object-position: 50% 70%; display: block; border: 1px solid var(--rule); }
+.lead-img figcaption { font: 400 10.5px/1.3 var(--sans); color: var(--gray-ink); margin-top: 5px; text-align: right; }
+.hd-img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; display: block; margin-bottom: 10px; border: 1px solid var(--rule); }
+
+/* Prensa del mundo */
+.world { background: var(--band-warm); }
+.world-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
+.wn { padding: 14px 16px 16px 0; border-bottom: 1px solid #CFC5B4; }
+.wn:not(:nth-child(4n+1)) { padding-left: 16px; border-left: 1px solid #CFC5B4; }
+.wn-c { margin: 0; display: flex; flex-wrap: wrap; gap: 2px 8px; align-items: baseline; }
+.wn-c b { font: 600 10.5px/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--terra); }
+.wn-c span { font: 500 11px/1.2 var(--sans); color: var(--gray-ink); }
+.wn h3 { font: 600 17px/1.22 var(--serif); margin: 7px 0 0; }
+.wn h3 a { text-decoration: none; }
+.wn h3 a:hover { text-decoration: underline; text-decoration-color: var(--terra); text-underline-offset: 3px; }
+.wn p { font: 400 13px/1.45 var(--sans); color: var(--ink-2); margin: 6px 0 0; }
+.wn .wn-d { font: 500 11px/1 var(--sans); color: var(--gray-ink); margin-top: 8px; }
+@media (max-width: 1100px) { .world-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .wn:not(:nth-child(4n+1)) { padding-left: 0; border-left: 0; } .wn:nth-child(2n) { padding-left: 16px; border-left: 1px solid #CFC5B4; } }
+@media (max-width: 600px) { .world-grid { grid-template-columns: 1fr; } .wn:nth-child(2n) { padding-left: 0; border-left: 0; } }
+
+/* Bandas: indicadores en papel claro, materias primas en gris cálido, biblioteca en terracota suave */
+#macro { background: var(--band-light); }
+#commodities { background: var(--band-warm); }
+#commodities table.t td { border-bottom-color: #CFC5B4; }
+#biblioteca { background: var(--band-terra); }
+#biblioteca table.t td { border-bottom-color: #D6BFB1; }
+
+/* Monitor de mercados en negro tinta */
+.monitor { background: var(--band-dark); color: var(--on-dark); border-bottom-color: var(--band-dark); }
+.monitor .mon { border-right-color: var(--on-dark-rule); }
+.monitor .mon:nth-child(n) { border-top-color: var(--on-dark-rule); }
+.monitor .mon h3 { color: var(--on-dark-2); }
+.monitor .mon .m, .monitor .mon .m a { color: var(--on-dark-2); }
+.monitor .mon .m a { text-decoration-color: rgba(245, 239, 228, .35); }
+.monitor .up { color: var(--up-d); } .monitor .dn { color: var(--down-d); } .monitor .flat { color: var(--on-dark-2); }
+.monitor .mon.na .v { color: var(--on-dark-2); }
+
+/* Impacto en los negocios en negro tinta */
+#impacto { background: var(--band-dark); color: var(--on-dark); border-bottom-color: var(--band-dark); }
+#impacto .sec-head { border-bottom-color: var(--on-dark-rule); }
+#impacto .sec-head p, #impacto .imp dd { color: var(--on-dark-2); }
+#impacto .imp dd.num { color: var(--on-dark); }
+#impacto .label, #impacto .imp .tag { color: var(--terra-d); }
+#impacto .imp { border-bottom-color: var(--on-dark-rule); }
+#impacto .imp:not(:nth-child(3n+1)) { border-left-color: var(--on-dark-rule); }
+@media (max-width: 960px) { #impacto .imp:nth-child(2n) { border-left-color: var(--on-dark-rule); } }
+#impacto .imp dt { color: #A7A093; }
+#impacto .imp li::marker { color: var(--terra-d); }
+
+/* Invitación a consultoría en terracota pleno; pie en negro tinta */
+.consult { background: var(--terra); color: var(--on-dark); border-bottom: 0; }
+.consult .btn.solid { background: var(--on-dark); color: var(--ink); border-color: var(--on-dark); }
+.consult .btn.solid:hover { background: var(--ink); color: var(--on-dark); border-color: var(--ink); }
+footer { background: var(--band-dark); color: var(--on-dark-2); }
+footer .wrap { border-top: 0; }
+footer a, footer .fb { color: var(--on-dark); }
+
+@media (max-width: 560px) { .u-dl { display: none; } }

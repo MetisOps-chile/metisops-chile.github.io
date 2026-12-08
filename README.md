@@ -63,3 +63,16 @@ Lista de hasta 4 publicaciones de LinkedIn, la más reciente primero. La portada
 Cinco elementos, en este orden: Petróleo Brent, Petróleo WTI, Oro, Carbonato de litio (US$ por tonelada) y Flete contenedor 40' (Drewry WCI, US$ por contenedor, se publica los jueves).
 
 En `fx` (divisas, en pesos chilenos) va además Bitcoin con código `BTC`, al final: precio en US$ multiplicado por el dólar del día. El primero (Brent) también aparece en la cinta de la portada.
+
+## Prensa del mundo (`prensa_mundial`) · MetisOps Pulse
+
+Catorce noticias económicas, una por país, en este orden: US, GB, ES, RU, DE, JP, CN, IR, SA, IT, EG, ZA, BR, CL. Se muestran en `pulse/` (sección "El mundo en catorce diarios").
+
+```json
+"prensa_mundial": [
+  { "pais": { "es": "", "en": "", "pt": "" }, "codigo": "US", "medio": "", "estatal": false, "fecha": "AAAA-MM-DD",
+    "url": "https://...", "titular": { "es": "", "en": "", "pt": "" }, "resumen": { "es": "", "en": "", "pt": "" } }
+]
+```
+
+`estatal` es `true` para medios de propiedad estatal (TASS, Xinhua, China Daily, IRNA, Tehran Times, Ahram Online, etc.).

@@ -100,6 +100,11 @@
       var seen = {}, dedup = [];
       for (var i = out.length - 1; i >= 0; i--) if (!seen[out[i].d]) { seen[out[i].d] = 1; dedup.push(out[i]); }
       dedup.reverse();
+      // Sin respuesta de la fuente: se usa el registro diario propio (data.json), marcado como respaldo.
+      if (!dedup.length) return histAll().then(function (all) {
+        var own = (all[id] || []).map(function (p) { return { d: p[0], v: p[1] }; });
+        return { id: id, s: own, missing: miss, own: own.length > 0 };
+      });
       return { id: id, s: dedup, missing: miss };
     });
   }

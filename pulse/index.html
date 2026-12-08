@@ -18,7 +18,7 @@
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="preconnect" href="https://mindicador.cl" crossorigin>
-<link rel="stylesheet" href="pulse.css?v=4">
+<link rel="stylesheet" href="pulse.css?v=5">
 </head>
 <body>
 
@@ -26,8 +26,10 @@
   <div class="wrap">
     <p class="ed" style="margin:0"><b id="ed-date">—</b><span id="ed-num" class="hide-s"></span><span class="proto" data-i18n="proto">Prototipo</span></p>
     <nav aria-label="Accesos">
-      <a class="hide-xs" href="#reportes" data-i18n="u.rep">Reportes</a>
+      <a class="u-dl" id="u-dl" href="#informes" data-i18n="u.dl2">Último Pulse Daily ↓</a>
+      <a class="hide-xs" href="#biblioteca" data-i18n="u.lib">Biblioteca de reportes</a>
       <a class="hide-s" href="#analytics">Analytics</a>
+      <a class="hide-s" href="#mundo" data-i18n="u.world">Prensa mundial</a>
       <a class="hide-s" href="../" data-i18n="u.cons">Consultoría</a>
       <span class="langs" role="group" aria-label="Idioma"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="pt">PT</button></span>
     </nav>
@@ -57,11 +59,23 @@
   </div>
 </header>
 
+<section class="er" id="informes" aria-labelledby="h-er">
+  <div class="wrap">
+    <div class="er-head">
+      <p class="er-kick">MetisOps Pulse</p>
+      <h2 id="h-er">Economic Reports</h2>
+      <p class="er-sub" data-i18n="er.sub">Inteligencia económica para la toma de decisiones.</p>
+      <a class="er-lib" href="#biblioteca" data-i18n="er.lib">Biblioteca de ediciones →</a>
+    </div>
+    <div class="er-grid" id="er-grid"></div>
+  </div>
+</section>
+
 <nav class="secnav" id="secnav" aria-label="Secciones">
   <div class="wrap">
     <a class="mini" href="#top" aria-label="MetisOps Pulse"><img src="../logo-mark-96.png" alt="" width="26" height="23"><b>Pulse</b></a>
     <ul id="sections"></ul>
-    <a class="rep" href="#reportes" data-i18n="u.dl">Descargar Pulse Daily</a>
+    <a class="rep" id="sec-dl" href="#informes" data-i18n="u.dl">Descargar Pulse Daily</a>
   </div>
 </nav>
 
@@ -88,6 +102,10 @@
         <div class="legend" id="feat-legend"></div>
         <p class="an-note" id="feat-note"></p>
       </div>
+      <div class="side-block">
+        <div class="side-h"><h2 data-i18n="side.world">En la prensa del mundo</h2><a href="#mundo" data-i18n="side.all">Ver detalle →</a></div>
+        <div id="side-world"></div>
+      </div>
     </aside>
   </div>
   <div class="wrap">
@@ -96,6 +114,16 @@
       <div class="rep-mini"><h2 data-i18n="r3.rep">Reportes</h2><div id="rep-mini"></div></div>
       <div><h2 data-i18n="r3.imp">Impacto en los negocios</h2><div id="imp-mini"></div></div>
     </div>
+  </div>
+</section>
+
+<section class="sec world" id="mundo" aria-labelledby="h-mundo">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="label" data-i18n="w.eye">Prensa internacional</p><h2 id="h-mundo" data-i18n="w.h">El mundo en catorce diarios</h2>
+      <p data-i18n="w.lead">Cada día, una noticia económica de un diario de referencia de cada país: lo que leen los mercados en Washington, Londres, Madrid, Moscú, Berlín, Tokio, Pekín, Teherán, Riad, Roma, El Cairo, Johannesburgo, São Paulo y Santiago.</p></div>
+      <p class="status" id="w-date"></p></div>
+    <div class="world-grid" id="world"></div>
+    <p class="method" data-i18n="w.note">Se indica el medio de cada nota y si es de propiedad estatal o tiene una línea editorial conocida. Resúmenes de MetisOps Pulse; la noticia completa está en el enlace de cada titular.</p>
   </div>
 </section>
 
@@ -169,7 +197,7 @@
   </div>
 </section>
 
-<section class="sec" id="reportes" aria-labelledby="h-rep">
+<section class="sec" id="biblioteca" aria-labelledby="h-rep">
   <div class="wrap">
     <div class="sec-head"><div><p class="label" data-i18n="rep.eye">Reportes descargables</p><h2 id="h-rep" data-i18n="rep.h">Biblioteca Pulse</h2>
       <p data-i18n="rep.lead">Reportes en PDF con fecha de corte. Cada edición conserva los datos con que fue publicada, aunque después las fuentes revisen sus cifras. Acceso libre, sin registro.</p></div></div>
@@ -196,9 +224,9 @@
   </div>
 </footer>
 
-<script src="js/series.js?v=3"></script>
-<script src="js/charts.js?v=3"></script>
-<script src="js/globe.js?v=4"></script>
-<script src="js/app.js?v=4"></script>
+<script src="js/series.js?v=5"></script>
+<script src="js/charts.js?v=5"></script>
+<script src="js/globe.js?v=5"></script>
+<script src="js/app.js?v=5"></script>
 </body>
 </html>
