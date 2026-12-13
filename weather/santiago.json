@@ -1,7 +1,7 @@
 {
   "station": "SCEL",
-  "observed_at": "2026-12-13T02:00:00+00:00",
-  "temp_c": 14.0,
-  "condition": "rain",
+  "observed_at": "2026-12-13T15:00:00+00:00",
+  "temp_c": 16.0,
+  "condition": "cloudy",
   "source": "NOAA/NWS Aviation Weather Center METAR"
 }
