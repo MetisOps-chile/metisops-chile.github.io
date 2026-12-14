@@ -316,14 +316,20 @@
     }
     function idxItem(k, label) {
       var m = idx[k];
-      if (!m || m.valor == null) return { label: label, na: true };
-      return { label: label, val: nf(m.valor, 2), unit: lang === 'en' ? 'points' : 'puntos', ch: m.var_pct != null ? { v: m.var_pct, u: '%' } : null, d: m.fecha, src: m.fuente };
+      if (!m) return { label: label, na: true };
+      var valid = [m].concat(m.historial || []).filter(function(p) {
+        return typeof p.valor === 'number' && Number.isFinite(p.valor) && p.valor > 0 && /^\d{4}-\d{2}-\d{2}$/.test(p.fecha || '') &&
+          p.fecha <= D.today() && p.fuente && /^https:\/\//.test(p.url || '');
+      }).sort(function(a,b){return b.fecha.localeCompare(a.fecha);});
+      if (!valid.length) return { label: label, na: true };
+      m = valid[0];
+      return { label: label, val: nf(m.valor, 2), unit: lang === 'en' ? 'points' : 'puntos', ch: Number.isFinite(m.var_pct) ? { v: m.var_pct, u: '%' } : null, d: m.fecha, src: m.fuente, url: m.url };
     }
     var items = [
       liveItem('dolar', 'USD/CLP', lang === 'en' ? 'CLP per US$' : 'pesos por US$'),
       liveItem('libra_cobre', pick(D.BY.libra_cobre.name)),
       comItem(0, 'brent', 'Brent'), comItem(1, 'wti', 'WTI'),
-      idxItem('ipsa', 'IPSA'), idxItem('sp500', 'S&P 500'),
+      idxItem('ipsa', 'MSCI IPSA'), idxItem('sp500', 'S&P 500'),
       comItem(2, 'oro', pick(D.BY.oro.name)), comItem(3, 'litio', lang === 'en' ? 'Lithium' : lang === 'pt' ? 'Lítio' : 'Litio'),
       liveItem('uf', 'UF', lang === 'en' ? 'CLP' : 'pesos')
     ];
@@ -331,7 +337,7 @@
       if (!it) return '<div class="mon na"><h3>—</h3></div>';
       if (it.na) return '<div class="mon na"><h3>' + esc(it.label) + '</h3><p class="v" style="margin:5px 0 0">' + tr('mon.na') + '</p></div>';
       return '<div class="mon"><h3>' + esc(it.label) + '</h3><p class="v" style="margin-bottom:0">' + it.val + '</p><p class="c" style="margin:1px 0 0">' + chgHTML(it.ch) + '</p>' +
-        '<p class="m" style="margin-bottom:0">' + esc(it.unit) + ' · ' + fshort(it.d) + (it.series ? ' · <a href="#analytics" data-series="' + it.id + '">' + tr('mon.series') + '</a>' : '') + '</p></div>';
+        '<p class="m" style="margin-bottom:0">' + esc(it.unit) + ' · ' + fshort(it.d) + (it.series ? ' · <a href="#analytics" data-series="' + it.id + '">' + tr('mon.series') + '</a>' : '') + (it.url ? ' · <a href="' + esc(it.url) + '" title="' + esc(it.src) + '" target="_blank" rel="noopener noreferrer">' + tr('f.src') + '</a>' : '') + '</p></div>';
     }).join('');
   }
 
