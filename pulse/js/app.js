@@ -30,7 +30,7 @@
       'com.eye': 'Commodities · divisas', 'com.h': 'Materias primas, fletes y divisas', 'com.t': 'Materias primas y fletes', 'fx.h': 'Divisas',
       'com.note': 'Variación respecto de la observación anterior registrada por MetisOps Pulse con la misma fuente. Sin dato comparable se muestra «—».',
       't.item': 'Indicador', 't.value': 'Valor (US$)', 't.date': 'Fecha', 't.cur': 'Moneda', 't.clp': 'Pesos chilenos', 't.chg': 'Var.',
-      'fx.note': 'Bitcoin: precio en US$ multiplicado por el dólar del día. Datos al {d}. Variación respecto del registro anterior de MetisOps Pulse.',
+      'fx.note': 'Fecha de cada observación junto a la moneda. Divisas sin fecha propia: {d}. Bitcoin: registro histórico BTC/CLP de CoinGecko cuando se indica.',
       'an.h': 'Series históricas', 'an.lead': 'Seleccione hasta cuatro indicadores y un período. Las series con unidades distintas se comparan en base 100; las tasas se miden en puntos porcentuales.',
       'an.ind': 'Indicadores', 'an.per': 'Período', 'an.view': 'Vista', 'an.ma': 'Media móvil', 'an.from': 'Desde', 'an.to': 'Hasta',
       'an.csv': 'Descargar datos (CSV)', 'an.png': 'Descargar gráfico (PNG)', 'an.since': 'desde nov. 2026',
@@ -79,7 +79,7 @@
       'com.eye': 'Commodities · currencies', 'com.h': 'Commodities, freight and currencies', 'com.t': 'Commodities and freight', 'fx.h': 'Currencies',
       'com.note': 'Change versus the previous observation recorded by MetisOps Pulse from the same source. “—” where no comparable figure exists.',
       't.item': 'Indicator', 't.value': 'Value (US$)', 't.date': 'Date', 't.cur': 'Currency', 't.clp': 'Chilean pesos', 't.chg': 'Chg.',
-      'fx.note': 'Bitcoin: US$ price times the day’s dollar rate. Data as of {d}. Change versus the previous MetisOps Pulse record.',
+      'fx.note': 'Observation date shown per currency. FX without its own date: {d}. Bitcoin: historical BTC/CLP from CoinGecko when indicated.',
       'an.h': 'Historical series', 'an.lead': 'Select up to four indicators and a period. Series in different units are compared on a base-100 scale; rates are measured in percentage points.',
       'an.ind': 'Indicators', 'an.per': 'Period', 'an.view': 'View', 'an.ma': 'Moving average', 'an.from': 'From', 'an.to': 'To',
       'an.csv': 'Download data (CSV)', 'an.png': 'Download chart (PNG)', 'an.since': 'since Nov 2026',
@@ -316,14 +316,20 @@
     }
     function idxItem(k, label) {
       var m = idx[k];
-      if (!m || m.valor == null) return { label: label, na: true };
-      return { label: label, val: nf(m.valor, 2), unit: lang === 'en' ? 'points' : 'puntos', ch: m.var_pct != null ? { v: m.var_pct, u: '%' } : null, d: m.fecha, src: m.fuente };
+      if (!m) return { label: label, na: true };
+      var valid = [m].concat(m.historial || []).filter(function(p) {
+        return typeof p.valor === 'number' && Number.isFinite(p.valor) && p.valor > 0 && /^\d{4}-\d{2}-\d{2}$/.test(p.fecha || '') &&
+          p.fecha <= D.today() && p.fuente && /^https:\/\//.test(p.url || '');
+      }).sort(function(a,b){return b.fecha.localeCompare(a.fecha);});
+      if (!valid.length) return { label: label, na: true };
+      m = valid[0];
+      return { label: label, val: nf(m.valor, 2), unit: lang === 'en' ? 'points' : 'puntos', ch: Number.isFinite(m.var_pct) ? { v: m.var_pct, u: '%' } : null, d: m.fecha, src: m.fuente, url: m.url };
     }
     var items = [
       liveItem('dolar', 'USD/CLP', lang === 'en' ? 'CLP per US$' : 'pesos por US$'),
       liveItem('libra_cobre', pick(D.BY.libra_cobre.name)),
       comItem(0, 'brent', 'Brent'), comItem(1, 'wti', 'WTI'),
-      idxItem('ipsa', 'IPSA'), idxItem('sp500', 'S&P 500'),
+      idxItem('ipsa', 'MSCI IPSA'), idxItem('sp500', 'S&P 500'),
       comItem(2, 'oro', pick(D.BY.oro.name)), comItem(3, 'litio', lang === 'en' ? 'Lithium' : lang === 'pt' ? 'Lítio' : 'Litio'),
       liveItem('uf', 'UF', lang === 'en' ? 'CLP' : 'pesos')
     ];
@@ -331,7 +337,7 @@
       if (!it) return '<div class="mon na"><h3>—</h3></div>';
       if (it.na) return '<div class="mon na"><h3>' + esc(it.label) + '</h3><p class="v" style="margin:5px 0 0">' + tr('mon.na') + '</p></div>';
       return '<div class="mon"><h3>' + esc(it.label) + '</h3><p class="v" style="margin-bottom:0">' + it.val + '</p><p class="c" style="margin:1px 0 0">' + chgHTML(it.ch) + '</p>' +
-        '<p class="m" style="margin-bottom:0">' + esc(it.unit) + ' · ' + fshort(it.d) + (it.series ? ' · <a href="#analytics" data-series="' + it.id + '">' + tr('mon.series') + '</a>' : '') + '</p></div>';
+        '<p class="m" style="margin-bottom:0">' + esc(it.unit) + ' · ' + fshort(it.d) + (it.series ? ' · <a href="#analytics" data-series="' + it.id + '">' + tr('mon.series') + '</a>' : '') + (it.url ? ' · <a href="' + esc(it.url) + '" title="' + esc(it.src) + '" target="_blank" rel="noopener noreferrer">' + tr('f.src') + '</a>' : '') + '</p></div>';
     }).join('');
   }
 
@@ -478,7 +484,264 @@
     }).join('');
     $('tb-fx').innerHTML = (data.fx || []).map(function (f) {
       var pr = histPair('fx_' + f.codigo.toLowerCase()), ch = pr && pr[1].v === f.clp && pr[0].v !== pr[1].v ? pct(pr[0], pr[1]) : null;
-      return '<tr><td>' + esc(pick(f.moneda)) + ' <small style="display:inline">' + esc(f.codigo) + '</small></td><td class="r">$' + nf(f.clp, f.clp >= 100000 ? 0 : 2) + '</td><td class="r">' + chgHTML(ch) + '</td></tr>';
+      return '<tr><td>' + esc(pick(f.moneda)) + ' <small style="display:inline">' + esc(f.codigo) + '</small><small>' + esc(fdate(f.fecha || data.actualizado)) + (f.fuente ? ' · ' + esc(f.fuente) : '') + '</small></td><td class="r"> + nf(f.clp, f.clp >= 100000 ? 0 : 2) + '</td><td class="r">' + chgHTML(ch) + '</td></tr>';
+    }).join('');
+    $('fx-note').textContent = tr('fx.note', { d: fdate(data.actualizado) });
+  }
+
+  // ---------------- Impacto en los negocios ----------------
+  function renderImpact() {
+    var box = $('impact'); if (!box) return;
+    box.innerHTML = IMPACT.map(function (it) {
+      var x = it[lang] || it.es, now = '';
+      if (it.ind) { var c = D.BY[it.ind], l = lastOf(it.ind); if (l) now = esc(pick(c.name)) + ': ' + fmtVal(c, l.v) + ' · ' + fdate(l.d, c.freq === 'monthly'); }
+      else if (it.com != null && data && data.commodities && data.commodities[0]) { var b = data.commodities[0], w = data.commodities[1]; now = 'Brent US$ ' + nf(b.valor, 2) + (w ? ' · WTI US$ ' + nf(w.valor, 2) : '') + ' · ' + fdate(b.fecha); }
+      return '<article class="imp" id="imp-' + it.k + '"><p class="tag" style="margin:0 0 6px">' + esc(x.tag) + '</p><h3>' + esc(x.t) + '</h3><dl>' +
+        (now ? '<dt>' + tr('imp.now') + '</dt><dd class="num">' + now + '</dd>' : '') +
+        '<dt>' + tr('imp.mech') + '</dt><dd>' + esc(x.m) + '</dd><dt>' + tr('imp.check') + '</dt><dd><ul>' + x.c.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ul></dd></dl></article>';
+    }).join('');
+  }
+
+  // ---------------- Reportes ----------------
+  // Módulo Economic Reports (bajo el banner) y biblioteca histórica. Se arma desde reportes/index.json,
+  // así que cada edición nueva aparece sola, siempre la más reciente por publicación.
+  function editionLabel(r) {
+    if (!r) return '';
+    if (r.tipo === 'daily') { var d = r.fecha || r.corte, t = new Date(d + 'T12:00:00Z'); return tr('long', { w: tr('days')[t.getUTCDay()], d: t.getUTCDate(), m: tr('mlong')[t.getUTCMonth()], y: t.getUTCFullYear() }).replace(/^./, function (c) { return c.toUpperCase(); }); }
+    if (r.tipo === 'weekly') { var wk = /-(\d+)$/.exec(r.codigo); return tr('er.week', { n: wk ? +wk[1] : '', a: fshort(r.desde), b: fshort(r.hasta), y: (r.hasta || r.corte).slice(0, 4) }); }
+    if (r.tipo === 'monthly' && r.mes) { var m = tr('mlong')[+r.mes.slice(5, 7) - 1]; return m.charAt(0).toUpperCase() + m.slice(1) + ' ' + r.mes.slice(0, 4); }
+    return fdate(r.corte);
+  }
+  // Archivo de la edición en el idioma elegido arriba (con respaldo en español).
+  function rfile(e, key) { var x = e && e.idiomas && e.idiomas[lang]; return x && x[key] ? x[key] : e[key]; }
+  function reportDownloadMark() {
+    return '<svg class="mo-pdf-icon" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3.5h11l6 6V27a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 27V5A1.5 1.5 0 0 1 8 3.5Z"/><path d="M19 3.5v6h6M15.5 12v10m-4-4 4 4 4-4M10 25h11"/></svg>';
+  }
+  function renderReports() {
+    var list = (reports && reports.ediciones) || [], latest = {}, protos = (reports && reports.prototipos) || {};
+    list.forEach(function (r) { if (!latest[r.tipo] || r.corte > latest[r.tipo].corte || (r.corte === latest[r.tipo].corte && r.codigo > latest[r.tipo].codigo)) latest[r.tipo] = r; });
+    var grid = $('er-grid');
+    if (grid) grid.innerHTML = [['daily', 'Daily'], ['weekly', 'Weekly'], ['monthly', 'Monthly']].map(function (k) {
+      var r = latest[k[0]], p = !r && protos[k[0]], e = r || p || null;
+      var st = r ? '<span class="er-st pub">' + tr('er.pub') + '</span>' : p ? '<span class="er-st proto">' + tr('er.proto') + '</span>' : '<span class="er-st soon">' + tr('rep.soon') + '</span>';
+      var href = e ? 'reportes/' + esc(rfile(e, 'archivo')) : '';
+      var cover = e && e.portada ? '<a class="er-cover" href="' + href + '" target="_blank" rel="noopener" aria-label="' + tr('er.prev') + ' Pulse ' + k[1] + '"><img src="reportes/' + esc(rfile(e, 'portada')) + '" alt="" loading="lazy" width="124" height="175"></a>'
+        : '<div class="er-cover empty"><span>Pulse<br><i>' + k[1] + '</i></span></div>';
+      return '<article class="er-item er-' + k[0] + '">' + cover + '<div class="er-txt">' + st +
+        '<h3>Pulse <i>' + k[1] + '</i></h3><p class="er-claim">' + tr('rep.c.' + k[0]) + '</p>' +
+        (e ? '<p class="er-date">' + esc(editionLabel(e)) + ' · ' + esc(e.codigo) + '</p>' : '') +
+        '<p class="er-desc">' + tr('rep.' + k[0]) + '</p>' +
+        (e ? '<div class="er-act"><a class="mo-report-download" href="' + href + '" download>' + reportDownloadMark() + '<span><b>' + (r ? tr('rep.dl') : tr('er.dlproto')) + '</b><small>PDF · PULSE ' + k[1].toUpperCase() + '</small></span></a><a class="er-prev" href="' + href + '" target="_blank" rel="noopener">' + tr('er.prev') + ' ↗</a></div>' : '') +
+        '</div></article>';
+    }).join('');
+    var rows = list.slice().sort(function (a, b) { return a.corte < b.corte ? 1 : a.corte > b.corte ? -1 : (a.codigo < b.codigo ? 1 : -1); });
+    Object.keys(protos).forEach(function (k) { rows.push(Object.assign({ proto: true }, protos[k])); });
+    $('library').innerHTML = rows.length ? rows.map(function (r) {
+      return '<tr><td>' + esc(r.codigo) + (r.proto ? ' <small style="display:inline;color:var(--terra)">' + tr('er.proto') + '</small>' : '') + '</td><td>Pulse ' + esc(r.tipo.charAt(0).toUpperCase() + r.tipo.slice(1)) + '<small>' + esc(editionLabel(r)) + '</small></td><td>' + fdate(r.corte) + '</td><td class="r"><a href="reportes/' + esc(rfile(r, 'archivo')) + '" target="_blank" rel="noopener">' + tr('er.prev') + '</a> · <a href="reportes/' + esc(rfile(r, 'archivo')) + '" class="mo-library-download" download>' + reportDownloadMark() + ' PDF</a></td></tr>';
+    }).join('') : '<tr><td colspan="4">' + tr('rep.none') + '</td></tr>';
+    $('reports').innerHTML = '<article class="rep-c"><span class="st">' + tr('rep.soon') + '</span><h3><span>Pulse</span>Insights</h3><p class="claim">' + tr('rep.c.insights') + '</p><p>' + tr('rep.insights') + '</p></article>';
+    var d = latest.daily;
+    $('rep-mini').innerHTML = '<h3>Pulse Daily</h3><p>' + tr('rep.c.daily') + (d ? ' ' + esc(editionLabel(d)) + '.' : '') + '</p>' +
+      (d ? '<a class="btn" href="reportes/' + esc(rfile(d, 'archivo')) + '" download>' + reportDownloadMark() + '<span>' + tr('rep.dl') + ' · PDF</span></a>' : '<a class="btn" href="#biblioteca">' + tr('u.rep') + ' →</a>');
+    ['sec-dl', 'u-dl'].forEach(function (id) { var a = $(id); if (a && d) { a.setAttribute('href', 'reportes/' + rfile(d, 'archivo')); a.setAttribute('download', ''); } });
+  }
+
+  // ---------------- Prensa del mundo ----------------
+  function renderWorld() {
+    var box = $('world'); if (!box) return;
+    var list = (data && data.prensa_mundial) || [];
+    if (!list.length) { $('mundo').hidden = true; return; }
+    $('mundo').hidden = false;
+    $('w-date').textContent = tr('w.upd', { d: fdate(data.actualizado) });
+    var side = $('side-world');
+    if (side) side.innerHTML = list.filter(function (n) { return !n.pendiente; }).slice(0, 6).map(function (n) { return '<div class="an-item"><p style="margin:0 0 3px" class="wn-c"><b>' + esc(pick(n.pais)) + '</b><span>' + esc(n.medio.split(' (')[0]) + '</span></p><a href="' + esc(/^https:\/\//.test(n.url) ? n.url : '#') + '" target="_blank" rel="noopener noreferrer">' + esc(pick(n.titular)) + '</a></div>'; }).join('');
+    box.innerHTML = list.filter(function (n) { return !n.pendiente; }).map(function (n) {
+      var u = /^https:\/\//.test(n.url) ? n.url : '#';
+      return '<article class="wn"><p class="wn-c"><b>' + esc(pick(n.pais)) + '</b><span>' + esc(n.medio) + (n.estatal ? ' · ' + tr('w.state') : '') + '</span></p>' +
+        '<h3><a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + esc(pick(n.titular)) + '</a></h3><p>' + esc(pick(n.resumen)) + '</p><p class="wn-d">' + fshort(n.fecha) + '</p></article>';
+    }).join('');
+  }
+
+
+  // ---------------- Pulse Analytics ----------------
+  var PERIODS = [['1w', 7], ['1m', 1], ['3m', 3], ['6m', 6], ['1y', 12], ['5y', 60], ['cu', 0]];
+  var A = { sel: ['dolar', 'libra_cobre'], per: '1y', mode: 'auto', ma: false, from: null, to: null, data: {}, req: 0, charts: [], missing: [] };
+  var ALL = D.CATALOG.concat(D.HIST);
+
+  function anRange() {
+    var to = D.today(), from;
+    if (A.per === 'cu') { from = A.from || D.addMonths(to, -12); to = A.to || to; if (from > to) { var t = from; from = to; to = t; } }
+    else if (A.per === '1w') from = D.addDays(to, -7);
+    else from = D.addMonths(to, -PERIODS.filter(function (p) { return p[0] === A.per; })[0][1]);
+    return [from, to];
+  }
+  function kinds() { var k = {}; A.sel.forEach(function (id) { k[D.BY[id].kind] = 1; }); return Object.keys(k); }
+  function units() { var u = {}; A.sel.forEach(function (id) { u[D.BY[id].unit + '|' + pick(D.BY[id].u)] = 1; }); return Object.keys(u); }
+  function effMode() {
+    var ks = kinds(), same = units().length === 1;
+    if (ks.length > 1) return 'multi';
+    if (A.mode === 'value' && same) return 'value';
+    if (A.mode === 'b100' && ks[0] === 'level') return 'b100';
+    if (A.mode === 'cum') return 'cum';
+    return same ? 'value' : (ks[0] === 'level' ? 'b100' : 'value');
+  }
+  function buildControls() {
+    $('an-ind').innerHTML = ALL.map(function (c) {
+      var i = A.sel.indexOf(c.id), on = i >= 0;
+      return '<button type="button" class="chip" data-id="' + c.id + '" aria-pressed="' + on + '"' + (!on && A.sel.length >= 4 ? ' disabled' : '') + '><i style="background:' + (on ? COLORS[i] : '') + '"></i>' + esc(pick(c.name)) + (c.hist ? '<small>' + tr('an.since') + '</small>' : '') + '</button>';
+    }).join('');
+    $('an-per').innerHTML = PERIODS.map(function (p) { return '<button type="button" data-p="' + p[0] + '" aria-pressed="' + (A.per === p[0]) + '">' + tr('p.' + p[0]) + '</button>'; }).join('');
+    $('an-custom').hidden = A.per !== 'cu';
+    var em = effMode(), ks = kinds(), multi = em === 'multi';
+    $('an-mode').innerHTML = [['value', 'm.value', multi || units().length > 1], ['b100', 'm.b100', multi || ks[0] !== 'level'], ['cum', 'm.cum', multi]].map(function (m) {
+      return '<button type="button" data-m="' + m[0] + '" aria-pressed="' + (em === m[0]) + '"' + (m[2] ? ' disabled' : '') + '>' + tr(m[1]) + '</button>';
+    }).join('');
+    $('an-ma').checked = A.ma;
+  }
+  function selectSeries(id) { A.sel = [id]; A.mode = 'auto'; if (D.BY[id].hist) A.per = '3m'; runAnalytics(); }
+  function wireControls() {
+    $('an-ind').addEventListener('click', function (e) {
+      var b = e.target.closest('.chip'); if (!b || b.disabled) return;
+      var id = b.dataset.id, i = A.sel.indexOf(id);
+      if (i >= 0) { if (A.sel.length > 1) A.sel.splice(i, 1); } else if (A.sel.length < 4) A.sel.push(id);
+      A.mode = 'auto'; runAnalytics();
+    });
+    $('an-per').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; A.per = b.dataset.p; if (A.per === 'cu' && !A.from) { var r = anRange(); A.from = r[0]; A.to = r[1]; $('an-from').value = A.from; $('an-to').value = A.to; } runAnalytics(); });
+    $('an-mode').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b || b.disabled) return; A.mode = b.dataset.m; runAnalytics(); });
+    $('an-ma').addEventListener('change', function () { A.ma = this.checked; runAnalytics(); });
+    ['an-from', 'an-to'].forEach(function (id) { $(id).addEventListener('change', function () { A.from = $('an-from').value || null; A.to = $('an-to').value || null; runAnalytics(); }); });
+    $('an-csv').addEventListener('click', exportCSV);
+    $('an-png').addEventListener('click', exportPNG);
+    document.addEventListener('click', function (e) { var a = e.target.closest('[data-series]'); if (a) selectSeries(a.getAttribute('data-series')); });
+    var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { drawAnalytics(); renderFeatured(); }, 200); });
+  }
+  function runAnalytics() {
+    buildControls();
+    var r = anRange(), y0 = Math.max(+r[0].slice(0, 4), new Date().getFullYear() - 25), req = ++A.req;
+    $('an-note').className = 'an-note'; $('an-note').textContent = tr('an.loading');
+    Promise.all(A.sel.map(function (id) { return D.range(id, y0).catch(function () { return { id: id, s: [], missing: ['*'] }; }); })).then(function (rs) {
+      if (req !== A.req) return;
+      A.data = {}; A.missing = [];
+      A.own = [];
+      rs.forEach(function (x) { A.data[x.id] = x.s; if (x.own) A.own.push(pick(D.BY[x.id].name)); else if (x.missing && x.missing.length) A.missing.push(pick(D.BY[x.id].name)); });
+      drawAnalytics();
+    });
+  }
+  function maWindow(id) { var f = D.BY[id].freq; return f === 'daily' ? 20 : f === 'weekly' ? 4 : 3; }
+  function view() {
+    var r = anRange(), em = effMode();
+    return { r: r, em: em, list: A.sel.map(function (id, i) {
+      var c = D.BY[id], full = A.data[id] || [], s = D.clip(full, r[0], r[1]);
+      var tf = em === 'b100' ? D.base100 : em === 'cum' ? function (x) { return D.cumulative(c.kind, x); } : function (x) { return x; };
+      var e = { id: id, c: c, color: COLORS[i], raw: s, s: tf(s) };
+      if (A.ma) {
+        var w = maWindow(id), idx = full.findIndex(function (p) { return p.d >= r[0]; }), pre = idx > 0 ? full.slice(Math.max(0, idx - w + 1), idx) : [];
+        var m = D.sma(pre.concat(s), w).filter(function (p) { return p.d >= r[0]; });
+        if (em === 'b100' && s.length) m = m.map(function (p) { return { d: p.d, v: p.v / s[0].v * 100 }; });
+        if (em === 'cum' && s.length) m = m.map(function (p) { return { d: p.d, v: c.kind === 'rate' ? p.v - s[0].v : (p.v / s[0].v - 1) * 100 }; });
+        e.ma = m; e.maw = w;
+      }
+      return e;
+    }) };
+  }
+  function fmtFor(em, list) {
+    if (em === 'b100') return function (v) { return nf(v, Math.abs(v) >= 1000 ? 0 : 1); };
+    if (em === 'cum') { var pp = list[0] && list[0].c.kind === 'rate'; return function (v, axis) { return (v > 0 && !axis ? '+' : '') + nf(v, axis ? (Math.abs(v) < 10 ? 1 : 0) : 2) + (pp ? ' pp' : '%'); }; }
+    var c = list[0].c; return function (v, axis) { return axis ? (c.unit === '%' ? nf(v, Math.abs(v) < 10 ? 1 : 0) + '%' : nf(v, Math.abs(v) >= 10 ? 0 : 2)) : fmtVal(c, v); };
+  }
+  function drawAnalytics() {
+    if (!A.data || !Object.keys(A.data).length) return;
+    var V = view(), em = V.em, list = V.list, host = $('an-charts'), notes = [];
+    var n = list.reduce(function (a, x) { return a + x.raw.length; }, 0);
+    $('an-title').textContent = list.map(function (x) { return pick(x.c.name); }).join(' · ');
+    $('an-sub').textContent = tr('an.sub', { a: fdate(V.r[0]), b: fdate(V.r[1]), n: nf(n, 0) }) + (list.length === 1 && em === 'value' ? ' · ' + pick(list[0].c.u) : '');
+    host.innerHTML = ''; A.charts = [];
+    var base = { lang: lang, date: function (d) { return fdate(d); }, empty: tr('an.err') };
+    function series(x) { var a = [{ label: pick(x.c.name), color: x.color, s: x.s, width: x.color === COLORS[0] ? 2 : 1.6 }]; if (x.ma && x.ma.length) a.push({ label: 'MM' + x.maw, color: x.color, s: x.ma, dash: '5 4', width: 1.2, opacity: .8, noTip: true }); return a; }
+    if (em === 'multi') {
+      list.forEach(function (x) {
+        var box = document.createElement('div'); box.className = 'chart'; box.innerHTML = '<p class="ttl">' + esc(pick(x.c.name)) + ' · ' + esc(pick(x.c.u)) + '</p>'; host.appendChild(box);
+        var inner = document.createElement('div'); inner.style.position = 'relative'; box.appendChild(inner);
+        A.charts.push(C.lineChart(inner, Object.assign({}, base, { series: series(x), fmt: fmtFor('value', [x]), height: 200, zero: x.c.kind === 'rate' })));
+      });
+      notes.push(tr('an.n.mix'));
+    } else {
+      var box = document.createElement('div'); box.className = 'chart'; host.appendChild(box);
+      var ss = []; list.forEach(function (x) { ss = ss.concat(series(x)); });
+      A.charts.push(C.lineChart(box, Object.assign({}, base, { series: ss, fmt: fmtFor(em, list), ref: em === 'b100' ? 100 : em === 'cum' ? 0 : null, zero: em === 'cum' || list[0].c.kind === 'rate' })));
+      if (em === 'b100') notes.push(tr('an.n.b100'));
+      if (em === 'cum') notes.push(tr('an.n.cum'));
+    }
+    if (A.ma) notes.push(list.map(function (x) { return tr('an.n.ma', { n: x.maw }); }).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(' '));
+    if (list.some(function (x) { return x.c.hist; })) notes.push(tr('an.n.hist'));
+    if (A.sel.length >= 4) notes.push(tr('an.n.max'));
+    if (A.missing.length) notes.push(tr('an.missing', { y: A.missing.join(', ') }));
+    if (A.own && A.own.length) notes.push(tr('an.own', { y: A.own.join(', ') }));
+    if (!n) notes.unshift(tr('an.err'));
+    var note = $('an-note'); note.textContent = notes.join(' '); note.className = 'an-note' + (!n || A.missing.length ? ' warn' : '');
+    $('an-legend').innerHTML = em === 'multi' ? '' : list.map(function (x) { return '<span><i style="background:' + x.color + '"></i>' + esc(pick(x.c.name)) + '</span>' + (x.ma ? '<span class="ma"><i style="border-color:' + x.color + '"></i>MM' + x.maw + '</span>' : ''); }).join('');
+    $('an-png').disabled = em === 'multi' || !n; $('an-png').title = em === 'multi' ? tr('an.n.pngmix') : '';
+    $('an-csv').disabled = !n;
+    $('an-stats').innerHTML = list.map(function (x) {
+      var st = D.stats(x.id, x.raw), c = x.c, mo = c.freq === 'monthly';
+      if (!st) return '<tr><td>' + esc(pick(c.name)) + '</td><td class="r" colspan="6">—</td></tr>';
+      return '<tr><td><i style="display:inline-block;width:12px;height:2px;background:' + x.color + ';vertical-align:middle;margin-right:8px"></i>' + esc(pick(c.name)) + '</td>' +
+        '<td class="r">' + fmtVal(c, st.first.v) + '<small>' + fdate(st.first.d, mo) + '</small></td><td class="r">' + fmtVal(c, st.last.v) + '<small>' + fdate(st.last.d, mo) + '</small></td>' +
+        '<td class="r">' + chgHTML(st.chg) + '</td><td class="r">' + fmtVal(c, st.max.v) + '<small>' + fdate(st.max.d, mo) + '</small></td><td class="r">' + fmtVal(c, st.min.v) + '<small>' + fdate(st.min.d, mo) + '</small></td>' +
+        '<td class="r">' + (st.vol != null && !c.hist ? nf(st.vol, 1) + '%' : '—') + '</td></tr>';
+    }).join('');
+  }
+  function srcList(list) { return list.map(function (x) { return x.c.hist ? x.c.src + ' (registro MetisOps Pulse)' : x.c.src + ', vía mindicador.cl'; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).join('; '); }
+  function exportCSV() {
+    var V = view(), dates = {}, cols = V.list;
+    cols.forEach(function (x) { x.raw.forEach(function (p) { dates[p.d] = 1; }); });
+    var ds = Object.keys(dates).sort(), maps = cols.map(function (x) { var m = {}; x.raw.forEach(function (p) { m[p.d] = p.v; }); return m; });
+    var lines = [['fecha'].concat(cols.map(function (x) { return x.id + ' (' + pick(x.c.u) + ')'; })).join(';')].concat(ds.map(function (d) { return [d].concat(maps.map(function (m) { return m[d] != null ? String(m[d]).replace('.', ',') : ''; })).join(';'); }));
+    lines.push('', '# Fuente: ' + srcList(cols), '# Elaboración: MetisOps Pulse · www.metisops.cl · descargado ' + D.today());
+    download('metisops-pulse_' + A.sel.join('-') + '_' + V.r[0] + '_' + V.r[1] + '.csv', new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' }));
+  }
+  function exportPNG() {
+    var ch = A.charts[0]; if (!ch) return;
+    var V = view(), mode = { b100: ' · ' + tr('m.b100'), cum: ' · ' + tr('m.cum') }[V.em] || '';
+    C.exportPNG(ch, { title: $('an-title').textContent + mode, subtitle: $('an-sub').textContent, legend: V.list.map(function (x) { return { label: pick(x.c.name), color: x.color }; }), source: tr('png.src', { s: srcList(V.list) }), logo: '../logo-mark-96.png' },
+      function (b) { download('metisops-pulse_' + A.sel.join('-') + '_' + V.r[0] + '_' + V.r[1] + '.png', b); });
+  }
+
+  // ---------------- Globo ----------------
+  function initGlobe() {
+    var cv = $('globe'), btn = $('globe-btn'); if (!cv || !window.PulseGlobe) return;
+    var small = Math.min(screen.width, screen.height) < 700;
+    var g = new window.PulseGlobe(cv, {
+      src: 'data/tierra-' + (small ? '2048' : '4096') + '.png', bg: '#F5EFE4',
+      onstate: function (paused, still) {
+        if (still) { btn.style.display = 'none'; return; }
+        btn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+        var sp = btn.querySelector('span'); sp.setAttribute('data-i18n', paused ? 'hero.play' : 'hero.pause'); sp.textContent = tr(paused ? 'hero.play' : 'hero.pause');
+        btn.querySelector('svg').innerHTML = paused ? '<path d="M2 1 L9 5 L2 9 Z" fill="currentColor"/>' : '<rect x="1" y="1" width="3" height="8" fill="currentColor"/><rect x="6" y="1" width="3" height="8" fill="currentColor"/>';
+      }
+    });
+    btn.addEventListener('click', function () { g.toggle(); });
+  }
+
+  function renderAll() {
+    renderEdition(); renderSections(); renderMonitor(); renderFront(); renderSideKpis(); renderFeatured(); renderOverlay();
+    renderKpis(); renderTables(); renderImpact(); renderReports(); renderWorld();
+    if (A.data && Object.keys(A.data).length) { buildControls(); drawAnalytics(); }
+  }
+
+  // ---------------- Inicio ----------------
+  initLang(); initSecnav(); initGlobe(); wireControls();
+  setLang(lang, false);
+  var q = '?d=' + D.today();
+  D.fetchJSON('../data.json' + q, 8000).then(function (j) { data = j; }).catch(function () {}).then(function () {
+    return D.histAll().then(function (h) { hjson = h || {}; });
+  }).then(function () { renderAll(); });
+  D.fetchJSON('data/mercados.json' + q, 8000).then(function (j) { mercados = j; renderMonitor(); }).catch(function () {});
+  D.fetchJSON('reportes/index.json' + q, 8000).then(function (j) { reports = j; renderReports(); }).catch(function () { renderReports(); });
+  loadKpis();
+  runAnalytics();
+})();
+ + nf(f.clp, f.clp >= 100000 ? 0 : 2) + '</td><td class="r">' + chgHTML(ch) + '</td></tr>';
     }).join('');
     $('fx-note').textContent = tr('fx.note', { d: fdate(data.actualizado) });
   }

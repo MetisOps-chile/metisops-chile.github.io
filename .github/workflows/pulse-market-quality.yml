@@ -1,0 +1,44 @@
+name: Pulse market quality
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+  pull_request:
+    paths:
+      - 'data.json'
+      - 'pulse/data/mercados.json'
+      - 'pulse/tools/check_markets.py'
+      - 'pulse/tools/collect_macro_candidates.py'
+      - '.github/workflows/pulse-market-quality.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check market freshness and integrity
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 -m py_compile pulse/tools/check_markets.py
+          python3 pulse/tools/check_markets.py | tee "$RUNNER_TEMP/pulse-audit.txt"
+      - name: Audit summary
+        if: always()
+        run: |
+          echo '## Pulse market quality' >> "$GITHUB_STEP_SUMMARY"
+          if [ -f "$RUNNER_TEMP/pulse-audit.txt" ]; then cat "$RUNNER_TEMP/pulse-audit.txt" >> "$GITHUB_STEP_SUMMARY"; fi
+  macro-candidates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect and compare four macro indicators
+        run: |
+          python3 -m py_compile pulse/tools/collect_macro_candidates.py
+          python3 pulse/tools/collect_macro_candidates.py > macro-candidates.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pulse-macro-candidates
+          path: macro-candidates.json
+          if-no-files-found: warn
