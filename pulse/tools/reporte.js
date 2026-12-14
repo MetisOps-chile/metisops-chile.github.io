@@ -14,7 +14,8 @@
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '..', '..');
 const rd = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
-const code = process.argv[2], only = process.argv[3];
+const code = process.argv[2], args = process.argv.slice(3), only = args.find(a => !a.startsWith('--'));
+const correctIndices = args.includes('--correct-indices');
 if (!code) { console.error('Indique el código, por ejemplo PD-20261207'); process.exit(1); }
 const LANGS = only ? [only] : ['es', 'en', 'pt'];
 const data = rd('data.json'), H = rd('pulse/data/historial.json').series, M = rd('pulse/data/mercados.json');
@@ -59,6 +60,32 @@ function newsFromHistory(from, to, max) {
   return [...seen.values()].sort((a, b) => (a.fecha < b.fecha ? 1 : -1)).slice(0, max);
 }
 
+// Daily editions use completed sessions strictly before the local cutoff date.
+function indexAt(id, cutoff) {
+  const m = M.indices.find(i => i.id === id);
+  const candidates = m ? [...(m.historial || []), m] : [];
+  const valid = candidates.filter(p => typeof p.valor === 'number' && Number.isFinite(p.valor) && p.valor > 0 &&
+    /^\d{4}-\d{2}-\d{2}$/.test(p.fecha || '') && p.fecha < cutoff.slice(0, 10) && p.fuente && /^https:\/\//.test(p.url || '') &&
+    typeof p.var_pct === 'number' && Number.isFinite(p.var_pct));
+  valid.sort((a,b) => b.fecha.localeCompare(a.fecha));
+  if (!valid.length) throw new Error('Sin cierre verificable de ' + id + ' al corte ' + cutoff);
+  return valid[0];
+}
+function indexRow(id, cutoff, L) {
+  const p = indexAt(id, cutoff), g = G[L];
+  return { nombre: id === 'ipsa' ? 'MSCI IPSA' : 'S&P 500', unidad: g.pts, valor: p.valor,
+    valor_txt: new Intl.NumberFormat(g.loc, {minimumFractionDigits:2,maximumFractionDigits:2}).format(p.valor),
+    var: p.var_pct, fecha: p.fecha, fuente: p.fuente, url: p.url };
+}
+function validateMonitor(R) {
+  for (const m of R.monitor || []) {
+    if (typeof m.valor !== 'number' || !Number.isFinite(m.valor) || m.valor <= 0 || !m.fecha || !m.fuente ||
+        (m.var != null && !Number.isFinite(m.var))) throw new Error('Monitor inválido: ' + m.nombre);
+    // Observed FX and UF can be officially published before their effective dates.
+    if (!['USD/CLP','Unidad de Fomento','Unidad de Fomento (UF)'].includes(m.nombre) &&
+        m.fecha > R.corte.slice(0,10)) throw new Error('Dato posterior al corte: ' + m.nombre);
+  }
+}
 function build(L) {
   const g = G[L], X = rd(textFile(L));
   const nf = (n, d) => new Intl.NumberFormat(g.loc, { minimumFractionDigits: d, maximumFractionDigits: d }).format(n);
@@ -82,14 +109,11 @@ function build(L) {
   const R = { codigo: code, lang: L, tipo: X.tipo, fecha: X.fecha, corte: X.corte, textos: X, series: {}, series_def: {} };
   if (X.tipo === 'daily') {
     const F = data.fallback, dol = X.dolar_observado || F.dolar;
-    const sp = M.indices.find(i => i.id === 'sp500'), ip = M.indices.find(i => i.id === 'ipsa');
     R.monitor = [
       liveRow('dolar', 'USD/CLP', g.usdo, 2, '$', X.dolar_observado),
       liveRow('libra_cobre', g.cu, g.lb, 2, 'US$ '),
       comRow('brent', g.brent, g.bbl, 2), comRow('wti', g.wti, g.bbl, 2),
-      ip && ip.valor != null ? { nombre: 'S&P IPSA', unidad: g.pts, valor: ip.valor, valor_txt: nf(ip.valor, 2), var: ip.var_pct, fecha: ip.fecha, fuente: ip.fuente }
-        : { nombre: 'S&P IPSA', unidad: g.pts, valor: null, fuente: g.pend, fecha: null },
-      { nombre: 'S&P 500', unidad: g.pts, valor: sp.valor, valor_txt: nf(sp.valor, 2), var: sp.var_pct, fecha: sp.fecha, fuente: sp.fuente },
+      indexRow('ipsa', X.corte, L), indexRow('sp500', X.corte, L),
       comRow('oro', g.gold, g.oz, 2), comRow('litio', g.li, g.tg, 0),
       comRow('wci', g.wci, g.feu, 0),
       liveRow('uf', g.uf, g.pesos, 2, '$')
@@ -156,6 +180,7 @@ function build(L) {
       { l: g.unemp, v: nf(F.tasa_desempleo.valor, 1) + '%', n: g.q3 }
     ];
   }
+  if (X.tipo === 'daily') validateMonitor(R);
   return { R, X, g };
 }
 
@@ -165,10 +190,26 @@ function build(L) {
   const out = {};
   let X0 = null;
   for (const L of LANGS) {
-    const { R, X, g } = build(L); if (!X0 || L === 'es') X0 = X;
+    // Historical corrections must not recompute unrelated data from today's data.json.
+    let R, X, g;
+    if (correctIndices) {
+      X = rd(textFile(L)); g = G[L];
+      if (X.tipo !== 'daily') throw new Error('--correct-indices solo admite Daily');
+      const base = code + (L === 'es' ? '' : '-' + L);
+      R = rd('pulse/reportes/' + X.fecha.slice(0,4) + '/' + base + '.json');
+      if (R.codigo !== code || R.corte !== X.corte || !Array.isArray(R.monitor)) throw new Error('Instantánea histórica no coincide');
+      R.monitor = R.monitor.map(m => /^(S&P IPSA|MSCI IPSA)$/.test(m.nombre) ? indexRow('ipsa', R.corte, L) : m.nombre === 'S&P 500' ? indexRow('sp500', R.corte, L) : m);
+      const sp = R.monitor.find(m => m.nombre === 'S&P 500');
+      if (!R.monitor.some(m => m.nombre === 'MSCI IPSA') || !sp) throw new Error('Faltan índices en la instantánea');
+      const fdate = d => L === 'en' ? g.mon[+d.slice(5,7)-1] + ' ' + (+d.slice(8,10)) : (+d.slice(8,10)) + ' ' + g.mon[+d.slice(5,7)-1];
+      R.cifras = (R.cifras || []).map(m => m.l === 'S&P 500' ? {...m, v:sp.valor_txt,c:sp.var,n:sp.unidad+' · '+fdate(sp.fecha)} : m);
+      R.correccion = {fecha:'2026-12-14',motivo:'Corrección de índices bursátiles con cierre al corte original'};
+      validateMonitor(R);
+    } else ({R,X,g} = build(L));
+    if (!X0 || L === 'es') X0 = X;
     const year = X.fecha.slice(0, 4), dir = path.join(ROOT, 'pulse', 'reportes', year), base = code + (L === 'es' ? '' : '-' + L);
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, base + '.json'), JSON.stringify(R, null, 1));
+    // Do not replace the historical snapshot until layout validation succeeds.
     // La diagramación se mide con el mismo ancho útil de la hoja A4 (210 − 2 × 16 mm = 178 mm ≈ 673 px).
     const p = await b.newPage({ viewport: { width: 673, height: 1000 } });
     await p.emulateMedia({ media: 'print' });
@@ -184,6 +225,7 @@ function build(L) {
     await p.pdf({ path: path.join(dir, base + '.pdf'), format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true,
       headerTemplate: '<span></span>',
       footerTemplate: '<div style="width:100%;margin:0 16mm;display:flex;justify-content:space-between;font:7px Arial,sans-serif;color:#6E6C66;border-top:0.5px solid #BCB5A9;padding-top:4px"><span>MetisOps ' + name + ' · ' + code + '</span><span>www.metisops.cl</span><span>' + pg + '</span></div>' });
+    fs.writeFileSync(path.join(dir, base + '.json'), JSON.stringify(R, null, 1));
     await p.close();
     // Miniatura de la portada real (primera página) para el módulo Economic Reports.
     execFileSync('pdftoppm', ['-png', '-r', '60', '-f', '1', '-l', '1', '-singlefile', path.join(dir, base + '.pdf'), path.join(dir, base)]);
