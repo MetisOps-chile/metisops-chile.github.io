@@ -69,7 +69,11 @@ function indexAt(id, cutoff) {
     typeof p.var_pct === 'number' && Number.isFinite(p.var_pct));
   valid.sort((a,b) => b.fecha.localeCompare(a.fecha));
   if (!valid.length) throw new Error('Sin cierre verificable de ' + id + ' al corte ' + cutoff);
-  return valid[0];
+  const selected = valid[0];
+  // Conservative freshness guard; long exchange holidays require reviewed data.
+  const age = (Date.parse(cutoff.slice(0,10)) - Date.parse(selected.fecha)) / 86400000;
+  if (!Number.isFinite(age) || age > 4) throw new Error('Cierre desactualizado de ' + id + ': ' + selected.fecha + ' al corte ' + cutoff);
+  return selected;
 }
 function indexRow(id, cutoff, L) {
   const p = indexAt(id, cutoff), g = G[L];
