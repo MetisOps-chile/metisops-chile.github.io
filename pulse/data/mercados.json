@@ -1,19 +1,95 @@
 {
-  "nota": "Índices bursátiles para el monitor de mercados. Valores de cierre verificados en la fuente indicada; null cuando aún no hay fuente pública verificable.",
-  "actualizado": "2026-12-08",
+  "nota": "Cierres de mercado verificados, no cotizaciones en tiempo real. Historial por índice y fecha; no sustituir por una variante de índice distinta. Último cierre válido como respaldo.",
+  "actualizado": "2026-12-14",
   "indices": [
     {
       "id": "ipsa",
       "nombre": {
-        "es": "S&P IPSA",
-        "en": "S&P IPSA",
-        "pt": "S&P IPSA"
+        "es": "MSCI IPSA",
+        "en": "MSCI IPSA",
+        "pt": "MSCI IPSA"
       },
-      "valor": null,
-      "var_pct": null,
-      "fecha": null,
-      "fuente": null,
-      "url": null
+      "valor": 10700.92,
+      "var_pct": 0.18,
+      "fecha": "2026-12-11",
+      "fuente": "Investing.com · MSCI IPSA Gross CLP",
+      "url": "https://es.investing.com/indices/ipsa-historical-data",
+      "contraste": "https://mercados.larrainvial.com/www/v2/index.html",
+      "simbolo": "MMXIPSAGC",
+      "historial": [
+        {
+          "fecha": "2026-11-27",
+          "valor": 10718.56,
+          "var_pct": 1.68,
+          "fuente": "Investing.com · MSCI IPSA Gross CLP",
+          "url": "https://es.investing.com/indices/ipsa-historical-data"
+        },
+        {
+          "fecha": "2026-11-30",
+          "valor": 10873.76,
+          "var_pct": 1.45,
+          "fuente": "Investing.com · MSCI IPSA Gross CLP",
+          "url": "https://es.investing.com/indices/ipsa-historical-data"
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 10799.68,
+          "var_pct": -0.68,
+          "fuente": "Investing.com · MSCI IPSA Gross CLP",
+          "url": "https://es.investing.com/indices/ipsa-historical-data"
+        },
+        {
+          "fecha": "2026-12-02",
+          "valor": 10718.01,
+          "var_pct": -0.76,
+          "fuente": "Investing.com · MSCI IPSA Gross CLP",
+          "url": "https://es.investing.com/indices/ipsa-historical-data"
+        },
+        {
+          "fecha": "2026-12-03",
+          "valor": 10815.65,
+          "var_pct": 0.91,
+          "fuente": "Investing.com · MSCI IPSA Gross CLP",
+          "url": "https://es.investing.com/indices/ipsa-historical-data"
+        },
+        {
+          "fecha": "2026-12-04",
+          "valor": 10755.75,
+          "var_pct": -0.55,
+          "fuente": "Investing.com · MSCI IPSA Gross CLP",
+          "url": "https://es.investing.com/indices/ipsa-historical-data"
+        },
+        {
+          "fecha": "2026-12-07",
+          "valor": 10705.38,
+          "var_pct": -0.47,
+          "fuente": "Investing.com · MSCI IPSA Gross CLP",
+          "url": "https://es.investing.com/indices/ipsa-historical-data",
+          "contraste": "https://www.df.cl/mercados/bolsa-monedas/ipsa-abre-plano-mientras-tesla-arrastra-al-nasdaq-tras-romper"
+        },
+        {
+          "fecha": "2026-12-09",
+          "valor": 10831.29,
+          "var_pct": 1.18,
+          "fuente": "Investing.com · MSCI IPSA Gross CLP",
+          "url": "https://es.investing.com/indices/ipsa-historical-data"
+        },
+        {
+          "fecha": "2026-12-10",
+          "valor": 10681.96,
+          "var_pct": -1.38,
+          "fuente": "Investing.com · MSCI IPSA Gross CLP",
+          "url": "https://es.investing.com/indices/ipsa-historical-data"
+        },
+        {
+          "fecha": "2026-12-11",
+          "valor": 10700.92,
+          "var_pct": 0.18,
+          "fuente": "Investing.com · MSCI IPSA Gross CLP",
+          "url": "https://es.investing.com/indices/ipsa-historical-data",
+          "contraste": "https://mercados.larrainvial.com/www/v2/index.html"
+        }
+      ]
     },
     {
       "id": "sp500",
@@ -22,11 +98,93 @@
         "en": "S&P 500",
         "pt": "S&P 500"
       },
-      "valor": 7222.54,
-      "var_pct": -1.02,
-      "fecha": "2026-12-07",
-      "fuente": "AP vía KRMG",
-      "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
+      "valor": 7066.17,
+      "var_pct": 0.28,
+      "fecha": "2026-12-11",
+      "fuente": "Investing.com · S&P 500",
+      "url": "https://ca.investing.com/indices/us-spx-500-historical-data",
+      "contraste": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
+      "simbolo": "SPX",
+      "historial": [
+        {
+          "fecha": "2026-11-27",
+          "valor": 7297.49,
+          "var_pct": 1.6,
+          "fuente": "Investing.com · S&P 500",
+          "url": "https://ca.investing.com/indices/us-spx-500-historical-data"
+        },
+        {
+          "fecha": "2026-11-30",
+          "valor": 7344.73,
+          "var_pct": 0.65,
+          "fuente": "Investing.com · S&P 500",
+          "url": "https://ca.investing.com/indices/us-spx-500-historical-data"
+        },
+        {
+          "fecha": "2026-12-01",
+          "valor": 7404.2,
+          "var_pct": 0.81,
+          "fuente": "Investing.com · S&P 500",
+          "url": "https://ca.investing.com/indices/us-spx-500-historical-data"
+        },
+        {
+          "fecha": "2026-12-02",
+          "valor": 7401.26,
+          "var_pct": -0.04,
+          "fuente": "Investing.com · S&P 500",
+          "url": "https://ca.investing.com/indices/us-spx-500-historical-data"
+        },
+        {
+          "fecha": "2026-12-03",
+          "valor": 7405.98,
+          "var_pct": 0.06,
+          "fuente": "Investing.com · S&P 500",
+          "url": "https://ca.investing.com/indices/us-spx-500-historical-data"
+        },
+        {
+          "fecha": "2026-12-04",
+          "valor": 7297.07,
+          "var_pct": -1.47,
+          "fuente": "Investing.com · S&P 500",
+          "url": "https://ca.investing.com/indices/us-spx-500-historical-data"
+        },
+        {
+          "fecha": "2026-12-07",
+          "valor": 7222.54,
+          "var_pct": -1.02,
+          "fuente": "Investing.com · S&P 500",
+          "url": "https://ca.investing.com/indices/us-spx-500-historical-data"
+        },
+        {
+          "fecha": "2026-12-08",
+          "valor": 7257.08,
+          "var_pct": 0.48,
+          "fuente": "Investing.com · S&P 500",
+          "url": "https://ca.investing.com/indices/us-spx-500-historical-data"
+        },
+        {
+          "fecha": "2026-12-09",
+          "valor": 7258.07,
+          "var_pct": 0.01,
+          "fuente": "Investing.com · S&P 500",
+          "url": "https://ca.investing.com/indices/us-spx-500-historical-data"
+        },
+        {
+          "fecha": "2026-12-10",
+          "valor": 7046.57,
+          "var_pct": -2.91,
+          "fuente": "Investing.com · S&P 500",
+          "url": "https://ca.investing.com/indices/us-spx-500-historical-data"
+        },
+        {
+          "fecha": "2026-12-11",
+          "valor": 7066.17,
+          "var_pct": 0.28,
+          "fuente": "Investing.com · S&P 500",
+          "url": "https://ca.investing.com/indices/us-spx-500-historical-data",
+          "contraste": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+        }
+      ]
     }
   ]
 }
