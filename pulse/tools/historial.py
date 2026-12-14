@@ -38,14 +38,17 @@ def main():
         upd = d.get('actualizado')
         for k, x in (d.get('fallback') or {}).items():
             if isinstance(x, dict):
+                put(k, x.get('fecha_anterior'), x.get('anterior'))
                 put(k, x.get('fecha'), x.get('valor'))
         for c in d.get('commodities') or []:
             k = com_key(c.get('nombre'))
             if k:
+                put(k, c.get('fecha_anterior'), c.get('anterior'), c.get('fuente'))
                 put(k, c.get('fecha'), c.get('valor'), c.get('fuente'))
         for f in d.get('fx') or []:
             if f.get('codigo'):
-                put('fx_' + f['codigo'].lower(), upd, f.get('clp'))
+                put('fx_' + f['codigo'].lower(), f.get('fecha_anterior'), f.get('anterior'), f.get('fuente'))
+                put('fx_' + f['codigo'].lower(), f.get('fecha') or upd, f.get('clp'), f.get('fuente'))
     out = {
         'nota': 'Series reconstruidas desde el historial de commits de data.json (una observación por fecha del dato). fx_* usa la fecha de actualización del archivo.',
         'series': {k: [[d, v['v']] + ([v['f']] if 'f' in v else []) for d, v in sorted(s.items())] for k, s in sorted(series.items())}
