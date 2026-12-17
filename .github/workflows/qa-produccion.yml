@@ -21,9 +21,9 @@ jobs:
                    https://www.metisops.cl/descargas/MetisOps-0.5.0.apk https://www.metisops.cl/descargas/SHA256SUMS.txt \
                    https://www.metisops.cl/data.json https://www.metisops.cl/pulse/data/mercados.json https://www.metisops.cl/pulse/data/historial.json \
                    https://www.metisops.cl/pulse/reportes/index.json https://www.metisops.cl/tarjeta/; do
-            code=$(curl -s -o /dev/null -w '%{http_code}' -L "$u"); echo "$code $u"; [ "$code" = 200 ] || fail=1
+            code=$(curl -s -o /dev/null -w '%{http_code}' -L --retry 3 --retry-all-errors "$u"); echo "$code $u"; [ "$code" = 200 ] || fail=1
           done
-          curl -sL https://www.metisops.cl/descargas/MetisOps-0.5.0.apk -o apk && curl -sL https://www.metisops.cl/descargas/SHA256SUMS.txt -o sums
+          curl -sL --retry 3 https://www.metisops.cl/descargas/MetisOps-0.5.0.apk -o MetisOps-0.5.0.apk && curl -sL https://www.metisops.cl/descargas/SHA256SUMS.txt -o sums
           grep MetisOps-0.5.0.apk sums | sha256sum -c - && echo "APK publicada íntegra" || fail=1
           for i in 0 1 2 3 4 5 6 7 8 9; do curl -sfL "https://www.metisops.cl/quarterly/assets/edicion-00-0$i.b64" || fail=1; done | base64 -d > q.pdf
           head -c 5 q.pdf | grep -q '%PDF' && echo "Quarterly PDF reconstruido: $(stat -c%s q.pdf) bytes" || fail=1

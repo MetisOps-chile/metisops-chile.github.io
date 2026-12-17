@@ -5,10 +5,10 @@ Archivos: data.json, pulse/data/mercados.json, pulse/data/historial.json y pulse
 
 Fuentes públicas, sin clave:
   - mindicador.cl/api ........ dólar, euro, UF, UTM, IPC, TPM, Imacec, desempleo, cobre (BCCh, INE, SII, Cochilco)
-  - FRED (St. Louis Fed) CSV . S&P 500 (SP500), Brent (DCOILBRENTEU) y WTI (DCOILWTICO), estos dos de la EIA
+  - FRED (API oficial, si hay secreto FRED_API_KEY) o Stooq (CSV diario) . S&P 500, IPSA, Brent, WTI, oro
   - open.er-api.com .......... tipos de cambio del cuadro de monedas (atribución: "Rates By Exchange Rate API")
   - CoinGecko ................ Bitcoin en CLP (atribución: "Datos de CoinGecko")
-Sin fuente pública verificable (se mantienen, con alerta de antigüedad): IPSA, oro, litio, flete WCI.
+Carga editorial (se mantienen, con alerta de antigüedad): litio, flete WCI y noticias.
 
 Reglas: nunca reemplaza un dato por uno más antiguo; descarta fechas futuras, valores no finitos y saltos
 improbables respecto del último dato (posible error de la fuente); cada fuente falla por separado.
@@ -29,23 +29,26 @@ TODAY = (NOW.astimezone(CL)).date().isoformat()
 
 URLS = {
     'mindicador': 'https://mindicador.cl/api',
-    'sp500': 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500',
-    'brent': 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU',
-    'wti': 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO',
+    # Índices y commodities: API oficial de FRED si hay FRED_API_KEY (gratuita); si no, CSV diario de Stooq.
+    'sp500': 'fred:SP500|stooq:^spx', 'brent': 'fred:DCOILBRENTEU|stooq:cb.f', 'wti': 'fred:DCOILWTICO|stooq:cl.f',
+    'oro': 'stooq:xauusd', 'ipsa': 'stooq:^ipsa',
     'erapi': 'https://open.er-api.com/v6/latest/USD',
     'coingecko': 'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=clp,usd&include_last_updated_at=true',
 }
 log, errors = [], []
 
 
-def get(name):
+def get(name, url=None):
     if FIX:
-        with open(os.path.join(FIX, name), encoding='utf-8') as f:
+        path = os.path.join(FIX, name)
+        if not os.path.exists(path):
+            raise RuntimeError(f'{name}: sin respuesta de prueba')
+        with open(path, encoding='utf-8') as f:
             return f.read()
     last = None
     for attempt in range(3):
         try:
-            req = urllib.request.Request(URLS[name], headers={'User-Agent': UA, 'Accept': '*/*'})
+            req = urllib.request.Request(url or URLS[name], headers={'User-Agent': UA, 'Accept': '*/*'})
             with urllib.request.urlopen(req, timeout=25) as r:
                 return r.read(2_000_000).decode('utf-8')
         except Exception as e:  # red o HTTP: reintentar
@@ -87,6 +90,40 @@ def append(hist, key, date, value, source=None):
     return True
 
 
+def series_last(name):
+    """Últimas dos observaciones diarias (fecha, cierre) de la primera fuente que responda."""
+    tried = []
+    for spec in URLS[name].split('|'):
+        kind, code = spec.split(':', 1)
+        try:
+            if kind == 'fred':
+                key = os.environ.get('FRED_API_KEY', '')
+                if not key and not FIX:
+                    continue
+                start = (NOW - timedelta(days=21)).date().isoformat()
+                j = json.loads(get(name + '.fred', f'https://api.stlouisfed.org/fred/series/observations?series_id={code}&api_key={key}&file_type=json&observation_start={start}'))
+                obs = [(o['date'], float(o['value'])) for o in j.get('observations', []) if o.get('value') not in ('.', '', None)]
+                src = {'SP500': 'S&P Dow Jones Indices vía FRED', 'DCOILBRENTEU': 'EIA vía FRED', 'DCOILWTICO': 'EIA vía FRED'}[code]
+            else:
+                d1, d2 = (NOW - timedelta(days=21)).strftime('%Y%m%d'), NOW.strftime('%Y%m%d')
+                text = get(name + '.stooq', f'https://stooq.com/q/d/l/?s={code}&d1={d1}&d2={d2}&i=d')
+                obs = []
+                for r in csv.reader(io.StringIO(text)):
+                    if len(r) >= 5 and len(r[0]) == 10 and r[0][4] == '-':
+                        try:
+                            obs.append((r[0], float(r[4])))
+                        except ValueError:
+                            pass
+                src = 'Stooq'
+            obs = [o for o in obs if o[0] <= TODAY and finite(o[1])]
+            if obs:
+                return obs[-2:], src
+            tried.append(f'{kind}: sin datos')
+        except Exception as e:
+            tried.append(f'{kind}: {e}')
+    raise RuntimeError('; '.join(tried) or 'sin fuente configurada')
+
+
 def fred_last(text):
     """Últimas dos observaciones de un CSV de FRED (omite encabezado y días sin dato ".")."""
     obs = []
@@ -124,36 +161,33 @@ def main():
     except Exception as e:
         errors.append(f'mindicador.cl: {e}')
 
-    # 2) FRED → S&P 500, Brent, WTI
-    def fred(name):
-        obs = fred_last(get(name))
-        if not obs or obs[-1][0] > TODAY:
-            raise RuntimeError(f'{name}: sin observaciones válidas')
-        return obs
-    try:
-        obs = fred('sp500')
-        d, v = obs[-1]
-        sp = next(i for i in mkt['indices'] if i['id'] == 'sp500')
-        if d > str(sp.get('fecha') or '') and plausible('sp500', v, sp.get('valor'), 0.15):
-            prev = obs[-2][1] if len(obs) == 2 else sp.get('valor')
-            sp.update(valor=round(v, 2), fecha=d, var_pct=round((v / prev - 1) * 100, 2) if finite(prev) else None,
-                      fuente='S&P Dow Jones Indices vía FRED (Fed de St. Louis)', url='https://fred.stlouisfed.org/series/SP500')
-            append(hist, 'sp500', d, round(v, 2), 'FRED')
-            log.append(f'sp500: {v} ({d})')
-            changed = True
-    except Exception as e:
-        errors.append(f'FRED SP500: {e}')
-    for name, label in (('brent', 'Petróleo Brent'), ('wti', 'Petróleo WTI')):
+    # 2) S&P 500, IPSA, Brent, WTI y oro (cierres diarios)
+    for idx in ('sp500', 'ipsa'):
         try:
-            d, v = fred(name)[-1]
-            c = next(x for x in data['commodities'] if x['nombre']['es'] == label)
-            if d > str(c.get('fecha', '')) and plausible(name, v, c.get('valor')):
-                c.update(valor=round(v, 2), fecha=d, fuente='EIA vía FRED')
-                append(hist, name, d, round(v, 2), 'EIA vía FRED')
-                log.append(f'{name}: {v} ({d})')
+            obs, src = series_last(idx)
+            d, v = obs[-1]
+            row = next(i for i in mkt['indices'] if i['id'] == idx)
+            if d > str(row.get('fecha') or '') and plausible(idx, v, row.get('valor'), 0.15):
+                prev = obs[-2][1] if len(obs) == 2 else row.get('valor')
+                url = 'https://fred.stlouisfed.org/series/SP500' if 'FRED' in src else f"https://stooq.com/q/?s={'^spx' if idx == 'sp500' else '^ipsa'}"
+                row.update(valor=round(v, 2), fecha=d, var_pct=round((v / prev - 1) * 100, 2) if finite(prev) else None, fuente=src, url=url)
+                append(hist, idx, d, round(v, 2), src)
+                log.append(f'{idx}: {v} ({d}, {src})')
                 changed = True
         except Exception as e:
-            errors.append(f'FRED {name}: {e}')
+            errors.append(f'{idx.upper()}: {e}')
+    for name, label in (('brent', 'Petróleo Brent'), ('wti', 'Petróleo WTI'), ('oro', 'Oro')):
+        try:
+            obs, src = series_last(name)
+            d, v = obs[-1]
+            c = next(x for x in data['commodities'] if x['nombre']['es'] == label)
+            if d > str(c.get('fecha', '')) and plausible(name, v, c.get('valor')):
+                c.update(valor=round(v, 2), fecha=d, fuente=src)
+                append(hist, name, d, round(v, 2), src)
+                log.append(f'{name}: {v} ({d}, {src})')
+                changed = True
+        except Exception as e:
+            errors.append(f'{name}: {e}')
 
     # 3) Cuadro de monedas (CLP por unidad) y Bitcoin
     try:
@@ -210,10 +244,10 @@ def main():
     rows = [
         ('Dólar observado', fb['dolar']['fecha'], 4, 'mindicador.cl (BCCh)'), ('Euro', fb['euro']['fecha'], 4, 'mindicador.cl (BCCh)'),
         ('UF', fb['uf']['fecha'], 3, 'mindicador.cl'), ('Cobre', fb['libra_cobre']['fecha'], 5, 'mindicador.cl (Cochilco)'),
-        ('S&P 500', sp.get('fecha'), 5, 'FRED'), ('IPSA', ip.get('fecha'), 5, 'sin fuente pública verificable'),
-        ('Petróleo Brent', com['Petróleo Brent']['fecha'], 12, 'EIA vía FRED'), ('Petróleo WTI', com['Petróleo WTI']['fecha'], 12, 'EIA vía FRED'),
+        ('S&P 500', sp.get('fecha'), 5, sp.get('fuente') or ''), ('IPSA', ip.get('fecha'), 5, ip.get('fuente') or 'sin fuente pública'),
+        ('Petróleo Brent', com['Petróleo Brent']['fecha'], 5, com['Petróleo Brent'].get('fuente', '')), ('Petróleo WTI', com['Petróleo WTI']['fecha'], 5, com['Petróleo WTI'].get('fuente', '')),
         ('Bitcoin', btc_date, 2, 'CoinGecko'), ('Monedas', fx_date, 4, 'open.er-api.com'),
-        ('Oro', com['Oro']['fecha'], 5, 'carga editorial'), ('Litio', com['Carbonato de litio (por tonelada)']['fecha'], 7, 'carga editorial'),
+        ('Oro', com['Oro']['fecha'], 5, com['Oro'].get('fuente', '')), ('Litio', com['Carbonato de litio (por tonelada)']['fecha'], 7, 'carga editorial'),
         ('Flete WCI', com["Flete contenedor 40' (Drewry WCI)"]['fecha'], 10, 'carga editorial (Drewry, semanal)'),
         ('UTM', fb['utm']['fecha'], 40, 'mindicador.cl'), ('IPC', fb['ipc']['fecha'], 75, 'mindicador.cl (INE)'),
         ('TPM', fb['tpm']['fecha'], 120, 'mindicador.cl (BCCh)'), ('Imacec', fb['imacec']['fecha'], 80, 'mindicador.cl (BCCh)'),

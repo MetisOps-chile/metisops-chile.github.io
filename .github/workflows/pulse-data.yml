@@ -26,6 +26,8 @@ jobs:
         with:
           python-version: '3.12'
       - name: Actualizar datos y estado
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python tools/pulse_update.py | tee "$RUNNER_TEMP/result.json"
       - name: Publicar si hay cambios
         run: |
