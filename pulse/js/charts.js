@@ -7,6 +7,7 @@
   var MONTHS = {
     es: ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'],
     en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+    zh: ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"],
     pt: ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez']
   };
   function el(n, a, p) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
@@ -26,7 +27,7 @@
     if (!stepM) {
       var stepD = days > 50 ? 14 : days > 20 ? 7 : days > 8 ? 2 : 1;
       var x = new Date(t0); x.setUTCHours(0, 0, 0, 0);
-      while (x.getTime() <= t1) { if (x.getTime() >= t0) out.push({ t: x.getTime(), s: x.getUTCDate() + ' ' + m[x.getUTCMonth()] }); x.setUTCDate(x.getUTCDate() + stepD); }
+      while (x.getTime() <= t1) { if (x.getTime() >= t0) out.push({ t: x.getTime(), s: lang === 'zh' ? m[x.getUTCMonth()] + x.getUTCDate() + '日' : x.getUTCDate() + ' ' + m[x.getUTCMonth()] }); x.setUTCDate(x.getUTCDate() + stepD); }
       return out;
     }
     while (d.getTime() <= t1) {

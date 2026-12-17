@@ -5,8 +5,8 @@
 (function () {
   'use strict';
   var D = window.PulseData, C = window.PulseCharts;
-  var LOCALE = { es: 'es-CL', en: 'en-US', pt: 'pt-BR' };
-  var COLORS = ['#A04832', '#222220', '#92918B', '#6E7F8C'];
+  var LOCALE = { es: 'es-CL', en: 'en-US', pt: 'pt-BR', zh: 'zh-CN' };
+  var COLORS = ['#3428c9', '#d25738', '#171719', '#7772da'];
   var LAUNCH = '2026-12-07';
 
   var T = {
@@ -108,6 +108,7 @@
       'days': ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], 'long': '{w}, {m} {d}, {y}',
       'mlong': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
     },
+    zh: {"proto":"试行版","vs":"对比","w.upd":"{d} 精选","side.world":"全球媒体","u.dl2":"最新 Pulse Daily ↓","u.lib":"报告库","u.world":"全球媒体","er.sub":"支持决策的经济情报。","er.lib":"报告库 →","er.pub":"已发布","er.proto":"预览版","er.prev":"预览","er.dlproto":"下载预览版","er.week":"第 {n} 周 · {y}年 {a} 至 {b}","w.eye":"国际媒体","w.h":"十四家报纸看世界","w.lead":"每日从各国主要报纸精选经济新闻，覆盖华盛顿、伦敦、马德里、莫斯科、柏林、东京、北京、德黑兰、利雅得、罗马、开罗、约翰内斯堡、圣保罗和圣地亚哥。","w.note":"每条新闻注明媒体及其国有性质或已知编辑立场。摘要由 MetisOps Pulse 编写，点击标题查看原文。","w.state":"国有媒体","illu":"插图：MetisOps Pulse","u.rep":"报告","u.cons":"咨询","u.dl":"下载 Pulse Daily","ed.num":"第 {n} 期","hero.msg":"影响工业的市场、经济及趋势。","hero.cap":"智利圣地亚哥","hero.pause":"暂停","hero.play":"旋转","hero.globe":"版画风格的地球，聚焦美洲，附铜价与美元图表。","ov.usd":"美元月均值","ov.cu":"铜价：周线及趋势，12个月","ov.src":"来源：智利中央银行","ov.cu2":"铜价：日线及趋势，2026年11月以来","ov.usd2":"美元日值","ov.src2":"MetisOps Pulse 记录（智利中央银行）","side.chart2":"11月以来的美元与铜价","feat.note2":"基准100＝首个共同数据点。MetisOps Pulse 日度记录（智利中央银行；按每日来源为观测美元或收盘价）。","sec.all":"首页","sec.mercados":"市场","sec.macro":"宏观经济","sec.commodities":"大宗商品","sec.industria":"工业","sec.logistica":"物流","sec.global":"全球经济","mon.h":"市场监测","mon.series":"序列","mon.na":"待更新来源","mon.prev":"较前值","side.ind":"智利指标","side.all":"查看详情 →","side.chart":"美元与铜价，12个月","feat.note":"基准100＝期间首个数据点。来源：智利中央银行，via mindicador.cl。","lead.imp":"商业影响","lead.none":"过去七天本栏目暂无新闻。","r3.an":"近期分析","r3.rep":"报告","r3.imp":"商业影响","r3.li":"MetisOps LinkedIn","macro.eye":"宏观经济 · 智利","macro.h":"经济指标","macro.lead":"官方来源最新发布的数值、参考日期及变化。无估算或补填；若无法更新，则显示最近可得数据。","macro.method":"与前次观测、7天前、1个月前及1年前比较。美元、欧元、UF、UTM与铜价以百分比表示；CPI、政策利率、Imacec及失业率以百分点表示。来源：智利中央银行、INE及SII，通过 mindicador.cl 公共 API。","st.live":"已连接数据源 · {t}","st.fb":"数据源不可用：{d} 的备用数据","st.load":"正在查询数据源…","v.prev":"前值","v.prevm":"上月","v.week":"7天","v.month":"1个月","v.year":"1年","f.daily":"每日","f.weekly":"每周（周四）","f.monthly":"每月","f.event":"按货币政策会议","f.src":"来源","f.freq":"频率","com.eye":"大宗商品 · 外汇","com.h":"大宗商品、运费与外汇","com.t":"大宗商品与运费","fx.h":"外汇","com.note":"与 MetisOps Pulse 同一来源的前次记录比较；无可比数据则显示 —。","t.item":"指标","t.value":"数值（美元）","t.date":"日期","t.cur":"货币","t.clp":"智利比索","t.chg":"变化","fx.note":"比特币：美元价格乘以当日美元汇率。数据截至 {d}；与 MetisOps Pulse 前次记录比较。","an.h":"历史序列","an.lead":"最多选择四项指标及一个时间段。不同单位的序列以100为基准比较；利率以百分点计。","an.ind":"指标","an.per":"期间","an.view":"视图","an.ma":"移动平均","an.from":"起始","an.to":"结束","an.csv":"下载数据（CSV）","an.png":"下载图表（PNG）","an.since":"自2026年11月","an.caveat":"两条序列同步变化并不能证明因果关系。历史波动率为每日对数收益率的标准差，以252个交易日年化。","p.1w":"1周","p.1m":"1月","p.3m":"3月","p.6m":"6月","p.1y":"1年","p.5y":"5年","p.cu":"自定义","m.value":"数值","m.b100":"基准100","m.cum":"累计变化","an.loading":"正在加载序列…","an.err":"无法从来源获取序列。请检查网络后重试。","an.missing":"无数据：{y}。","an.own":"数据源不可用：{y} 显示 MetisOps Pulse 自2026年11月以来的日度记录。","an.n.b100":"基准100＝各序列期间首个数据点。","an.n.cum":"自期间首个数据点起累计变化。","an.n.mix":"水平指标与利率无法在同一尺度标准化，分图显示。","an.n.max":"最多同时选择四项指标。","an.n.ma":"{n} 个观测值的移动平均。","an.n.pngmix":"下载图片请选择同一图表中的可比指标。","an.n.hist":"布伦特、WTI、黄金、锂及运费：MetisOps Pulse 自2026年11月以来的自有序列。","an.sub":"{a} 至 {b} · {n} 个观测值","st.ind":"指标","st.first":"起始","st.last":"最新","st.chg":"变化","st.max":"最高","st.min":"最低","st.vol":"年化波动率","png.src":"来源：{s}。制图：MetisOps Pulse。","imp.eye":"商业影响","imp.h":"从数据到决策","imp.lead":"各变量如何影响企业成本、合同及投资。描述机制而非预测；影响程度取决于企业结构。","imp.now":"最新数据","imp.mech":"机制","imp.check":"关注事项","rep.eye":"可下载报告","rep.h":"Pulse 报告库","rep.lead":"PDF 报告注明数据截止日期。每期保留发布时数据，即使来源后来修订。免费访问，无需注册。","rep.lib":"已发布期刊","rep.code":"期号","rep.type":"刊物","rep.cut":"截止日期","rep.dl":"下载 PDF","rep.soon":"准备中","rep.avail":"可用","rep.proto":"预览版","rep.last":"第 {c} 期 · 截至 {d}","rep.none":"尚无已发布报告。","rep.c.daily":"每日经济概览。","rep.c.weekly":"一周经济回顾。","rep.c.monthly":"趋势、情景与展望。","rep.c.insights":"战略情报与深度分析。","rep.daily":"执行摘要、市场监测、指标、新闻及影响，两页。","rep.weekly":"每周回顾：美元、铜、石油、运费及比较图表、新闻和日程。","rep.monthly":"宏观经济、通胀、利率、外贸、采矿、物流及能源情景。","rep.insights":"专题研究：两洋走廊、物流竞争力、铜市场与能源成本。","cons.p":"Pulse 展示正在发生的变化。MetisOps 咨询帮助企业作出决策：合同、物流成本、投资及运营。","cons.cta":"联系 MetisOps →","foot.src":"来源：智利中央银行、INE、SII（via mindicador.cl）；商品、外汇、市场及新闻来源见各数据说明。一般性信息，不构成投资建议。","days":["星期日","星期一","星期二","星期三","星期四","星期五","星期六"],"long":"{y}年{m}{d}日 {w}","mlong":["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"]},
     pt: {
       'proto': 'Protótipo', 'vs': 'vs.', 'w.upd': 'Seleção de {d}.', 'side.world': 'Na imprensa mundial', 'u.dl2': 'Último Pulse Daily ↓', 'u.lib': 'Biblioteca de relatórios', 'u.world': 'Imprensa mundial', 'er.sub': 'Inteligência econômica para a tomada de decisões.', 'er.lib': 'Biblioteca de edições →', 'er.pub': 'Publicado', 'er.proto': 'Edição preliminar', 'er.prev': 'Visualizar', 'er.dlproto': 'Baixar edição preliminar', 'er.week': 'Semana {n} · {a} a {b} de {y}', 'w.eye': 'Imprensa internacional', 'w.h': 'O mundo em catorze jornais', 'w.lead': 'Todos os dias, uma notícia econômica de um jornal de referência de cada país: o que os mercados leem em Washington, Londres, Madri, Moscou, Berlim, Tóquio, Pequim, Teerã, Riad, Roma, Cairo, Joanesburgo, São Paulo e Santiago.', 'w.note': 'Indica-se o veículo de cada nota e se é estatal ou tem linha editorial conhecida. Resumos do MetisOps Pulse; a notícia completa está no link de cada manchete.', 'w.state': 'veículo estatal', 'illu': 'Ilustração: MetisOps Pulse', 'u.rep': 'Relatórios', 'u.cons': 'Consultoria', 'u.dl': 'Baixar Pulse Daily', 'ed.num': 'Edição n.º {n}',
       'hero.msg': 'Mercados, economia e tendências que impactam a indústria.', 'hero.cap': 'Santiago do Chile', 'hero.pause': 'Pausar', 'hero.play': 'Girar',
@@ -200,12 +201,13 @@
   function months() { return C.MONTHS[lang]; }
   function fdate(d, monthly) {
     if (!d) return '—'; var y = d.slice(0, 4), m = +d.slice(5, 7) - 1, dd = +d.slice(8, 10);
+    if (lang === 'zh') return y + '年' + months()[m] + (monthly ? '' : dd + '日');
     if (monthly) return months()[m] + ' ' + y;
     return lang === 'en' ? months()[m] + ' ' + dd + ', ' + y : dd + ' ' + months()[m] + ' ' + y;
   }
-  function fshort(d) { if (!d) return '—'; var m = +d.slice(5, 7) - 1, dd = +d.slice(8, 10); return lang === 'en' ? months()[m] + ' ' + dd : dd + ' ' + months()[m]; }
+  function fshort(d) { if (!d) return '—'; var m = +d.slice(5, 7) - 1, dd = +d.slice(8, 10); return lang === 'zh' ? months()[m] + dd + '日' : lang === 'en' ? months()[m] + ' ' + dd : dd + ' ' + months()[m]; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function pick(o) { return o ? (o[lang] || o.es || '') : ''; }
+  function pick(o) { return o ? (o[lang] || (lang === 'zh' && o.en) || o.es || '') : ''; }
   function $(id) { return document.getElementById(id); }
   function santiagoToday() {
     try { return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Santiago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); } catch (e) { return D.today(); }
@@ -236,20 +238,20 @@
 
   // ---------------- Idioma y edición ----------------
   function setLang(l, save) {
-    lang = T[l] ? l : 'es';
-    document.documentElement.lang = { es: 'es-CL', en: 'en', pt: 'pt-BR' }[lang];
+    lang = ['es','en','zh'].indexOf(l) >= 0 ? l : 'es';
+    document.documentElement.lang = { es: 'es-CL', en: 'en', pt: 'pt-BR', zh: 'zh-Hans' }[lang];
     document.querySelectorAll('[data-i18n]').forEach(function (e) { e.textContent = tr(e.getAttribute('data-i18n')); });
     document.querySelectorAll('[data-i18n-aria]').forEach(function (e) { e.setAttribute('aria-label', tr(e.getAttribute('data-i18n-aria'))); });
     document.querySelectorAll('[data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === lang ? 'true' : 'false'); });
-    if (save) try { localStorage.setItem('metisops-lang', lang); } catch (e) {}
+    if (save) try { localStorage.setItem('metis-language', lang); } catch (e) {}
     renderAll();
   }
   function initLang() {
-    var q = /[?&]lang=(es|en|pt)\b/.exec(location.search), l = q && q[1];
-    if (!l) try { l = localStorage.getItem('metisops-lang'); } catch (e) {}
-    if (!l) { var n = (navigator.language || 'es').slice(0, 2); l = n === 'pt' ? 'pt' : n === 'en' ? 'en' : 'es'; }
+    var q = /[?&]lang=(es|en|zh)\b/.exec(location.search), l = q && q[1];
+    if (!l) try { l = localStorage.getItem('metis-language'); } catch (e) {}
+    if (!l) { var n = (navigator.language || 'es').slice(0, 2); l = n === 'zh' ? 'zh' : n === 'en' ? 'en' : 'es'; }
     document.querySelectorAll('[data-lang]').forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang, true); }); });
-    lang = T[l] ? l : 'es';
+    lang = ['es','en','zh'].indexOf(l) >= 0 ? l : 'es';
   }
   function renderEdition() {
     var d = santiagoToday(), dt = new Date(d + 'T12:00:00Z');
@@ -317,15 +319,15 @@
     function idxItem(k, label) {
       var m = idx[k];
       if (!m || m.valor == null) return { label: label, na: true };
-      return { label: label, val: nf(m.valor, 2), unit: lang === 'en' ? 'points' : 'puntos', ch: m.var_pct != null ? { v: m.var_pct, u: '%' } : null, d: m.fecha, src: m.fuente };
+      return { label: label, val: nf(m.valor, 2), unit: lang === 'zh' ? '点' : lang === 'en' ? 'points' : 'puntos', ch: m.var_pct != null ? { v: m.var_pct, u: '%' } : null, d: m.fecha, src: m.fuente };
     }
     var items = [
-      liveItem('dolar', 'USD/CLP', lang === 'en' ? 'CLP per US$' : 'pesos por US$'),
+      liveItem('dolar', 'USD/CLP', lang === 'zh' ? '智利比索/美元' : lang === 'en' ? 'CLP per US$' : 'pesos por US$'),
       liveItem('libra_cobre', pick(D.BY.libra_cobre.name)),
       comItem(0, 'brent', 'Brent'), comItem(1, 'wti', 'WTI'),
       idxItem('ipsa', 'IPSA'), idxItem('sp500', 'S&P 500'),
-      comItem(2, 'oro', pick(D.BY.oro.name)), comItem(3, 'litio', lang === 'en' ? 'Lithium' : lang === 'pt' ? 'Lítio' : 'Litio'),
-      liveItem('uf', 'UF', lang === 'en' ? 'CLP' : 'pesos')
+      comItem(2, 'oro', pick(D.BY.oro.name)), comItem(3, 'litio', lang === 'zh' ? '锂' : lang === 'en' ? 'Lithium' : lang === 'pt' ? 'Lítio' : 'Litio'),
+      liveItem('uf', 'UF', lang === 'zh' ? '智利比索' : lang === 'en' ? 'CLP' : 'pesos')
     ];
     box.innerHTML = items.map(function (it) {
       if (!it) return '<div class="mon na"><h3>—</h3></div>';
@@ -345,7 +347,7 @@
     else if (/tasa|tpm|banco central/i.test(t)) k = 'tpm';
     var it = IMPACT.filter(function (x) { return x.k === k; })[0];
     if (!it) return '';
-    var m = (it[lang] || it.es).m, cut = m.indexOf('. '), first = cut > 0 ? m.slice(0, cut + 1) : m;
+    var m = (it[lang] || (lang === 'zh' && it.en) || it.es).m, cut = m.indexOf('. '), first = cut > 0 ? m.slice(0, cut + 1) : m;
     return '<div class="lead-imp"><p class="label">' + tr('lead.imp') + '</p><p>' + esc(first) + ' <a href="#impacto">→</a></p></div>';
   }
   // Ilustración editorial (grabado propio de MetisOps) según el tema de la noticia.
@@ -374,7 +376,7 @@
       var u = /^https:\/\/(www\.linkedin\.com|lnkd\.in)\//.test(p.url) ? p.url : 'https://www.linkedin.com/company/metisops';
       return '<div class="an-item"><a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + esc(pick(p.texto)) + '</a><p>' + fdate(p.fecha) + ' · ' + tr('r3.li') + '</p></div>';
     }).join('');
-    $('imp-mini').innerHTML = IMPACT.map(function (it) { var x = it[lang] || it.es; return '<div class="an-item"><a href="#impacto">' + esc(x.t) + '</a><p>' + esc(x.tag) + '</p></div>'; }).join('');
+    $('imp-mini').innerHTML = IMPACT.map(function (it) { var x = it[lang] || (lang === 'zh' && it.en) || it.es; return '<div class="an-item"><a href="#impacto">' + esc(x.t) + '</a><p>' + esc(x.tag) + '</p></div>'; }).join('');
   }
   function renderSideKpis() {
     var ids = ['dolar', 'euro', 'uf', 'libra_cobre', 'ipc', 'tpm', 'imacec', 'tasa_desempleo'];
@@ -487,7 +489,7 @@
   function renderImpact() {
     var box = $('impact'); if (!box) return;
     box.innerHTML = IMPACT.map(function (it) {
-      var x = it[lang] || it.es, now = '';
+      var x = it[lang] || (lang === 'zh' && it.en) || it.es, now = '';
       if (it.ind) { var c = D.BY[it.ind], l = lastOf(it.ind); if (l) now = esc(pick(c.name)) + ': ' + fmtVal(c, l.v) + ' · ' + fdate(l.d, c.freq === 'monthly'); }
       else if (it.com != null && data && data.commodities && data.commodities[0]) { var b = data.commodities[0], w = data.commodities[1]; now = 'Brent US$ ' + nf(b.valor, 2) + (w ? ' · WTI US$ ' + nf(w.valor, 2) : '') + ' · ' + fdate(b.fecha); }
       return '<article class="imp" id="imp-' + it.k + '"><p class="tag" style="margin:0 0 6px">' + esc(x.tag) + '</p><h3>' + esc(x.t) + '</h3><dl>' +
