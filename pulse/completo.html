@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es-CL">
+<html lang="es-CL" data-palette="prisma" data-prisma-page="pulse-full">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://mindicador.cl" crossorigin>
 <link rel="stylesheet" href="pulse.css?v=7">
 <link rel="manifest" href="manifest.webmanifest">
-</head>
-<body>
+<link rel="stylesheet" href="/assets/prisma-secondary.css"><link rel="stylesheet" href="/assets/local.css"></head>
+<body><header class="prisma-shell"><div class="prisma-nav"><a class="prisma-brand" href="/" aria-label="MetisOps"><img src="/assets/logo.png" alt=""><span>Metis<i>Ops</i></span></a><nav class="prisma-links" aria-label="MetisOps"><a href="/research/es/" data-prisma-nav="research">Research</a><a href="/#insights" data-prisma-nav="insights">Insights</a><a href="/pulse/" data-prisma-nav="pulse" aria-current="page">Pulse</a><a href="/quarterly/" data-prisma-nav="quarterly">Quarterly</a><a href="/advisory/" data-prisma-nav="advisory">Advisory</a><a href="/descargar/" data-prisma-nav="app">App</a></nav><div class="prisma-lang" aria-label="Language"><a href="?lang=es" data-prisma-lang="es" lang="es">ES</a><a href="?lang=en" data-prisma-lang="en" lang="en">EN</a><a href="?lang=zh" data-prisma-lang="zh" lang="zh">中文</a></div></div></header>
 
 <div class="util">
   <div class="wrap">
@@ -31,8 +31,8 @@
       <a class="hide-xs" href="#biblioteca" data-i18n="u.lib">Biblioteca de reportes</a>
       <a class="hide-s" href="#analytics">Analytics</a>
       <a class="hide-s" href="#mundo" data-i18n="u.world">Prensa mundial</a>
-      <a class="hide-s" href="../" data-i18n="u.cons">Consultoría</a>
-      <span class="langs" role="group" aria-label="Idioma"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="pt">PT</button></span>
+      <a class="hide-s" href="/advisory/" data-i18n="u.cons">Consultoría</a>
+      
     </nav>
   </div>
 </div>
@@ -40,13 +40,9 @@
 <header class="mast">
   <div class="wrap mast-in">
     <div class="mast-top">
-      <a class="logo" href="../" aria-label="MetisOps"><img src="../logo-mark.png" alt="" width="58" height="51"><span class="logo-sep" aria-hidden="true"></span><b>Metis<i>Ops</i></b></a>
+      <a class="logo" href="../" aria-label="MetisOps"><img src="/assets/logo.png" alt="" width="58" height="51"><span class="logo-sep" aria-hidden="true"></span><b>Metis<i>Ops</i></b></a>
       <span class="mast-rule" aria-hidden="true"></span>
-      <div class="mo-weather" aria-label="Hora y tiempo en Santiago">
-        <div class="mo-weather-top"><span class="mo-location">SANTIAGO · CL</span><time id="mo-clock">—</time></div>
-        <div class="mo-weather-main"><span class="mo-weather-icon" id="mo-weather-icon" aria-hidden="true"></span><strong id="mo-temp">—</strong><span id="mo-condition" role="status">Tiempo no disponible</span></div>
-        <small><a href="https://aviationweather.gov/data/metar/?id=SCEL" target="_blank" rel="noopener">Pudahuel (SCEL) · NOAA/AWC</a><span id="mo-obs"></span></small>
-      </div>
+      
     </div>
     <div class="mast-l">
       <div class="brandblock">
@@ -64,7 +60,7 @@
     <div class="ov-leg m" id="ov-leg-m" aria-hidden="true"></div>
   </div>
 </header>
-
+<div class="wrap pulse-original-note" data-copy="sourceNote" hidden></div>
 <section class="er" id="informes" aria-labelledby="h-er">
   <div class="wrap">
     <div class="er-head">
@@ -91,6 +87,7 @@
 </section>
 
 <main id="top">
+<div class="pulse-local-secondary"><div data-local-clock class="local-compact"></div></div>
 <section class="front" id="portada" aria-label="Portada">
   <div class="wrap">
     <div class="front-main">
@@ -217,24 +214,24 @@
 <section class="sec consult" aria-label="MetisOps Consulting">
   <div class="wrap">
     <p data-i18n="cons.p">Pulse muestra lo que ocurre. MetisOps Consulting ayuda a decidir qué hacer con ello: contratos, costos logísticos, inversiones y operaciones.</p>
-    <a class="btn solid" href="../#contacto" data-i18n="cons.cta">Conversar con MetisOps →</a>
+    <a class="btn solid" href="/advisory/#contacto" data-i18n="cons.cta">Conversar con MetisOps →</a>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span class="fb"><img src="../logo-mark.png" alt="" width="30" height="26"><b>Pulse</b></span>
+    <span class="fb"><img src="/assets/logo.png" alt="" width="30" height="26"><b>Pulse</b></span>
     <span data-i18n="foot.src">Fuentes: Banco Central de Chile, INE y SII (vía mindicador.cl); materias primas, divisas, mercados y noticias según la fuente indicada en cada dato. Información general; no constituye recomendación de inversión.</span>
     <span>© 2026 MetisOps · <a href="https://www.metisops.cl">www.metisops.cl</a></span>
   </div>
 </footer>
 
-<script src="js/series.js?v=5"></script>
-<script src="js/charts.js?v=5"></script>
+<script id="prisma-copy" type="application/json">{"zh": {"sourceNote": "新闻、来源数据及已发布 PDF 若无中文版本，将保留原有语言（英语或西班牙语）。"}}</script><script src="/assets/prisma-secondary.js"></script><script>if(window.prismaLanguage==="zh")document.querySelector(".pulse-original-note").hidden=false;</script><script src="/assets/local.js"></script><script src="js/series.js?v=5"></script>
+<script src="js/charts.js?v=8"></script>
 <script src="js/globe.js?v=5"></script>
-<script src="js/app.js?v=7"></script>
+<script src="js/app.js?v=8"></script>
 <script src="js/install.js?v=1"></script>
-<script src="js/weather.js?v=1"></script>
+
 </body>
 </html>
