@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T08:26:29Z",
+ "generado": "2026-12-17T08:27:40Z",
  "edicion": "2026-12-17",
  "atrasados": [
   "IPSA",
@@ -8,14 +8,14 @@
   "Noticias"
  ],
  "errores": [
-  "mindicador.cl: mindicador: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
   "SP500: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)",
   "brent: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)",
-  "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)",
-  "open.er-api.com: erapi: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
-  "CoinGecko: coingecko: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)"
  ],
- "cambios": [],
+ "cambios": [
+  "tipos de cambio: 2026-12-16",
+  "btc: 45812378 CLP (2026-12-17)"
+ ],
  "series": [
   {
    "serie": "Dólar observado",
