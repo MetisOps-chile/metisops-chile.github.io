@@ -1,27 +1,26 @@
 {
- "generado": "2026-12-17T08:13:35Z",
+ "generado": "2026-12-17T08:15:51Z",
  "edicion": "2026-12-17",
  "atrasados": [
   "S&P 500",
   "IPSA",
+  "Petróleo Brent",
+  "Petróleo WTI",
   "Oro",
   "Litio",
   "Flete WCI",
   "Noticias"
  ],
  "errores": [
-  "FRED SP500: sp500: HTTP Error 403: Forbidden",
-  "FRED brent: brent: HTTP Error 403: Forbidden",
-  "FRED wti: wti: HTTP Error 403: Forbidden"
+  "SP500: stooq: sin datos",
+  "IPSA: stooq: sin datos",
+  "brent: stooq: sin datos",
+  "wti: stooq: sin datos",
+  "oro: stooq: sin datos"
  ],
  "cambios": [
-  "dolar: 1009.79 (2026-12-17)",
-  "euro: 1077.68 (2026-12-17)",
-  "uf: 41566.06 (2026-12-17)",
-  "tpm: 4.75 (2026-12-17)",
-  "libra_cobre: 5.24 (2026-12-17)",
   "tipos de cambio: 2026-12-16",
-  "btc: 45739521 CLP (2026-12-17)"
+  "btc: 45781949 CLP (2026-12-17)"
  ],
  "series": [
   {
@@ -61,7 +60,7 @@
    "fecha": "2026-12-07",
    "dias": 10,
    "umbral_dias": 5,
-   "fuente": "FRED",
+   "fuente": "AP vía KRMG",
    "estado": "atrasado"
   },
   {
@@ -69,24 +68,24 @@
    "fecha": null,
    "dias": null,
    "umbral_dias": 5,
-   "fuente": "sin fuente pública verificable",
+   "fuente": "sin fuente pública",
    "estado": "sin_dato"
   },
   {
    "serie": "Petróleo Brent",
    "fecha": "2026-12-07",
    "dias": 10,
-   "umbral_dias": 12,
-   "fuente": "EIA vía FRED",
-   "estado": "al_dia"
+   "umbral_dias": 5,
+   "fuente": "Reuters, ICE",
+   "estado": "atrasado"
   },
   {
    "serie": "Petróleo WTI",
    "fecha": "2026-12-07",
    "dias": 10,
-   "umbral_dias": 12,
-   "fuente": "EIA vía FRED",
-   "estado": "al_dia"
+   "umbral_dias": 5,
+   "fuente": "Reuters, NYMEX",
+   "estado": "atrasado"
   },
   {
    "serie": "Bitcoin",
@@ -109,7 +108,7 @@
    "fecha": "2026-12-07",
    "dias": 10,
    "umbral_dias": 5,
-   "fuente": "carga editorial",
+   "fuente": "Kitco",
    "estado": "atrasado"
   },
   {
