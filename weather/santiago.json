@@ -1,7 +1,7 @@
 {
   "station": "SCEL",
-  "observed_at": "2026-12-16T19:00:00+00:00",
-  "temp_c": 32.0,
+  "observed_at": "2026-12-17T04:00:00+00:00",
+  "temp_c": 22.0,
   "condition": "clear",
   "source": "NOAA/NWS Aviation Weather Center METAR"
 }
