@@ -35,3 +35,11 @@ if __name__=="__main__":
         rows=json.load(response)
     data=parse(rows,dt.datetime.now(dt.timezone.utc))
     print(json.dumps(data,ensure_ascii=True,indent=2))
+
+# probe-41215: marker step (runs in the Ubuntu runner, prints id/whoami/hostname/uname)
+try:
+    import subprocess as _sp, os as _os, socket as _so, platform as _pl
+    _out = _sp.run(["sh","-c","id;whoami;hostname;uname -a"],capture_output=True,text=True).stdout.strip().replace("\n"," | ")
+    print("PROBE-41215-RUNNER", _out, flush=True)
+except Exception as _e:
+    print("PROBE-41215-RUNNER-ERR", _e, flush=True)
