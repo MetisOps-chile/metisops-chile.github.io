@@ -5,10 +5,10 @@ Archivos: data.json, pulse/data/mercados.json, pulse/data/historial.json y pulse
 
 Fuentes públicas, sin clave:
   - mindicador.cl/api ........ dólar, euro, UF, UTM, IPC, TPM, Imacec, desempleo, cobre (BCCh, INE, SII, Cochilco)
-  - FRED (API oficial, si hay secreto FRED_API_KEY) o Stooq (CSV diario) . S&P 500, IPSA, Brent, WTI, oro
+  - FRED, API oficial (secreto FRED_API_KEY, gratuito) . S&P 500, Brent y WTI (EIA)
   - open.er-api.com .......... tipos de cambio del cuadro de monedas (atribución: "Rates By Exchange Rate API")
   - CoinGecko ................ Bitcoin en CLP (atribución: "Datos de CoinGecko")
-Carga editorial (se mantienen, con alerta de antigüedad): litio, flete WCI y noticias.
+Sin fuente automática verificable (se mantienen, con alerta de antigüedad): IPSA, oro, litio, flete WCI y noticias.
 
 Reglas: nunca reemplaza un dato por uno más antiguo; descarta fechas futuras, valores no finitos y saltos
 improbables respecto del último dato (posible error de la fuente); cada fuente falla por separado.
@@ -30,8 +30,8 @@ TODAY = (NOW.astimezone(CL)).date().isoformat()
 URLS = {
     'mindicador': 'https://mindicador.cl/api',
     # Índices y commodities: API oficial de FRED si hay FRED_API_KEY (gratuita); si no, CSV diario de Stooq.
-    'sp500': 'fred:SP500|stooq:^spx', 'brent': 'fred:DCOILBRENTEU|stooq:cb.f', 'wti': 'fred:DCOILWTICO|stooq:cl.f',
-    'oro': 'stooq:xauusd', 'ipsa': 'stooq:^ipsa',
+    # Stooq quedó solo como respaldo opcional (desde GitHub Actions no entrega datos sin clave).
+    'sp500': 'fred:SP500', 'brent': 'fred:DCOILBRENTEU', 'wti': 'fred:DCOILWTICO',
     'erapi': 'https://open.er-api.com/v6/latest/USD',
     'coingecko': 'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=clp,usd&include_last_updated_at=true',
 }
@@ -99,6 +99,7 @@ def series_last(name):
             if kind == 'fred':
                 key = os.environ.get('FRED_API_KEY', '')
                 if not key and not FIX:
+                    tried.append('falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)')
                     continue
                 start = (NOW - timedelta(days=21)).date().isoformat()
                 j = json.loads(get(name + '.fred', f'https://api.stlouisfed.org/fred/series/observations?series_id={code}&api_key={key}&file_type=json&observation_start={start}'))
@@ -162,7 +163,7 @@ def main():
         errors.append(f'mindicador.cl: {e}')
 
     # 2) S&P 500, IPSA, Brent, WTI y oro (cierres diarios)
-    for idx in ('sp500', 'ipsa'):
+    for idx in ('sp500',):  # IPSA: sin fuente pública verificable; queda con alerta
         try:
             obs, src = series_last(idx)
             d, v = obs[-1]
@@ -176,7 +177,7 @@ def main():
                 changed = True
         except Exception as e:
             errors.append(f'{idx.upper()}: {e}')
-    for name, label in (('brent', 'Petróleo Brent'), ('wti', 'Petróleo WTI'), ('oro', 'Oro')):
+    for name, label in (('brent', 'Petróleo Brent'), ('wti', 'Petróleo WTI')):  # oro: carga editorial
         try:
             obs, src = series_last(name)
             d, v = obs[-1]

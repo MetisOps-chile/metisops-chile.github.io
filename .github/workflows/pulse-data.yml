@@ -7,7 +7,7 @@ on:
   schedule:
     - cron: '17 12,16,23 * * *'   # 09:17, 13:17 y 20:17 en Chile (verano)
   push:
-    branches: [main, feature/pulse-data-pipeline]
+    branches: [main]
     paths:
       - '.github/workflows/pulse-data.yml'
       - 'tools/pulse_update.py'

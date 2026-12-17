@@ -4,9 +4,6 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '41 13 * * 1'   # lunes 10:41 en Chile
-  push:
-    branches: [feature/pulse-data-pipeline]
-    paths: ['.github/workflows/qa-produccion.yml', 'qa/**']
 permissions:
   contents: read
 jobs:
