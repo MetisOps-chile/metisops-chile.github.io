@@ -188,6 +188,14 @@ function initWx(){
 
 function init(){
   $$(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+  if (PREVIEW) {
+    // En la vista previa, Pulse y la portada abren su versión nueva; lo demás va al sitio publicado
+    const root = new URL("../../", document.currentScript?.src || $('script[src*="prisma.js"]').src).href;
+    $$('a[href^="/"]').forEach(a => {
+      const h = a.getAttribute("href");
+      a.href = h === "/" ? root + "index.html" : h.startsWith("/pulse/") && !h.includes("reportes") ? root + "pulse/index.html" + h.slice(7) : "https://www.metisops.cl" + h;
+    });
+  }
   if (PREVIEW) { const f = document.createElement("div"); f.className = "preview-flag"; f.dataset.t = "preview"; document.body.append(f); }
   initWx(); applyLang();
 }
