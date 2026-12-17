@@ -1,0 +1,62 @@
+/* MetisOps cross-site mobile navigation: the approved editorial index. */
+@font-face{font-family:MPSerif;src:url('/assets/serif.woff2') format('woff2');font-weight:200 900;font-display:swap}
+@font-face{font-family:MPSerif;src:url('/assets/italic.woff2') format('woff2');font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:MPSans;src:url('/assets/sans.woff2') format('woff2');font-weight:100 900;font-display:swap}
+.mp-trigger,.mp-header-app{display:none}
+.mp-menu{position:fixed;inset:0;margin:0;padding:0;border:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;overflow:hidden;background:#f5f4ef;color:#171719;font:16px/1.5 MPSans,Arial,sans-serif;z-index:9999;box-sizing:border-box}
+.mp-menu:not([open]){display:none}
+.mp-menu[open]{display:flex;flex-direction:column;animation:mpEnter .22s ease-out}
+@keyframes mpEnter{from{opacity:.5;transform:translateY(-10px)}to{opacity:1;transform:translateY(0)}}
+.mp-menu::backdrop{background:#f5f4ef}
+body.mp-locked{overflow:hidden}
+.mp-menu *{box-sizing:border-box}
+.mp-menu a{color:#171719;text-decoration:none}
+.mp-menu button,.mp-menu input{font:inherit}
+.mp-menu button:focus-visible,.mp-menu a:focus-visible,.mp-menu input:focus-visible{outline:2px solid #2923b5;outline-offset:3px}
+.mp-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 22px;border-bottom:1px solid #bfbbb5;min-height:70px;flex-shrink:0}
+.mp-brand{display:flex;align-items:center;gap:7px;font:600 29px/1 MPSerif,Georgia,serif;letter-spacing:-.07em;white-space:nowrap}
+.mp-brand img{width:31px;height:31px;display:block;object-fit:contain}
+.mp-close{display:flex;gap:8px;align-items:center;padding:7px 0 7px 12px;background:none;border:0;color:#171719;cursor:pointer;min-height:44px;font-size:14px!important;font-weight:650!important}
+.mp-close b{font:400 28px/1 MPSans,sans-serif}
+.mp-scroll{overflow:auto;overscroll-behavior:contain;flex:1;min-height:0;padding:18px 22px}
+.mp-search{display:flex;gap:12px;align-items:center;min-height:48px;border-bottom:1px solid #bfbbb5;padding-bottom:9px;margin:0 0 19px}
+.mp-search-icon{width:16px;height:16px;border:1.6px solid #625b70;border-radius:50%;flex-shrink:0;position:relative}
+.mp-search-icon::after{content:"";width:1.6px;height:7px;background:#625b70;position:absolute;right:-5px;bottom:-4px;transform:rotate(-45deg);transform-origin:top}
+.mp-search input{background:none;border:0;color:#171719;min-width:0;flex:1;padding:10px 4px;font-size:16px}
+.mp-links a{display:flex;align-items:baseline;justify-content:space-between;min-height:60px;gap:12px;padding:15px 0;border-bottom:1px solid #d7d3cd;font:500 clamp(29px,7.6vw,37px)/1.1 MPSerif,Georgia,serif;letter-spacing:-.04em}
+.mp-links a:first-child{color:#2923b5}
+.mp-brief{font:500 13px/1.3 MPSans,sans-serif;letter-spacing:0;color:#625b70;text-align:right}
+.mp-links [hidden],.mp-empty[hidden]{display:none}
+.mp-empty{font-size:15px;color:#514b67}
+.mp-local{display:flex;gap:8px 14px;flex-wrap:wrap;margin:20px 0 0;padding:0}
+.mp-local a{font:650 13px/1.3 MPSans,sans-serif;text-decoration:underline;text-underline-offset:3px}
+.mp-footer{padding:15px 22px max(18px,env(safe-area-inset-bottom));border-top:1px solid #bfbbb5;flex-shrink:0}
+.mp-language{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;color:#514b67;font:650 13px/1.3 MPSans,sans-serif}
+.mp-langs{display:flex;gap:8px}
+.mp-langs button,.mp-langs a{background:none;border:0;border-bottom:1px solid transparent;color:#171719;min-width:42px;min-height:42px;display:flex;justify-content:center;align-items:center;padding:8px 10px;text-decoration:none;font:650 14px/1.3 MPSans,sans-serif;cursor:pointer}
+.mp-langs [aria-current="true"]{color:#2923b5;border-bottom-color:#2923b5}
+.mp-contact{color:#2923b5!important;font:650 14px/1.4 MPSans,sans-serif;border-bottom:1px solid #2923b5}
+@media(max-width:790px){
+ .mp-shell.mp-ready{width:calc(100% - 28px)!important;min-height:67px!important;height:67px!important;margin:auto!important;padding:0!important;display:grid!important;grid-template-columns:minmax(43px,1fr) auto minmax(43px,1fr)!important;gap:5px!important;align-items:center!important;overflow:visible!important}
+ .mp-shell.mp-ready>.mp-original-nav,.mp-shell.mp-ready>.mp-original-lang,.mp-shell.mp-ready>.mp-pulse-right,.mp-shell.mp-ready>.mp-old-app{display:none!important}
+ .mp-shell.mp-ready>.mp-original-brand{grid-column:2!important;grid-row:1!important;justify-self:center!important;display:flex!important;gap:7px!important;align-items:center!important;min-width:0!important;white-space:nowrap!important;font:600 29px/1 MPSerif,Georgia,serif!important;letter-spacing:-.07em!important}
+ .mp-shell.mp-ready>.mp-original-brand img{width:31px!important;height:31px!important;object-fit:contain!important}
+ .mp-shell.mp-ready>.mp-original-brand .wordmark,.mp-shell.mp-ready>.mp-original-brand b{font:600 29px/1 MPSerif,Georgia,serif!important;letter-spacing:-.07em!important}
+ .mp-shell.mp-ready>.mp-original-brand span:not(.wordmark):last-child{font:inherit}
+ .mp-shell.mp-ready>.mp-original-brand .mp-hide-word{display:none!important}
+ .mp-trigger{grid-column:1;grid-row:1;justify-self:start;display:flex;flex-direction:column;justify-content:center;gap:4px;width:44px;height:44px;padding:7px 6px;background:none;border:0;cursor:pointer}
+ .mp-trigger span{display:block;width:23px;height:1.8px;background:#171719}
+ .mp-trigger span:last-child{width:15px;background:#2923b5}
+ .mp-header-app{grid-column:3;grid-row:1;justify-self:end;display:inline-flex!important;align-items:center;justify-content:center;min-height:39px;padding:8px 12px;background:#2923b5;color:#fff!important;text-decoration:none;font:700 13px/1.2 MPSans,sans-serif!important}
+ .mp-old-utility{display:none!important}
+}
+@media(max-width:360px){.mp-top,.mp-scroll,.mp-footer{padding-left:18px;padding-right:18px}.mp-links a{min-height:55px;padding:13px 0}.mp-brief{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.mp-menu[open]{animation:none}}
+/* Quarterly uses the original cover without a distracting coloured frame. */
+[data-prisma-page="quarterly"] .cover-stage{background:transparent!important;padding:0!important;align-self:start}
+[data-prisma-page="quarterly"] .cover{width:min(100%,320px);height:auto;box-shadow:4px 7px 18px #17171922;border:1px solid #c3beb7}
+@media(max-width:760px){[data-prisma-page="quarterly"] .cover{max-width:185px}}
+/* Neutralize legacy secondary-page button defaults inside the shared menu. */
+.mp-menu .mp-close,.mp-menu .mp-langs button,.mp-shell.mp-ready>.mp-trigger{background:transparent!important;color:#171719!important;box-shadow:none!important;border:0!important}
+.mp-menu .mp-langs button{border-bottom:1px solid transparent!important}
+.mp-menu .mp-langs button[aria-current="true"]{color:#2923b5!important;border-bottom-color:#2923b5!important}
