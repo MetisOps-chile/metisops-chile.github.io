@@ -17,11 +17,9 @@ function render(){
     const s = by[k], r = read(hist, s); if (!r) return "";
     return `<dt>${t(k)}</dt><dd>${num(r.v, s.d)}</dd>`;
   }).join("");
-  if (estado){
-    document.getElementById("ed-date").textContent = date(estado.edicion);
-    const ok = estado.series.filter(x => x.estado === "al_dia").length;
-    document.getElementById("ed-state").textContent = `${ok}/${estado.series.length} ${t("p_ok")}`;
-  }
+  const all = S.map(s => read(hist, s)).filter(Boolean);
+  document.getElementById("ed-date").textContent = date((estado && estado.edicion) || all.map(r => r.date).sort().pop());
+  document.getElementById("ed-state").textContent = `${all.filter(r => !r.late).length}/${all.length} ${t("p_ok")}`;
 }
 async function load(){
   try { [hist, estado] = await Promise.all([Prisma.getJSON("/pulse/data/historial.json"), Prisma.getJSON("/pulse/data/estado.json").catch(() => null)]); } catch(e) {}
