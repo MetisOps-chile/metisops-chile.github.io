@@ -45,9 +45,9 @@
     "en": "Brent crude",
     "pt": "Petróleo Brent"
    },
-   "valor": 89.89,
-   "fecha": "2026-12-07",
-   "fuente": "Reuters, ICE"
+   "valor": 84.78,
+   "fecha": "2026-12-14",
+   "fuente": "ICE vía Newsquawk"
   },
   {
    "nombre": {
@@ -55,9 +55,9 @@
     "en": "WTI crude",
     "pt": "Petróleo WTI"
    },
-   "valor": 81.59,
-   "fecha": "2026-12-07",
-   "fuente": "Reuters, NYMEX"
+   "valor": 77.52,
+   "fecha": "2026-12-14",
+   "fuente": "NYMEX vía Newsquawk"
   },
   {
    "nombre": {
@@ -65,9 +65,9 @@
     "en": "Gold",
     "pt": "Ouro"
    },
-   "valor": 3777.3,
-   "fecha": "2026-12-07",
-   "fuente": "Kitco"
+   "valor": 3658.0,
+   "fecha": "2026-12-16",
+   "fuente": "MeltValue (cierre spot Nueva York)"
   },
   {
    "nombre": {

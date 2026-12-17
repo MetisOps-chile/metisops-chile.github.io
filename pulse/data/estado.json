@@ -1,25 +1,21 @@
 {
- "generado": "2026-12-17T08:18:12Z",
+ "generado": "2026-12-17T08:26:29Z",
  "edicion": "2026-12-17",
  "atrasados": [
-  "S&P 500",
   "IPSA",
-  "Petróleo Brent",
-  "Petróleo WTI",
-  "Oro",
   "Litio",
   "Flete WCI",
   "Noticias"
  ],
  "errores": [
+  "mindicador.cl: mindicador: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
   "SP500: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)",
   "brent: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)",
-  "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)"
+  "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)",
+  "open.er-api.com: erapi: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "CoinGecko: coingecko: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
  ],
- "cambios": [
-  "tipos de cambio: 2026-12-16",
-  "btc: 45847277 CLP (2026-12-17)"
- ],
+ "cambios": [],
  "series": [
   {
    "serie": "Dólar observado",
@@ -55,35 +51,35 @@
   },
   {
    "serie": "S&P 500",
-   "fecha": "2026-12-07",
-   "dias": 10,
+   "fecha": "2026-12-15",
+   "dias": 2,
    "umbral_dias": 5,
-   "fuente": "AP vía KRMG",
-   "estado": "atrasado"
+   "fuente": "AP vía La Nación",
+   "estado": "al_dia"
   },
   {
    "serie": "IPSA",
-   "fecha": null,
-   "dias": null,
+   "fecha": "2026-12-10",
+   "dias": 7,
    "umbral_dias": 5,
-   "fuente": "sin fuente pública",
-   "estado": "sin_dato"
+   "fuente": "Bolsa de Santiago vía Emol",
+   "estado": "atrasado"
   },
   {
    "serie": "Petróleo Brent",
-   "fecha": "2026-12-07",
-   "dias": 10,
+   "fecha": "2026-12-14",
+   "dias": 3,
    "umbral_dias": 5,
-   "fuente": "Reuters, ICE",
-   "estado": "atrasado"
+   "fuente": "ICE vía Newsquawk",
+   "estado": "al_dia"
   },
   {
    "serie": "Petróleo WTI",
-   "fecha": "2026-12-07",
-   "dias": 10,
+   "fecha": "2026-12-14",
+   "dias": 3,
    "umbral_dias": 5,
-   "fuente": "Reuters, NYMEX",
-   "estado": "atrasado"
+   "fuente": "NYMEX vía Newsquawk",
+   "estado": "al_dia"
   },
   {
    "serie": "Bitcoin",
@@ -103,11 +99,11 @@
   },
   {
    "serie": "Oro",
-   "fecha": "2026-12-07",
-   "dias": 10,
+   "fecha": "2026-12-16",
+   "dias": 1,
    "umbral_dias": 5,
-   "fuente": "Kitco",
-   "estado": "atrasado"
+   "fuente": "MeltValue (cierre spot Nueva York)",
+   "estado": "al_dia"
   },
   {
    "serie": "Litio",
