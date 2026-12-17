@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T08:15:51Z",
+ "generado": "2026-12-17T08:18:12Z",
  "edicion": "2026-12-17",
  "atrasados": [
   "S&P 500",
@@ -12,15 +12,13 @@
   "Noticias"
  ],
  "errores": [
-  "SP500: stooq: sin datos",
-  "IPSA: stooq: sin datos",
-  "brent: stooq: sin datos",
-  "wti: stooq: sin datos",
-  "oro: stooq: sin datos"
+  "SP500: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)",
+  "brent: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)",
+  "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)"
  ],
  "cambios": [
   "tipos de cambio: 2026-12-16",
-  "btc: 45781949 CLP (2026-12-17)"
+  "btc: 45847277 CLP (2026-12-17)"
  ],
  "series": [
   {
