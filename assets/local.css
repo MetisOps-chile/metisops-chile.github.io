@@ -1,0 +1,10 @@
+[data-local-clock]{display:flex;align-items:center;gap:15px;justify-content:space-between;font-variant-numeric:tabular-nums}.local-clock-time,.local-weather>div{display:flex;flex-direction:column;gap:3px}.local-clock-time small,.local-weather small{font-size:10px;line-height:1.25;opacity:.8}.local-clock-time strong,.local-weather strong{font-size:24px;line-height:1;font-weight:750;letter-spacing:-.055em}.local-weather{display:flex;gap:7px;align-items:center;justify-content:flex-end}.weather-symbol{font-size:24px;line-height:1}.local-weather>div{min-width:0}
+
+/* Secondary utility: quiet visual hierarchy, consistent across the three previews. */
+.local-compact[data-local-clock]{gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:8px 0;border-top:1px solid #17171928;border-bottom:1px solid #17171928;background:transparent;color:#4c4952}
+.local-compact .local-clock-time,.local-compact .local-weather>div{gap:3px}
+.local-compact .local-clock-time strong,.local-compact .local-weather strong{font-size:15px;letter-spacing:0;font-weight:700;color:#171719}
+.local-compact .local-clock-time small,.local-compact .local-weather small{font-size:12px;line-height:1.25;opacity:1}
+.local-compact .weather-symbol{font-size:17px;color:#5f5b64}
+.local-compact .local-weather{gap:6px;justify-content:flex-end}
+@media(max-width:360px){.local-compact[data-local-clock]{gap:8px}.local-compact .local-weather{justify-content:flex-start}}
