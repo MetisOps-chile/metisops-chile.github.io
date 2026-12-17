@@ -1,0 +1,53 @@
+name: Pulse data update
+# Actualiza los datos que leen www.metisops.cl/pulse/ y la app Android (mismos archivos).
+# Frecuencia según las fuentes: Banco Central / mindicador (día hábil, mañana), FRED (cierre de EE. UU.),
+# CoinGecko y tipos de cambio (continuo). Tres pasadas al día; solo hace commit si algo cambió.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 12,16,23 * * *'   # 09:17, 13:17 y 20:17 en Chile (verano)
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/pulse-data.yml'
+      - 'tools/pulse_update.py'
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: pulse-data-${{ github.ref_name }}
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Actualizar datos y estado
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python tools/pulse_update.py | tee "$RUNNER_TEMP/result.json"
+      - name: Publicar si hay cambios
+        run: |
+          git add data.json pulse/data/mercados.json pulse/data/historial.json pulse/data/estado.json
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git -c user.name='metisops-pulse[bot]' -c user.email='actions@users.noreply.github.com' commit -m "Pulse: actualización automática de datos $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -q origin "$GITHUB_REF_NAME" && git push origin HEAD:"$GITHUB_REF_NAME" && exit 0; sleep 10; done
+          exit 1
+      - name: Alerta de datos atrasados (issue)
+        if: github.ref_name == 'main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          late=$(python -c "import json;e=json.load(open('pulse/data/estado.json'));print(', '.join(e['atrasados']))")
+          errs=$(python -c "import json;e=json.load(open('pulse/data/estado.json'));print('; '.join(e['errores']))")
+          num=$(gh issue list --label pulse-datos --state open --json number --jq '.[0].number' 2>/dev/null || true)
+          if [ -n "$late$errs" ]; then
+            gh label create pulse-datos --color D93F0B --description "Alertas automáticas de datos de Pulse" 2>/dev/null || true
+            body=$(printf 'Revisión automática %s\n\nSeries atrasadas: %s\n\nErrores de fuentes: %s\n\nDetalle: pulse/data/estado.json' "$(date -u +%FT%TZ)" "${late:-ninguna}" "${errs:-ninguno}")
+            if [ -n "$num" ]; then gh issue comment "$num" --body "$body"; else gh issue create --title "Pulse: datos atrasados o fuentes con error" --label pulse-datos --body "$body"; fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "Todas las series están al día."
+          fi
