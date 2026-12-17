@@ -1,0 +1,180 @@
+{
+ "generado": "2026-12-17T08:13:35Z",
+ "edicion": "2026-12-17",
+ "atrasados": [
+  "S&P 500",
+  "IPSA",
+  "Oro",
+  "Litio",
+  "Flete WCI",
+  "Noticias"
+ ],
+ "errores": [
+  "FRED SP500: sp500: HTTP Error 403: Forbidden",
+  "FRED brent: brent: HTTP Error 403: Forbidden",
+  "FRED wti: wti: HTTP Error 403: Forbidden"
+ ],
+ "cambios": [
+  "dolar: 1009.79 (2026-12-17)",
+  "euro: 1077.68 (2026-12-17)",
+  "uf: 41566.06 (2026-12-17)",
+  "tpm: 4.75 (2026-12-17)",
+  "libra_cobre: 5.24 (2026-12-17)",
+  "tipos de cambio: 2026-12-16",
+  "btc: 45739521 CLP (2026-12-17)"
+ ],
+ "series": [
+  {
+   "serie": "Dólar observado",
+   "fecha": "2026-12-17",
+   "dias": 0,
+   "umbral_dias": 4,
+   "fuente": "mindicador.cl (BCCh)",
+   "estado": "al_dia"
+  },
+  {
+   "serie": "Euro",
+   "fecha": "2026-12-17",
+   "dias": 0,
+   "umbral_dias": 4,
+   "fuente": "mindicador.cl (BCCh)",
+   "estado": "al_dia"
+  },
+  {
+   "serie": "UF",
+   "fecha": "2026-12-17",
+   "dias": 0,
+   "umbral_dias": 3,
+   "fuente": "mindicador.cl",
+   "estado": "al_dia"
+  },
+  {
+   "serie": "Cobre",
+   "fecha": "2026-12-17",
+   "dias": 0,
+   "umbral_dias": 5,
+   "fuente": "mindicador.cl (Cochilco)",
+   "estado": "al_dia"
+  },
+  {
+   "serie": "S&P 500",
+   "fecha": "2026-12-07",
+   "dias": 10,
+   "umbral_dias": 5,
+   "fuente": "FRED",
+   "estado": "atrasado"
+  },
+  {
+   "serie": "IPSA",
+   "fecha": null,
+   "dias": null,
+   "umbral_dias": 5,
+   "fuente": "sin fuente pública verificable",
+   "estado": "sin_dato"
+  },
+  {
+   "serie": "Petróleo Brent",
+   "fecha": "2026-12-07",
+   "dias": 10,
+   "umbral_dias": 12,
+   "fuente": "EIA vía FRED",
+   "estado": "al_dia"
+  },
+  {
+   "serie": "Petróleo WTI",
+   "fecha": "2026-12-07",
+   "dias": 10,
+   "umbral_dias": 12,
+   "fuente": "EIA vía FRED",
+   "estado": "al_dia"
+  },
+  {
+   "serie": "Bitcoin",
+   "fecha": "2026-12-17",
+   "dias": 0,
+   "umbral_dias": 2,
+   "fuente": "CoinGecko",
+   "estado": "al_dia"
+  },
+  {
+   "serie": "Monedas",
+   "fecha": "2026-12-16",
+   "dias": 1,
+   "umbral_dias": 4,
+   "fuente": "open.er-api.com",
+   "estado": "al_dia"
+  },
+  {
+   "serie": "Oro",
+   "fecha": "2026-12-07",
+   "dias": 10,
+   "umbral_dias": 5,
+   "fuente": "carga editorial",
+   "estado": "atrasado"
+  },
+  {
+   "serie": "Litio",
+   "fecha": "2026-12-08",
+   "dias": 9,
+   "umbral_dias": 7,
+   "fuente": "carga editorial",
+   "estado": "atrasado"
+  },
+  {
+   "serie": "Flete WCI",
+   "fecha": "2026-12-03",
+   "dias": 14,
+   "umbral_dias": 10,
+   "fuente": "carga editorial (Drewry, semanal)",
+   "estado": "atrasado"
+  },
+  {
+   "serie": "UTM",
+   "fecha": "2026-12-01",
+   "dias": 16,
+   "umbral_dias": 40,
+   "fuente": "mindicador.cl",
+   "estado": "al_dia"
+  },
+  {
+   "serie": "IPC",
+   "fecha": "2026-11-01",
+   "dias": 46,
+   "umbral_dias": 75,
+   "fuente": "mindicador.cl (INE)",
+   "estado": "al_dia"
+  },
+  {
+   "serie": "TPM",
+   "fecha": "2026-12-17",
+   "dias": 0,
+   "umbral_dias": 120,
+   "fuente": "mindicador.cl (BCCh)",
+   "estado": "al_dia"
+  },
+  {
+   "serie": "Imacec",
+   "fecha": "2026-10-01",
+   "dias": 77,
+   "umbral_dias": 80,
+   "fuente": "mindicador.cl (BCCh)",
+   "estado": "al_dia"
+  },
+  {
+   "serie": "Desempleo",
+   "fecha": "2026-10-01",
+   "dias": 77,
+   "umbral_dias": 80,
+   "fuente": "mindicador.cl (INE)",
+   "estado": "al_dia"
+  },
+  {
+   "serie": "Noticias",
+   "fecha": "2026-12-07",
+   "dias": 10,
+   "umbral_dias": 3,
+   "fuente": "carga editorial",
+   "estado": "atrasado"
+  }
+ ]
+}
