@@ -175,6 +175,29 @@
  ],
  "news": [
   {
+   "fecha": "2026-12-18",
+   "fuente": "MetisOps Insights",
+   "url": "https://www.metisops.cl/insights/las-manos-que-mueven-el-mundo.html",
+   "tema": {
+    "es": "Economía · Trabajo y migración",
+    "en": "Economy · Labour and migration",
+    "zh": "经济 · 劳动与移民",
+    "pt": "Economia · Trabalho e migração"
+   },
+   "titular": {
+    "es": "Las manos que mueven el mundo.",
+    "en": "The hands that move the world.",
+    "zh": "推动世界 前行的双手。",
+    "pt": "As mãos que movem o mundo."
+   },
+   "resumen": {
+    "es": "La economía global depende de millones de personas cuyo trabajo muchas veces permanece invisible.",
+    "en": "The global economy depends on millions of people whose work often remains invisible.",
+    "zh": "全球经济依靠数以百万计的劳动者，而他们的贡献往往不为人所见。",
+    "pt": "A economia global depende de milhões de pessoas cujo trabalho muitas vezes permanece invisível."
+   }
+  },
+  {
    "fecha": "2026-12-07",
    "fuente": "Reuters (vía Longbridge)",
    "url": "https://longbridge.com/en/news/307996841",
@@ -654,3 +677,4 @@
   }
  ]
 }
+
