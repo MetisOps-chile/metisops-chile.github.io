@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "fallback": {
   "dolar": {
-   "valor": 1009.79,
-   "fecha": "2026-12-17"
+   "valor": 1012.7,
+   "fecha": "2026-12-18"
   },
   "euro": {
-   "valor": 1077.68,
-   "fecha": "2026-12-17"
+   "valor": 1084.96,
+   "fecha": "2026-12-18"
   },
   "uf": {
-   "valor": 41566.06,
-   "fecha": "2026-12-17"
+   "valor": 41574.08,
+   "fecha": "2026-12-18"
   },
   "utm": {
    "valor": 72802,
@@ -23,11 +23,11 @@
   },
   "tpm": {
    "valor": 4.75,
-   "fecha": "2026-12-17"
+   "fecha": "2026-12-18"
   },
   "libra_cobre": {
-   "valor": 5.24,
-   "fecha": "2026-12-17"
+   "valor": 5.25,
+   "fecha": "2026-12-18"
   },
   "imacec": {
    "valor": -1.7,
@@ -165,7 +165,7 @@
   },
   {
    "codigo": "BTC",
-   "clp": 45545369,
+   "clp": 46160242,
    "moneda": {
     "es": "Bitcoin",
     "en": "Bitcoin",
@@ -677,4 +677,3 @@
   }
  ]
 }
-

@@ -1,6 +1,6 @@
 {
  "nota": "Índices bursátiles para el monitor de mercados. Valores de cierre verificados en la fuente indicada; null cuando aún no hay fuente pública verificable.",
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "indices": [
   {
    "id": "ipsa",
