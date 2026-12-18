@@ -12,7 +12,22 @@
 .hero.feature-migrants .btn.outline-light{background:transparent;color:#171719;border-color:#171719}
 #insights .insight-main img{object-fit:cover;object-position:center}
 @media(max-width:760px){.hero.feature-migrants{display:flex;flex-direction:column;min-height:auto;align-items:stretch}.hero.feature-migrants .cover-img{position:relative;width:100%;height:auto;max-height:50vh;object-fit:contain;order:0}.hero.feature-migrants .hero-shade{display:none}.hero.feature-migrants .hero-content{width:calc(100% - 40px);padding:14px 0 35px;order:1}.hero.feature-migrants h1{max-width:100%;font-size:clamp(45px,10vw,72px);margin:9px 0 16px}.hero.feature-migrants .hero-description{max-width:100%;font-size:16px;margin:0 0 22px}.hero.feature-migrants .hero-eyebrow{max-width:100%}}
-</style><style>.mobile-downloads{display:flex;flex-wrap:wrap;gap:18px 14px;width:100%;align-items:flex-start}.mobile-download-option{display:flex;flex-direction:column;align-items:flex-start;gap:7px;max-width:100%}.mobile-copy .mobile-download-option small{font-size:12px;margin:0}.mobile-ios-button{border-color:var(--ink);background:transparent;color:var(--ink)}.mobile-ios-button:hover{background:var(--ink);color:var(--paper)}@media(max-width:480px){.mobile-downloads{gap:15px}.mobile-download-option{flex:1 1 100%}.mobile-download-option .btn{width:100%}}</style></head>
+</style><style>.mobile-downloads{display:flex;flex-wrap:wrap;gap:18px 14px;width:100%;align-items:flex-start}.mobile-download-option{display:flex;flex-direction:column;align-items:flex-start;gap:7px;max-width:100%}.mobile-copy .mobile-download-option small{font-size:12px;margin:0}.mobile-ios-button{border-color:var(--ink);background:transparent;color:var(--ink)}.mobile-ios-button:hover{background:var(--ink);color:var(--paper)}@media(max-width:480px){.mobile-downloads{gap:15px}.mobile-download-option{flex:1 1 100%}.mobile-download-option .btn{width:100%}}</style><style>
+/* Mobile — photographic product artwork, responsive and without simulated quotes. */
+.mobile-section{grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);min-height:0;align-items:stretch}
+.mobile-section .mobile-copy{padding:clamp(30px,4.7vw,68px);min-width:0}
+.mobile-section .mobile-copy h2{max-width:12ch;text-wrap:balance}
+.mobile-section .mobile-product-photo{position:relative;margin:0;padding:0;min-width:0;max-height:none;display:block;min-height:400px;background:#c7bada;overflow:hidden}
+.mobile-section .mobile-product-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:57% center}
+@media(max-width:790px){
+ .mobile-section{grid-template-columns:minmax(0,1fr)}
+ .mobile-section .mobile-copy{padding:32px 27px 29px}
+ .mobile-section .mobile-copy h2{max-width:none;font-size:clamp(39px,9vw,55px)}
+ .mobile-section .mobile-product-photo{min-height:0;aspect-ratio:1500 / 938}
+ .mobile-section .mobile-product-photo img{object-fit:contain;object-position:center}
+}
+@media(max-width:360px){.mobile-section .mobile-copy{padding:26px 20px}}
+</style></head>
 <body>
 <a class="skip" href="#main" data-t="skip">Saltar al contenido</a>
 <header class="header" id="top">
@@ -126,7 +141,7 @@
  <div class="utility frame"><div data-local-clock class="local-compact"></div></div>
  <section class="mobile-section frame" id="mobile">
    <div class="mobile-copy"><p class="eyebrow" data-t="appKicker">MetisOps Mobile · Android / iOS</p><h2 data-t="appTitle">Pulse, siempre contigo.</h2><p data-t="appDesc">Mercados, indicadores y análisis. En tu bolsillo.</p><div class="mobile-downloads"><div class="mobile-download-option"><a href="/descargar/" class="btn dark" data-t="appButton">Descargar para Android</a><small data-t="appVersion">Android · Versión oficial 0.5.0</small></div><div class="mobile-download-option"><a href="/descargar/#ios" class="btn mobile-ios-button" data-t="appIOS">iPhone y iPad</a><small data-t="appIOSStatus">iOS · En preparación</small></div></div></div>
-   <div class="app-visual" aria-hidden="true"><div class="app-phone"><div class="phone-top"><img src="assets/logo.png" alt=""><strong>Pulse</strong><span>●</span></div><div class="phone-market"><span>USD/CLP</span><strong data-val="usd">—</strong><div class="phone-rule"></div><span data-t="copper">Cobre</span><strong data-val="copper">—</strong></div><div class="phone-photo"><img src="assets/santiago.webp" alt=""></div><div class="phone-bottom"><span>Pulse</span><span>Analytics</span><span>Daily</span></div></div></div>
+   <figure class="app-visual mobile-product-photo" aria-hidden="true"><img src="assets/mobile-devices.webp" width="1500" height="938" alt="" loading="lazy" decoding="async"></figure>
  </section>
  <section class="contact-section frame" id="contacto" aria-labelledby="contactTitle">
   <div class="contact-intro">
