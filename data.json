@@ -93,7 +93,7 @@
  "fx": [
   {
    "codigo": "EUR",
-   "clp": 1083.56,
+   "clp": 1083.15,
    "moneda": {
     "es": "Euro",
     "en": "Euro",
@@ -102,7 +102,7 @@
   },
   {
    "codigo": "GBP",
-   "clp": 1294.97,
+   "clp": 1294.8,
    "moneda": {
     "es": "Libra esterlina",
     "en": "British pound",
@@ -111,7 +111,7 @@
   },
   {
    "codigo": "BRL",
-   "clp": 178.71,
+   "clp": 178.68,
    "moneda": {
     "es": "Real brasileño",
     "en": "Brazilian real",
@@ -120,7 +120,7 @@
   },
   {
    "codigo": "CNY",
-   "clp": 151.02,
+   "clp": 150.95,
    "moneda": {
     "es": "Yuan chino",
     "en": "Chinese yuan",
@@ -129,7 +129,7 @@
   },
   {
    "codigo": "PEN",
-   "clp": 291.73,
+   "clp": 291.78,
    "moneda": {
     "es": "Sol peruano",
     "en": "Peruvian sol",
@@ -138,7 +138,7 @@
   },
   {
    "codigo": "MXN",
-   "clp": 50.51,
+   "clp": 50.48,
    "moneda": {
     "es": "Peso mexicano",
     "en": "Mexican peso",
@@ -147,7 +147,7 @@
   },
   {
    "codigo": "JPY",
-   "clp": 6.2672,
+   "clp": 6.2667,
    "moneda": {
     "es": "Yen japonés",
     "en": "Japanese yen",
@@ -165,7 +165,7 @@
   },
   {
    "codigo": "BTC",
-   "clp": 47727121,
+   "clp": 47575205,
    "moneda": {
     "es": "Bitcoin",
     "en": "Bitcoin",
