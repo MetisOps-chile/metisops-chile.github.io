@@ -1,0 +1,40 @@
+name: MetisOps editorial feed
+# Una portada web aprobada alimenta la app. No lee Instagram ni toca datos de mercado.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'prisma-featured.js'
+      - 'tools/sync_editorial.py'
+      - '.github/workflows/editorial-feed.yml'
+permissions:
+  contents: write
+concurrency:
+  group: metisops-editorial-feed
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Actualizar feed desde la portada publicada
+        run: |
+          set -eu
+          for retry in 1 2 3; do
+            git reset --hard origin/main
+            python tools/sync_editorial.py
+            git diff --check
+            if git diff --quiet -- data.json; then exit 0; fi
+            git add data.json
+            git -c user.name='metisops-editorial[bot]' -c user.email='actions@users.noreply.github.com' commit -m 'MetisOps: sincroniza la portada con Pulse y Mobile'
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+          done
+          exit 1
