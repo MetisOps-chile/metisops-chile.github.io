@@ -175,6 +175,46 @@
  ],
  "news": [
   {
+   "fecha": "2026-12-23",
+   "fuente": "MetisOps Insights",
+   "url": "https://www.metisops.cl/insights/el-cobre-valio-mas.html",
+   "tema": {
+    "es": "Minería · Economía",
+    "en": "Mining · Economy",
+    "zh": "矿业 · 经济"
+   },
+   "titular": {
+    "es": "El año en que el cobre valió más y Chile produjo menos.",
+    "en": "The year copper prices rose and Chile produced less.",
+    "zh": "铜价上涨、智利铜产量下降的一年。"
+   },
+   "resumen": {
+    "es": "Al 18 de diciembre, el precio del cobre promediaba US$6,09/lb. Cochilco proyectaba menor producción chilena en 2026.",
+    "en": "Through 18 December, copper averaged US$6.09/lb. Cochilco projected lower Chilean output for 2026.",
+    "zh": "截至12月18日，铜均价为每磅6.09美元。智利铜业委员会预计2026年智利铜产量下降。"
+   }
+  },
+  {
+   "fecha": "2026-12-21",
+   "fuente": "MetisOps Insights",
+   "url": "https://www.metisops.cl/insights/el-precio-invisible-del-cobre.html",
+   "tema": {
+    "es": "Minería · Gestión de riesgos",
+    "en": "Mining · Risk management",
+    "zh": "矿业 · 风险管理"
+   },
+   "titular": {
+    "es": "El precio invisible del cobre.",
+    "en": "The hidden cost of copper.",
+    "zh": "铜的隐形成本。"
+   },
+   "resumen": {
+    "es": "¿Cuánto cuesta realmente producir una tonelada de cobre?",
+    "en": "What does it really cost to produce a tonne of copper?",
+    "zh": "生产一吨铜的实际成本是多少？"
+   }
+  },
+  {
    "fecha": "2026-12-18",
    "fuente": "MetisOps Insights",
    "url": "https://www.metisops.cl/insights/las-manos-que-mueven-el-mundo.html",
