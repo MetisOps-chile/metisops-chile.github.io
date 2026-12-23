@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "fallback": {
   "dolar": {
    "valor": 1005.62,
@@ -93,7 +93,7 @@
  "fx": [
   {
    "codigo": "EUR",
-   "clp": 1083.61,
+   "clp": 1074.87,
    "moneda": {
     "es": "Euro",
     "en": "Euro",
@@ -102,7 +102,7 @@
   },
   {
    "codigo": "GBP",
-   "clp": 1294.25,
+   "clp": 1284.56,
    "moneda": {
     "es": "Libra esterlina",
     "en": "British pound",
@@ -111,7 +111,7 @@
   },
   {
    "codigo": "BRL",
-   "clp": 178.48,
+   "clp": 177.48,
    "moneda": {
     "es": "Real brasileño",
     "en": "Brazilian real",
@@ -120,7 +120,7 @@
   },
   {
    "codigo": "CNY",
-   "clp": 150.89,
+   "clp": 149.62,
    "moneda": {
     "es": "Yuan chino",
     "en": "Chinese yuan",
@@ -129,7 +129,7 @@
   },
   {
    "codigo": "PEN",
-   "clp": 291.69,
+   "clp": 288.27,
    "moneda": {
     "es": "Sol peruano",
     "en": "Peruvian sol",
@@ -138,7 +138,7 @@
   },
   {
    "codigo": "MXN",
-   "clp": 50.72,
+   "clp": 50.31,
    "moneda": {
     "es": "Peso mexicano",
     "en": "Mexican peso",
@@ -147,7 +147,7 @@
   },
   {
    "codigo": "JPY",
-   "clp": 6.2638,
+   "clp": 6.2133,
    "moneda": {
     "es": "Yen japonés",
     "en": "Japanese yen",
@@ -156,7 +156,7 @@
   },
   {
    "codigo": "ARS",
-   "clp": 0.6221,
+   "clp": 0.617,
    "moneda": {
     "es": "Peso argentino",
     "en": "Argentine peso",
@@ -165,7 +165,7 @@
   },
   {
    "codigo": "BTC",
-   "clp": 45956759,
+   "clp": 48147276,
    "moneda": {
     "es": "Bitcoin",
     "en": "Bitcoin",
