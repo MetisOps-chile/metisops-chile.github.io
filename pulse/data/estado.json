@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T03:19:04Z",
+ "generado": "2026-12-23T18:58:14Z",
  "edicion": "2026-12-23",
  "atrasados": [
   "S&P 500",
@@ -14,13 +14,14 @@
   "Noticias"
  ],
  "errores": [
+  "mindicador.cl: mindicador: The read operation timed out",
   "SP500: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)",
   "brent: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)",
   "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)"
  ],
  "cambios": [
   "tipos de cambio: 2026-12-22",
-  "btc: 48147276 CLP (2026-12-23)"
+  "btc: 47539190 CLP (2026-12-23)"
  ],
  "series": [
   {
