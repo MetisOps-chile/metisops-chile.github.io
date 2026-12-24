@@ -1,26 +1,27 @@
-/* MetisOps featured publication · 2026-12-23 */
+/* MetisOps featured publication · 2026-12-24 */
 window.METIS_FEATURED={
-  "image": "/assets/editorial/2026-12-23/cobre-balance.svg",
-  "article": "/insights/el-cobre-valio-mas.html",
+  "image": "/assets/editorial/2026-12-24/navidad-10.svg",
+  "article": "/insights/la-navidad-del-10.html",
   "copy": {
     "es": {
-      "heroKicker": "23 de diciembre de 2026 · Minería y economía",
-      "featureTitle": "El cobre valió más",
-      "featureSubtitle": "Chile produjo menos.",
-      "heroDesc": "Al 18 de diciembre, el precio del cobre promediaba US$6,09/lb. Cochilco proyectaba menor producción chilena en 2026.",
+      "heroKicker": "24 de diciembre de 2026 · Economía y trabajo",
+      "featureTitle": "La Navidad",
+      "featureSubtitle": "del 10%.",
+      "heroDesc": "En agosto–octubre de 2026, el desempleo en Chile llegó al 10,0%, con 1.036.291 personas desocupadas, según el INE.",
       "featureRead": "Leer análisis",
-      "photoNote": "Ilustración conceptual · MetisOps",
-      "tech": "Minería · Economía",
-      "insight1": "El año en que el cobre valió más y Chile produjo menos.",
+      "photoNote": "Gráfica editorial · MetisOps · Fuente: INE",
+      "tech": "Economía · Trabajo",
+      "insight1": "La Navidad del 10%.",
       "featureDialogKicker": "MetisOps Insights · Lectura diaria",
       "featureSources": "Fuentes y lectura",
       "featureSocial": "Ver publicaciones de MetisOps",
       "closeFeature": "Cerrar historia",
-      "alt": "Ilustración conceptual: cobre y capacidad productiva",
+      "alt": "10% de desempleo en Chile, trimestre agosto–octubre de 2026",
       "paragraphs": [
-        "Hasta el 18 de diciembre de 2026, el cobre promediaba US$6,09 por libra, un 35,9% por encima de igual período de 2025, según Cochilco.",
-        "En su informe del tercer trimestre, Cochilco proyectó que la producción chilena cerraría 2026 en 4,94 millones de toneladas, un 8,4% menos que el año anterior. Entre enero y septiembre se habían registrado 3,63 millones de toneladas, un 8,5% menos interanual. La estimación anual aún no es un cierre definitivo.",
-        "Un precio más alto no sustituye la capacidad de producir. La continuidad operacional, la inversión y la productividad son centrales para sostener la contribución de la minería a la economía chilena."
+        "En el trimestre móvil agosto–octubre de 2026, el INE estimó una tasa de desempleo de 10,0% en Chile: 1.036.291 personas desocupadas. La tasa subió 1,6 puntos porcentuales respecto al mismo período de 2025. El boletín se publicó el 27 de noviembre; no mide la semana de Navidad.",
+        "A esa presión sobre el empleo se suma el aumento del costo de vida: en noviembre, el IPC acumulaba una variación de 4,8% en doce meses.",
+        "La encuesta navideña de la Cámara Nacional de Comercio (692 personas) situó el presupuesto promedio para regalos en $117.300, 5,4% inferior al de 2025 en términos nominales. Un 43% de los encuestados anticipaba gastar menos y un 87% planeaba comprar regalos. Se trata de intenciones declaradas, no de ventas ya realizadas.",
+        "La publicación original de MetisOps explora la relación entre empleo, precios y el margen de los hogares para estas fiestas."
       ],
       "recentTitle": "Publicaciones recientes",
       "recentAI": "¿Qué empleos cambiará primero la IA en Chile?",
@@ -34,26 +35,29 @@ window.METIS_FEATURED={
       "recentDateOld": "21 dic 2026 · Minería y medio ambiente",
       "recentOld": "El precio invisible del cobre.",
       "recentDateHoliday": "22 dic 2026 · MetisOps",
-      "recentHoliday": "Felices fiestas."
+      "recentHoliday": "Felices fiestas.",
+      "recentDateCopper": "23 dic 2026 · Minería y economía",
+      "recentCopper": "El año en que el cobre valió más y Chile produjo menos."
     },
     "en": {
-      "heroKicker": "23 December 2026 · Mining and economy",
-      "featureTitle": "Copper prices rose",
-      "featureSubtitle": "Chile produced less.",
-      "heroDesc": "Through 18 December, copper averaged US$6.09/lb. Cochilco projected lower Chilean output for 2026.",
+      "heroKicker": "24 December 2026 · Economy and labour",
+      "featureTitle": "Christmas with",
+      "featureSubtitle": "10% unemployment.",
+      "heroDesc": "Chile’s unemployment rate reached 10.0% in August–October 2026, with 1,036,291 people unemployed, according to INE.",
       "featureRead": "Read analysis",
-      "photoNote": "Conceptual illustration · MetisOps",
-      "tech": "Mining · Economy",
-      "insight1": "The year copper prices rose and Chile produced less.",
+      "photoNote": "Editorial graphic · MetisOps · Source: INE",
+      "tech": "Economy · Labour",
+      "insight1": "A Christmas with 10% unemployment.",
       "featureDialogKicker": "MetisOps Insights · Daily reading",
       "featureSources": "Sources and further reading",
       "featureSocial": "View MetisOps publications",
       "closeFeature": "Close story",
-      "alt": "Conceptual illustration of copper and production capacity",
+      "alt": "10% unemployment in Chile, August–October 2026",
       "paragraphs": [
-        "Through 18 December 2026, copper averaged US$6.09 per pound, 35.9% higher than in the same period of 2025, according to Cochilco.",
-        "In its third-quarter outlook, Cochilco projected Chile’s 2026 output at 4.94 million tonnes, 8.4% below the previous year. Recorded output from January through September was 3.63 million tonnes, down 8.5% year on year. The annual projection is not a final result.",
-        "Higher prices are no substitute for production capacity. Operational continuity, investment and productivity are central to sustaining mining’s contribution to the Chilean economy."
+        "Chile’s national statistics institute (INE) measured unemployment at 10.0% in the August–October 2026 moving quarter, with 1,036,291 people unemployed. The rate rose 1.6 percentage points from the same period in 2025. The figures were released on 27 November and do not measure Christmas week.",
+        "Pressure on employment comes alongside rising living costs: consumer prices rose 4.8% year on year in November.",
+        "A Christmas survey of 692 people by the National Chamber of Commerce put the average gift budget at CLP 117,300, down 5.4% in nominal terms from 2025. Some 43% expected to spend less and 87% planned to buy gifts. These are stated intentions, not observed sales.",
+        "The original MetisOps post explores jobs, prices and the financial room households have for the holidays."
       ],
       "recentTitle": "Recent publications",
       "recentAI": "Which jobs will AI change first in Chile?",
@@ -67,26 +71,29 @@ window.METIS_FEATURED={
       "recentDateOld": "21 Dec 2026 · Mining and environment",
       "recentOld": "The hidden cost of copper.",
       "recentDateHoliday": "22 Dec 2026 · MetisOps",
-      "recentHoliday": "Happy holidays."
+      "recentHoliday": "Happy holidays.",
+      "recentDateCopper": "23 Dec 2026 · Mining and economy",
+      "recentCopper": "The year copper prices rose and Chile produced less."
     },
     "zh": {
-      "heroKicker": "2026年12月23日 · 矿业与经济",
-      "featureTitle": "铜价上涨",
-      "featureSubtitle": "智利产量下降。",
-      "heroDesc": "截至12月18日，铜均价为每磅6.09美元。智利铜业委员会预计2026年智利铜产量下降。",
+      "heroKicker": "2026年12月24日 · 经济与就业",
+      "featureTitle": "失业率达10%的",
+      "featureSubtitle": "圣诞节。",
+      "heroDesc": "智利国家统计局数据显示，2026年8月至10月，智利失业率达10.0%，失业人数为1,036,291人。",
       "featureRead": "阅读分析",
-      "photoNote": "概念插图 · MetisOps",
-      "tech": "矿业 · 经济",
-      "insight1": "铜价上涨、智利铜产量下降的一年。",
+      "photoNote": "编辑图表 · MetisOps · 来源：INE",
+      "tech": "经济 · 就业",
+      "insight1": "失业率达10%的圣诞节。",
       "featureDialogKicker": "MetisOps Insights · 每日阅读",
       "featureSources": "资料来源与延伸阅读",
       "featureSocial": "浏览 MetisOps 出版内容",
       "closeFeature": "关闭文章",
-      "alt": "铜与生产能力的概念插图",
+      "alt": "智利2026年8月至10月失业率为10%",
       "paragraphs": [
-        "据智利铜业委员会（Cochilco）数据，截至2026年12月18日，铜均价为每磅6.09美元，较2025年同期上涨35.9%。",
-        "该机构在第三季度报告中预测，2026年智利铜产量为494万吨，同比下降8.4%。1月至9月实际产量为363万吨，同比下降8.5%。全年数据仍是预测，并非最终统计。",
-        "价格上涨无法替代生产能力。运营连续性、投资和生产效率是维持矿业对智利经济贡献的关键。"
+        "据智利国家统计局（INE）数据，2026年8月至10月移动季度的失业率为10.0%，失业人数达1,036,291人，比2025年同期上升1.6个百分点。该公报于11月27日发布，并非圣诞节当周的数据。",
+        "劳动力市场承压的同时，生活成本也在上涨：11月消费者价格指数同比上涨4.8%。",
+        "智利全国商会针对692人的圣诞节调查显示，平均礼物预算为117,300智利比索，较2025年名义下降5.4%。43%的受访者预计减少支出，87%计划购买礼物。这些数字是消费意向，并非实际销售额。",
+        "MetisOps 的原始文章探讨就业、物价与家庭节日期间可支配的经济空间。"
       ],
       "recentTitle": "近期出版内容",
       "recentAI": "人工智能最先改变智利的哪些工作？",
@@ -100,21 +107,27 @@ window.METIS_FEATURED={
       "recentDateOld": "2026年12月21日 · 矿业与环境",
       "recentOld": "铜的隐形成本。",
       "recentDateHoliday": "2026年12月22日 · MetisOps",
-      "recentHoliday": "节日快乐。"
+      "recentHoliday": "节日快乐。",
+      "recentDateCopper": "2026年12月23日 · 矿业与经济",
+      "recentCopper": "铜价上涨、智利铜产量下降的一年。"
     }
   },
   "links": [
     [
-      "Cochilco · 14–18/12/2026",
-      "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-14-al-18-de-diciembre-de-2026/"
+      "INE · ENE 337 · 27/11/2026",
+      "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-337.pdf"
     ],
     [
-      "Cochilco · Q3 2026",
-      "https://www.cochilco.cl/web/cochilco-eleva-proyeccion-del-precio-del-cobre-a-us595-para-2027-2/"
+      "INE · IPC de noviembre 2026",
+      "https://www.ine.gob.cl/docs/default-source/%C3%ADndice-de-precios-al-consumidor/boletines/espa%C3%B1ol/2026/boletin-%C3%ADndice-de-precios-al-consumidor-noviembre-2026.pdf"
+    ],
+    [
+      "CNC · Encuesta Navidad 2026",
+      "https://cnc.cl/encuesta-navidad-cnc-2026-consumidores-mantienen-intencion-de-compra-pero-ajustan-presupuestos-y-priorizan-ofertas/"
     ],
     [
       "MetisOps · Instagram",
-      "https://www.instagram.com/p/DhTIfv7EaDH/"
+      "https://www.instagram.com/p/DhVsHs_kTt7/"
     ]
   ]
 };
