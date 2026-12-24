@@ -175,6 +175,26 @@
  ],
  "news": [
   {
+   "fecha": "2026-12-24",
+   "fuente": "MetisOps Insights",
+   "url": "https://www.metisops.cl/insights/la-navidad-del-10.html",
+   "tema": {
+    "es": "Economía · Trabajo",
+    "en": "Economy · Labour",
+    "zh": "经济 · 就业"
+   },
+   "titular": {
+    "es": "La Navidad del 10%.",
+    "en": "A Christmas with 10% unemployment.",
+    "zh": "失业率达10%的圣诞节。"
+   },
+   "resumen": {
+    "es": "En agosto–octubre de 2026, el desempleo en Chile llegó al 10,0%, con 1.036.291 personas desocupadas, según el INE.",
+    "en": "Chile’s unemployment rate reached 10.0% in August–October 2026, with 1,036,291 people unemployed, according to INE.",
+    "zh": "智利国家统计局数据显示，2026年8月至10月，智利失业率达10.0%，失业人数为1,036,291人。"
+   }
+  },
+  {
    "fecha": "2026-12-23",
    "fuente": "MetisOps Insights",
    "url": "https://www.metisops.cl/insights/el-cobre-valio-mas.html",
