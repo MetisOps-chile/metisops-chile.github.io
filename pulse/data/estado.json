@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T03:03:25Z",
+ "generado": "2026-12-25T18:42:26Z",
  "edicion": "2026-12-25",
  "atrasados": [
   "S&P 500",
@@ -18,8 +18,9 @@
   "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)"
  ],
  "cambios": [
+  "uf: 41630.28 (2026-12-25)",
   "tipos de cambio: 2026-12-24",
-  "btc: 49826443 CLP (2026-12-25)"
+  "btc: 50014050 CLP (2026-12-25)"
  ],
  "series": [
   {
@@ -40,8 +41,8 @@
   },
   {
    "serie": "UF",
-   "fecha": "2026-12-24",
-   "dias": 1,
+   "fecha": "2026-12-25",
+   "dias": 0,
    "umbral_dias": 3,
    "fuente": "mindicador.cl",
    "estado": "al_dia"
