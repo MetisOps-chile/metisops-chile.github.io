@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "fallback": {
   "dolar": {
    "valor": 1017.05,
@@ -10,8 +10,8 @@
    "fecha": "2026-12-24"
   },
   "uf": {
-   "valor": 41630.28,
-   "fecha": "2026-12-25"
+   "valor": 41638.31,
+   "fecha": "2026-12-26"
   },
   "utm": {
    "valor": 72802,
@@ -165,7 +165,7 @@
   },
   {
    "codigo": "BTC",
-   "clp": 50135409,
+   "clp": 49878939,
    "moneda": {
     "es": "Bitcoin",
     "en": "Bitcoin",

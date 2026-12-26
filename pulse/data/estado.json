@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-26T02:57:30Z",
- "edicion": "2026-12-25",
+ "generado": "2026-12-26T17:39:34Z",
+ "edicion": "2026-12-26",
  "atrasados": [
   "S&P 500",
   "IPSA",
@@ -18,14 +18,15 @@
   "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)"
  ],
  "cambios": [
+  "uf: 41638.31 (2026-12-26)",
   "tipos de cambio: 2026-12-25",
-  "btc: 50135409 CLP (2026-12-25)"
+  "btc: 49878939 CLP (2026-12-26)"
  ],
  "series": [
   {
    "serie": "Dólar observado",
    "fecha": "2026-12-24",
-   "dias": 1,
+   "dias": 2,
    "umbral_dias": 4,
    "fuente": "mindicador.cl (BCCh)",
    "estado": "al_dia"
@@ -33,14 +34,14 @@
   {
    "serie": "Euro",
    "fecha": "2026-12-24",
-   "dias": 1,
+   "dias": 2,
    "umbral_dias": 4,
    "fuente": "mindicador.cl (BCCh)",
    "estado": "al_dia"
   },
   {
    "serie": "UF",
-   "fecha": "2026-12-25",
+   "fecha": "2026-12-26",
    "dias": 0,
    "umbral_dias": 3,
    "fuente": "mindicador.cl",
@@ -49,7 +50,7 @@
   {
    "serie": "Cobre",
    "fecha": "2026-12-24",
-   "dias": 1,
+   "dias": 2,
    "umbral_dias": 5,
    "fuente": "mindicador.cl (Cochilco)",
    "estado": "al_dia"
@@ -57,7 +58,7 @@
   {
    "serie": "S&P 500",
    "fecha": "2026-12-15",
-   "dias": 10,
+   "dias": 11,
    "umbral_dias": 5,
    "fuente": "AP vía La Nación",
    "estado": "atrasado"
@@ -65,7 +66,7 @@
   {
    "serie": "IPSA",
    "fecha": "2026-12-10",
-   "dias": 15,
+   "dias": 16,
    "umbral_dias": 5,
    "fuente": "Bolsa de Santiago vía Emol",
    "estado": "atrasado"
@@ -73,7 +74,7 @@
   {
    "serie": "Petróleo Brent",
    "fecha": "2026-12-14",
-   "dias": 11,
+   "dias": 12,
    "umbral_dias": 5,
    "fuente": "ICE vía Newsquawk",
    "estado": "atrasado"
@@ -81,14 +82,14 @@
   {
    "serie": "Petróleo WTI",
    "fecha": "2026-12-14",
-   "dias": 11,
+   "dias": 12,
    "umbral_dias": 5,
    "fuente": "NYMEX vía Newsquawk",
    "estado": "atrasado"
   },
   {
    "serie": "Bitcoin",
-   "fecha": "2026-12-25",
+   "fecha": "2026-12-26",
    "dias": 0,
    "umbral_dias": 2,
    "fuente": "CoinGecko",
@@ -97,7 +98,7 @@
   {
    "serie": "Monedas",
    "fecha": "2026-12-25",
-   "dias": 0,
+   "dias": 1,
    "umbral_dias": 4,
    "fuente": "open.er-api.com",
    "estado": "al_dia"
@@ -105,7 +106,7 @@
   {
    "serie": "Oro",
    "fecha": "2026-12-16",
-   "dias": 9,
+   "dias": 10,
    "umbral_dias": 5,
    "fuente": "MeltValue (cierre spot Nueva York)",
    "estado": "atrasado"
@@ -113,7 +114,7 @@
   {
    "serie": "Litio",
    "fecha": "2026-12-08",
-   "dias": 17,
+   "dias": 18,
    "umbral_dias": 7,
    "fuente": "carga editorial",
    "estado": "atrasado"
@@ -121,7 +122,7 @@
   {
    "serie": "Flete WCI",
    "fecha": "2026-12-03",
-   "dias": 22,
+   "dias": 23,
    "umbral_dias": 10,
    "fuente": "carga editorial (Drewry, semanal)",
    "estado": "atrasado"
@@ -129,7 +130,7 @@
   {
    "serie": "UTM",
    "fecha": "2026-12-01",
-   "dias": 24,
+   "dias": 25,
    "umbral_dias": 40,
    "fuente": "mindicador.cl",
    "estado": "al_dia"
@@ -137,7 +138,7 @@
   {
    "serie": "IPC",
    "fecha": "2026-11-01",
-   "dias": 54,
+   "dias": 55,
    "umbral_dias": 75,
    "fuente": "mindicador.cl (INE)",
    "estado": "al_dia"
@@ -145,7 +146,7 @@
   {
    "serie": "TPM",
    "fecha": "2026-12-24",
-   "dias": 1,
+   "dias": 2,
    "umbral_dias": 120,
    "fuente": "mindicador.cl (BCCh)",
    "estado": "al_dia"
@@ -153,7 +154,7 @@
   {
    "serie": "Imacec",
    "fecha": "2026-10-01",
-   "dias": 85,
+   "dias": 86,
    "umbral_dias": 80,
    "fuente": "mindicador.cl (BCCh)",
    "estado": "atrasado"
@@ -161,7 +162,7 @@
   {
    "serie": "Desempleo",
    "fecha": "2026-10-01",
-   "dias": 85,
+   "dias": 86,
    "umbral_dias": 80,
    "fuente": "mindicador.cl (INE)",
    "estado": "atrasado"
@@ -169,7 +170,7 @@
   {
    "serie": "Noticias",
    "fecha": "2026-12-24",
-   "dias": 1,
+   "dias": 2,
    "umbral_dias": 3,
    "fuente": "carga editorial",
    "estado": "al_dia"
