@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "fallback": {
   "dolar": {
    "valor": 1017.05,
@@ -165,7 +165,7 @@
   },
   {
    "codigo": "BTC",
-   "clp": 49641117,
+   "clp": 50623759,
    "moneda": {
     "es": "Bitcoin",
     "en": "Bitcoin",
