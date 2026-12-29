@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-28T22:24:11Z",
- "edicion": "2026-12-28",
+ "generado": "2026-12-29T04:38:42Z",
+ "edicion": "2026-12-29",
  "atrasados": [
   "S&P 500",
   "IPSA",
@@ -19,18 +19,18 @@
   "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)"
  ],
  "cambios": [
-  "dolar: 1015.18 (2026-12-28)",
-  "euro: 1087.15 (2026-12-28)",
-  "uf: 41654.38 (2026-12-28)",
-  "tpm: 4.75 (2026-12-28)",
-  "libra_cobre: 5.37 (2026-12-28)",
-  "tipos de cambio: 2026-12-27",
-  "btc: 49408050 CLP (2026-12-28)"
+  "dolar: 1019.27 (2026-12-29)",
+  "euro: 1087.22 (2026-12-29)",
+  "uf: 41662.42 (2026-12-29)",
+  "tpm: 4.75 (2026-12-29)",
+  "libra_cobre: 5.45 (2026-12-29)",
+  "tipos de cambio: 2026-12-28",
+  "btc: 49959224 CLP (2026-12-29)"
  ],
  "series": [
   {
    "serie": "Dólar observado",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "dias": 0,
    "umbral_dias": 4,
    "fuente": "mindicador.cl (BCCh)",
@@ -38,7 +38,7 @@
   },
   {
    "serie": "Euro",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "dias": 0,
    "umbral_dias": 4,
    "fuente": "mindicador.cl (BCCh)",
@@ -46,7 +46,7 @@
   },
   {
    "serie": "UF",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "dias": 0,
    "umbral_dias": 3,
    "fuente": "mindicador.cl",
@@ -54,7 +54,7 @@
   },
   {
    "serie": "Cobre",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "dias": 0,
    "umbral_dias": 5,
    "fuente": "mindicador.cl (Cochilco)",
@@ -63,7 +63,7 @@
   {
    "serie": "S&P 500",
    "fecha": "2026-12-15",
-   "dias": 13,
+   "dias": 14,
    "umbral_dias": 5,
    "fuente": "AP vía La Nación",
    "estado": "atrasado"
@@ -71,7 +71,7 @@
   {
    "serie": "IPSA",
    "fecha": "2026-12-10",
-   "dias": 18,
+   "dias": 19,
    "umbral_dias": 5,
    "fuente": "Bolsa de Santiago vía Emol",
    "estado": "atrasado"
@@ -79,7 +79,7 @@
   {
    "serie": "Petróleo Brent",
    "fecha": "2026-12-14",
-   "dias": 14,
+   "dias": 15,
    "umbral_dias": 5,
    "fuente": "ICE vía Newsquawk",
    "estado": "atrasado"
@@ -87,14 +87,14 @@
   {
    "serie": "Petróleo WTI",
    "fecha": "2026-12-14",
-   "dias": 14,
+   "dias": 15,
    "umbral_dias": 5,
    "fuente": "NYMEX vía Newsquawk",
    "estado": "atrasado"
   },
   {
    "serie": "Bitcoin",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "dias": 0,
    "umbral_dias": 2,
    "fuente": "CoinGecko",
@@ -102,7 +102,7 @@
   },
   {
    "serie": "Monedas",
-   "fecha": "2026-12-27",
+   "fecha": "2026-12-28",
    "dias": 1,
    "umbral_dias": 4,
    "fuente": "open.er-api.com",
@@ -111,7 +111,7 @@
   {
    "serie": "Oro",
    "fecha": "2026-12-16",
-   "dias": 12,
+   "dias": 13,
    "umbral_dias": 5,
    "fuente": "MeltValue (cierre spot Nueva York)",
    "estado": "atrasado"
@@ -119,7 +119,7 @@
   {
    "serie": "Litio",
    "fecha": "2026-12-08",
-   "dias": 20,
+   "dias": 21,
    "umbral_dias": 7,
    "fuente": "carga editorial",
    "estado": "atrasado"
@@ -127,7 +127,7 @@
   {
    "serie": "Flete WCI",
    "fecha": "2026-12-03",
-   "dias": 25,
+   "dias": 26,
    "umbral_dias": 10,
    "fuente": "carga editorial (Drewry, semanal)",
    "estado": "atrasado"
@@ -135,7 +135,7 @@
   {
    "serie": "UTM",
    "fecha": "2026-12-01",
-   "dias": 27,
+   "dias": 28,
    "umbral_dias": 40,
    "fuente": "mindicador.cl",
    "estado": "al_dia"
@@ -143,14 +143,14 @@
   {
    "serie": "IPC",
    "fecha": "2026-11-01",
-   "dias": 57,
+   "dias": 58,
    "umbral_dias": 75,
    "fuente": "mindicador.cl (INE)",
    "estado": "al_dia"
   },
   {
    "serie": "TPM",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "dias": 0,
    "umbral_dias": 120,
    "fuente": "mindicador.cl (BCCh)",
@@ -159,7 +159,7 @@
   {
    "serie": "Imacec",
    "fecha": "2026-10-01",
-   "dias": 88,
+   "dias": 89,
    "umbral_dias": 80,
    "fuente": "mindicador.cl (BCCh)",
    "estado": "atrasado"
@@ -167,7 +167,7 @@
   {
    "serie": "Desempleo",
    "fecha": "2026-10-01",
-   "dias": 88,
+   "dias": 89,
    "umbral_dias": 80,
    "fuente": "mindicador.cl (INE)",
    "estado": "atrasado"
@@ -175,7 +175,7 @@
   {
    "serie": "Noticias",
    "fecha": "2026-12-24",
-   "dias": 4,
+   "dias": 5,
    "umbral_dias": 3,
    "fuente": "carga editorial",
    "estado": "atrasado"

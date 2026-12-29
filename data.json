@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "fallback": {
   "dolar": {
-   "valor": 1015.18,
-   "fecha": "2026-12-28"
+   "valor": 1019.27,
+   "fecha": "2026-12-29"
   },
   "euro": {
-   "valor": 1087.15,
-   "fecha": "2026-12-28"
+   "valor": 1087.22,
+   "fecha": "2026-12-29"
   },
   "uf": {
-   "valor": 41654.38,
-   "fecha": "2026-12-28"
+   "valor": 41662.42,
+   "fecha": "2026-12-29"
   },
   "utm": {
    "valor": 72802,
@@ -23,11 +23,11 @@
   },
   "tpm": {
    "valor": 4.75,
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-29"
   },
   "libra_cobre": {
-   "valor": 5.37,
-   "fecha": "2026-12-28"
+   "valor": 5.45,
+   "fecha": "2026-12-29"
   },
   "imacec": {
    "valor": -1.7,
@@ -93,7 +93,7 @@
  "fx": [
   {
    "codigo": "EUR",
-   "clp": 1084.33,
+   "clp": 1083.94,
    "moneda": {
     "es": "Euro",
     "en": "Euro",
@@ -102,7 +102,7 @@
   },
   {
    "codigo": "GBP",
-   "clp": 1296.1,
+   "clp": 1296.63,
    "moneda": {
     "es": "Libra esterlina",
     "en": "British pound",
@@ -111,7 +111,7 @@
   },
   {
    "codigo": "BRL",
-   "clp": 179.44,
+   "clp": 179.12,
    "moneda": {
     "es": "Real brasileño",
     "en": "Brazilian real",
@@ -120,7 +120,7 @@
   },
   {
    "codigo": "CNY",
-   "clp": 151.6,
+   "clp": 151.69,
    "moneda": {
     "es": "Yuan chino",
     "en": "Chinese yuan",
@@ -129,7 +129,7 @@
   },
   {
    "codigo": "PEN",
-   "clp": 290.3,
+   "clp": 290.38,
    "moneda": {
     "es": "Sol peruano",
     "en": "Peruvian sol",
@@ -138,7 +138,7 @@
   },
   {
    "codigo": "MXN",
-   "clp": 51.03,
+   "clp": 50.99,
    "moneda": {
     "es": "Peso mexicano",
     "en": "Mexican peso",
@@ -147,7 +147,7 @@
   },
   {
    "codigo": "JPY",
-   "clp": 6.2596,
+   "clp": 6.2436,
    "moneda": {
     "es": "Yen japonés",
     "en": "Japanese yen",
@@ -156,7 +156,7 @@
   },
   {
    "codigo": "ARS",
-   "clp": 0.6218,
+   "clp": 0.6227,
    "moneda": {
     "es": "Peso argentino",
     "en": "Argentine peso",
@@ -165,7 +165,7 @@
   },
   {
    "codigo": "BTC",
-   "clp": 49408050,
+   "clp": 49959224,
    "moneda": {
     "es": "Bitcoin",
     "en": "Bitcoin",
