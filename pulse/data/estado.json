@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T04:38:42Z",
+ "generado": "2026-12-29T19:55:04Z",
  "edicion": "2026-12-29",
  "atrasados": [
   "S&P 500",
@@ -10,22 +10,17 @@
   "Litio",
   "Flete WCI",
   "Imacec",
-  "Desempleo",
-  "Noticias"
+  "Desempleo"
  ],
  "errores": [
+  "mindicador.cl: mindicador: The read operation timed out",
   "SP500: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)",
   "brent: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)",
   "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org)"
  ],
  "cambios": [
-  "dolar: 1019.27 (2026-12-29)",
-  "euro: 1087.22 (2026-12-29)",
-  "uf: 41662.42 (2026-12-29)",
-  "tpm: 4.75 (2026-12-29)",
-  "libra_cobre: 5.45 (2026-12-29)",
   "tipos de cambio: 2026-12-28",
-  "btc: 49959224 CLP (2026-12-29)"
+  "btc: 49020398 CLP (2026-12-29)"
  ],
  "series": [
   {
@@ -174,11 +169,11 @@
   },
   {
    "serie": "Noticias",
-   "fecha": "2026-12-24",
-   "dias": 5,
+   "fecha": "2026-12-28",
+   "dias": 1,
    "umbral_dias": 3,
    "fuente": "carga editorial",
-   "estado": "atrasado"
+   "estado": "al_dia"
   }
  ]
 }
