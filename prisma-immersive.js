@@ -33,7 +33,7 @@ const feature=window.METIS_FEATURED;
 for(const l of ['es','en','zh'])Object.assign(copy[l],feature.copy[l]);
 let vals={},dataDate=null,dataState='loading';
 const marketCopy={es:{cut:'Datos al',unavailable:'Datos no disponibles',loading:'Consultando datos…',featureInteractive:'Explorar reportaje interactivo'},en:{cut:'Data through',unavailable:'Data unavailable',loading:'Loading data…',featureInteractive:'Explore interactive report'},zh:{cut:'数据截至',unavailable:'数据不可用',loading:'正在加载数据…',featureInteractive:'探索互动报道'}};
-for(const l of ['es','en','zh'])copy[l].featureInteractive=({es:'Leer reportaje completo',en:'Read the full story',zh:'阅读全文'})[l];
+for(const l of ['es','en','zh'])copy[l].featureInteractive=({es:'Ver publicación',en:'View publication',zh:'查看内容'})[l];
 function renderMarkets(l){
  const locale={es:'es-CL',en:'en-US',zh:'zh-CN'}[l],fmtDate=d=>{if(!d||!/^\d{4}-\d{2}-\d{2}$/.test(d))return '—';return new Intl.DateTimeFormat(locale,{day:'numeric',month:'short',timeZone:'UTC'}).format(new Date(d+'T12:00:00Z'))};
  document.querySelectorAll('[data-val]').forEach(el=>{const d=vals[el.dataset.val];if(!d||!Number.isFinite(d.v)){el.textContent='—';el.removeAttribute('title');return}el.textContent=(d.unit==='CLP'?'$':'US$ ')+new Intl.NumberFormat(locale,{minimumFractionDigits:2,maximumFractionDigits:2}).format(d.v);el.title=d.date+' · '+d.unit+(d.source?' · '+d.source:'')});
