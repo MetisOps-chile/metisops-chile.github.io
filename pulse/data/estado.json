@@ -2,16 +2,10 @@
  "generado": "2026-12-29T21:45:17Z",
  "edicion": "2026-12-29",
  "atrasados": [
-  "S&P 500",
   "IPSA",
-  "Petróleo Brent",
-  "Petróleo WTI",
-  "Oro",
-  "Litio",
   "Flete WCI",
   "Imacec",
-  "Desempleo",
-  "Prensa mundial"
+  "Desempleo"
  ],
  "errores": [
   "SP500: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org); fredcsv: sp500.fredcsv: HTTP Error 403: Forbidden",
@@ -19,7 +13,8 @@
   "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org); fredcsv: wti.fredcsv: HTTP Error 403: Forbidden"
  ],
  "cambios": [
-  "tipos de cambio: 2026-12-28"
+  "tipos de cambio: 2026-12-28",
+  "Respaldo editorial verificado: S&P 500, Brent, WTI, oro (último cierre), litio y WCI (último informe oficial), 8 noticias. Persisten los errores de acceso automático de FRED."
  ],
  "series": [
   {
@@ -56,11 +51,11 @@
   },
   {
    "serie": "S&P 500",
-   "fecha": "2026-12-15",
-   "dias": 14,
+   "fecha": "2026-12-29",
+   "dias": 0,
    "umbral_dias": 5,
-   "fuente": "AP vía La Nación",
-   "estado": "atrasado"
+   "fuente": "Associated Press; cierre corroborado por WSJ",
+   "estado": "al_dia"
   },
   {
    "serie": "IPSA",
@@ -72,19 +67,19 @@
   },
   {
    "serie": "Petróleo Brent",
-   "fecha": "2026-12-14",
-   "dias": 15,
+   "fecha": "2026-12-29",
+   "dias": 0,
    "umbral_dias": 5,
-   "fuente": "ICE vía Newsquawk",
-   "estado": "atrasado"
+   "fuente": "Reuters (cierre de futuros)",
+   "estado": "al_dia"
   },
   {
    "serie": "Petróleo WTI",
-   "fecha": "2026-12-14",
-   "dias": 15,
+   "fecha": "2026-12-29",
+   "dias": 0,
    "umbral_dias": 5,
-   "fuente": "NYMEX vía Newsquawk",
-   "estado": "atrasado"
+   "fuente": "Reuters (cierre de futuros)",
+   "estado": "al_dia"
   },
   {
    "serie": "Bitcoin",
@@ -104,26 +99,26 @@
   },
   {
    "serie": "Oro",
-   "fecha": "2026-12-16",
-   "dias": 13,
+   "fecha": "2026-12-28",
+   "dias": 1,
    "umbral_dias": 5,
-   "fuente": "MeltValue (cierre spot Nueva York)",
-   "estado": "atrasado"
+   "fuente": "Yahoo Finance (cierre spot previo informado el 29 dic.)",
+   "estado": "al_dia"
   },
   {
    "serie": "Litio",
-   "fecha": "2026-12-08",
-   "dias": 21,
+   "fecha": "2026-12-29",
+   "dias": 0,
    "umbral_dias": 7,
-   "fuente": "carga editorial",
-   "estado": "atrasado"
+   "fuente": "GFEX LC2705 vía Axis Intelligence (CNY/t con IVA, convertido a USD a 6,6797 CNY/USD)",
+   "estado": "al_dia"
   },
   {
    "serie": "Flete WCI",
-   "fecha": "2026-12-03",
-   "dias": 26,
+   "fecha": "2026-12-17",
+   "dias": 12,
    "umbral_dias": 10,
-   "fuente": "carga editorial (Drewry, semanal)",
+   "fuente": "Drewry (último informe oficial localizado)",
    "estado": "atrasado"
   },
   {
@@ -176,11 +171,11 @@
   },
   {
    "serie": "Prensa mundial",
-   "fecha": "2026-12-08",
-   "dias": 21,
+   "fecha": "2026-12-29",
+   "dias": 0,
    "umbral_dias": 3,
-   "fuente": "selección editorial",
-   "estado": "atrasado"
+   "fuente": "Selección de 8 noticias con enlaces y fecha verificados",
+   "estado": "al_dia"
   }
  ]
 }
