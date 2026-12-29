@@ -1,0 +1,57 @@
+name: Pulse automatic reports
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '45 22 * * 1-5'
+  push:
+    branches: [main]
+    paths:
+      - 'pulse/tools/prepare_reports.py'
+      - '.github/workflows/pulse-reports.yml'
+permissions:
+  contents: write
+concurrency:
+  group: pulse-automatic-reports
+  cancel-in-progress: false
+jobs:
+  reports:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare report inputs
+        id: prepare
+        run: |
+          python pulse/tools/prepare_reports.py > "$RUNNER_TEMP/report-codes"
+          cat "$RUNNER_TEMP/report-codes"
+          if [ -s "$RUNNER_TEMP/report-codes" ]; then echo "needed=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Install existing report renderer dependencies
+        if: steps.prepare.outputs.needed == 'true'
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y poppler-utils
+      - name: Render and validate the PDFs
+        if: steps.prepare.outputs.needed == 'true'
+        run: |
+          python -m http.server 8765 > "$RUNNER_TEMP/http.log" 2>&1 &
+          for i in 1 2 3 4 5; do curl -fs http://localhost:8765/pulse/reportes/plantilla.html > /dev/null && break; sleep 2; done
+          while read -r code; do
+            node pulse/tools/reporte.js "$code" || exit 1
+          done < "$RUNNER_TEMP/report-codes"
+      - name: Publish only after all layouts pass
+        if: steps.prepare.outputs.needed == 'true'
+        run: |
+          git add pulse/reportes
+          git diff --cached --quiet && exit 0
+          git diff --cached --check
+          git -c user.name='metisops-pulse[bot]' -c user.email='actions@users.noreply.github.com' commit -m "Pulse: informes automáticos verificados"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && exit 0; sleep 10; done
+          exit 1

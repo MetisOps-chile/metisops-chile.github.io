@@ -106,7 +106,7 @@ function build(L) {
     ];
     R.series = { dolar: ser('dolar'), libra_cobre: ser('libra_cobre'), brent: ser('brent') };
     R.series_def = { dolar: g.def };
-    R.news = (data.news || []).map(simpleNews);
+    R.news = (data.news || []).slice(0, X.automatico ? 3 : undefined).map(simpleNews);
     // Cifras grandes de la segunda página: seis indicadores del monitor con su variación y referencia.
     R.cifras = ['USD/CLP', g.cu, g.brent, 'S&P 500', g.gold, g.wci].map(n => R.monitor.find(m => m.nombre === n)).filter(Boolean)
       .map(m => ({ l: m.nombre, v: m.valor_txt, c: m.var, n: m.unidad + ' · ' + fd(m.fecha) + (m.desde ? ' · ' + g.vs + ' ' + fd(m.desde) : '') }));
@@ -115,7 +115,7 @@ function build(L) {
   if (X.tipo === 'weekly') {
     const row = (k, nombre, unidad, dec, pre, tok, fuente) => {
       const s = ser(k, tok), a = at(s, X.base), b = at(s, X.hasta);
-      return { nombre, unidad, a_txt: pre + nf(a.v, dec), a_d: a.d, b_txt: pre + nf(b.v, dec), b_d: b.d, var: pct(a, b), fuente: fuente || b.f || '' };
+      return { nombre, unidad, a_txt: a ? pre + nf(a.v, dec) : '—', a_d: a ? a.d : null, b_txt: b ? pre + nf(b.v, dec) : '—', b_d: b ? b.d : null, var: a && b && a.d !== b.d ? pct(a, b) : null, fuente: fuente || (b && b.f) || '' };
     };
     const D = X.dolar_observado;
     R.semana = [
@@ -136,7 +136,7 @@ function build(L) {
       { nombre: g.wci, unidad: g.feu2, color: '#92918B', dec: 0, s: upto(ser('wci')) }
     ];
     const next = new Date(X.hasta + 'T12:00:00Z'); next.setUTCDate(next.getUTCDate() + 1);
-    R.news = newsFromHistory(X.desde, next.toISOString().slice(0, 10), 8).map(simpleNews);
+    R.news = newsFromHistory(X.desde, next.toISOString().slice(0, 10), X.automatico ? 3 : 8).map(simpleNews);
     // Pregunta de la semana vigente de MetisOps (data.json → semana), con su publicación de origen.
     const pub = (data.publicaciones || [])[0] || {};
     R.pregunta = { texto: pick(data.semana.pregunta), tema: X.tema_semana || data.semana.tema, fecha: pub.fecha || data.semana.desde, url: data.semana.post_url || pub.url || '' };
