@@ -31,7 +31,7 @@ URLS = {
     'mindicador': 'https://mindicador.cl/api',
     # Índices y commodities: API oficial de FRED si hay FRED_API_KEY (gratuita); si no, CSV diario de Stooq.
     # Stooq quedó solo como respaldo opcional (desde GitHub Actions no entrega datos sin clave).
-    'sp500': 'fred:SP500', 'brent': 'fred:DCOILBRENTEU', 'wti': 'fred:DCOILWTICO',
+    'sp500': 'fred:SP500|fredcsv:SP500', 'brent': 'fred:DCOILBRENTEU|fredcsv:DCOILBRENTEU', 'wti': 'fred:DCOILWTICO|fredcsv:DCOILWTICO',
     'erapi': 'https://open.er-api.com/v6/latest/USD',
     'coingecko': 'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=clp,usd&include_last_updated_at=true',
 }
@@ -105,6 +105,23 @@ def series_last(name):
                 j = json.loads(get(name + '.fred', f'https://api.stlouisfed.org/fred/series/observations?series_id={code}&api_key={key}&file_type=json&observation_start={start}'))
                 obs = [(o['date'], float(o['value'])) for o in j.get('observations', []) if o.get('value') not in ('.', '', None)]
                 src = {'SP500': 'S&P Dow Jones Indices vía FRED', 'DCOILBRENTEU': 'EIA vía FRED', 'DCOILWTICO': 'EIA vía FRED'}[code]
+            elif kind == 'fredcsv':
+                start = (NOW - timedelta(days=21)).date().isoformat()
+                raw = get(name + '.fredcsv', f'https://fred.stlouisfed.org/graph/fredgraph.csv?id={code}&cosd={start}&coed={TODAY}')
+                rows = csv.DictReader(io.StringIO(raw))
+                if not rows.fieldnames or code not in rows.fieldnames:
+                    raise ValueError('CSV de FRED sin la serie esperada')
+                obs = []
+                for row in rows:
+                    try:
+                        date = row.get('observation_date') or row.get('DATE')
+                        if not date:
+                            continue
+                        datetime.fromisoformat(date)
+                        obs.append((date, float(row[code])))
+                    except (ValueError, TypeError, KeyError):
+                        continue
+                src = {'SP500': 'S&P Dow Jones Indices vía FRED', 'DCOILBRENTEU': 'EIA (spot) vía FRED', 'DCOILWTICO': 'EIA (spot) vía FRED'}[code]
             else:
                 d1, d2 = (NOW - timedelta(days=21)).strftime('%Y%m%d'), NOW.strftime('%Y%m%d')
                 text = get(name + '.stooq', f'https://stooq.com/q/d/l/?s={code}&d1={d1}&d2={d2}&i=d')
@@ -116,8 +133,8 @@ def series_last(name):
                         except ValueError:
                             pass
                 src = 'Stooq'
-            obs = [o for o in obs if o[0] <= TODAY and finite(o[1])]
-            if obs:
+            obs = sorted({o[0]: o[1] for o in obs if o[0] <= TODAY and finite(o[1]) and o[1] > 0}.items())
+            if len(obs) >= 2 and obs[-1][0] >= (NOW.astimezone(CL).date() - timedelta(days=10)).isoformat():
                 return obs[-2:], src
             tried.append(f'{kind}: sin datos')
         except Exception as e:
@@ -169,10 +186,11 @@ def main():
             d, v = obs[-1]
             row = next(i for i in mkt['indices'] if i['id'] == idx)
             if d > str(row.get('fecha') or '') and plausible(idx, v, row.get('valor'), 0.15):
-                prev = obs[-2][1] if len(obs) == 2 else row.get('valor')
+                prev = obs[-2][1] if len(obs) == 2 else None
                 url = 'https://fred.stlouisfed.org/series/SP500' if 'FRED' in src else f"https://stooq.com/q/?s={'^spx' if idx == 'sp500' else '^ipsa'}"
                 row.update(valor=round(v, 2), fecha=d, var_pct=round((v / prev - 1) * 100, 2) if finite(prev) else None, fuente=src, url=url)
-                append(hist, idx, d, round(v, 2), src)
+                for day, value in obs:
+                    append(hist, idx, day, round(value, 2), src)
                 log.append(f'{idx}: {v} ({d}, {src})')
                 changed = True
         except Exception as e:
@@ -184,7 +202,8 @@ def main():
             c = next(x for x in data['commodities'] if x['nombre']['es'] == label)
             if d > str(c.get('fecha', '')) and plausible(name, v, c.get('valor')):
                 c.update(valor=round(v, 2), fecha=d, fuente=src)
-                append(hist, name, d, round(v, 2), src)
+                for day, value in obs:
+                    append(hist, name, day, round(value, 2), src)
                 log.append(f'{name}: {v} ({d}, {src})')
                 changed = True
         except Exception as e:
@@ -202,7 +221,8 @@ def main():
             if code == 'BTC' or code not in rates:
                 continue
             v = round(rates['CLP'] / rates[code], 4 if rates['CLP'] / rates[code] < 10 else 2)
-            if plausible('fx_' + code.lower(), v, row.get('clp')):
+            last_fx = (hist['series'].get('fx_' + code.lower()) or [['']])[-1][0]
+            if d >= last_fx and plausible('fx_' + code.lower(), v, row.get('clp')):
                 row['clp'] = v
                 append(hist, 'fx_' + code.lower(), d, v)
                 changed = True
@@ -214,7 +234,7 @@ def main():
         v, ts = cg['clp'], int(cg.get('last_updated_at', 0))
         d = datetime.fromtimestamp(ts, timezone.utc).astimezone(CL).date().isoformat()
         row = next(r for r in data['fx'] if r['codigo'] == 'BTC')
-        if d <= TODAY and NOW.timestamp() - ts < 6 * 3600 and plausible('btc', v, row.get('clp'), 0.4):
+        if d <= TODAY and 0 <= NOW.timestamp() - ts < 6 * 3600 and plausible('btc', v, row.get('clp'), 0.4):
             row['clp'] = round(v)
             append(hist, 'fx_btc', d, round(v))
             log.append(f'btc: {round(v)} CLP ({d})')
@@ -252,13 +272,14 @@ def main():
         ('Flete WCI', com["Flete contenedor 40' (Drewry WCI)"]['fecha'], 10, 'carga editorial (Drewry, semanal)'),
         ('UTM', fb['utm']['fecha'], 40, 'mindicador.cl'), ('IPC', fb['ipc']['fecha'], 75, 'mindicador.cl (INE)'),
         ('TPM', fb['tpm']['fecha'], 120, 'mindicador.cl (BCCh)'), ('Imacec', fb['imacec']['fecha'], 80, 'mindicador.cl (BCCh)'),
-        ('Desempleo', fb['tasa_desempleo']['fecha'], 80, 'mindicador.cl (INE)'), ('Noticias', news_date, 3, 'carga editorial'),
+        ('Desempleo', fb['tasa_desempleo']['fecha'], 80, 'mindicador.cl (INE)'), ('Editorial', news_date, 3, 'carga editorial'),
+        ('Prensa mundial', max((n.get('fecha', '') for n in data.get('prensa_mundial', []) if not n.get('pendiente')), default=None), 3, 'selección editorial'),
     ]
     series = []
     for name, d, limit, src in rows:
         a = age(d) if d else None
         series.append({'serie': name, 'fecha': d, 'dias': a, 'umbral_dias': limit, 'fuente': src,
-                       'estado': 'sin_dato' if a is None else 'atrasado' if a > limit else 'al_dia'})
+                       'estado': 'sin_dato' if a is None else 'fecha_futura' if a < 0 else 'atrasado' if a > limit else 'al_dia'})
     estado = {'generado': NOW.strftime('%Y-%m-%dT%H:%M:%SZ'), 'edicion': data['actualizado'],
               'atrasados': [s['serie'] for s in series if s['estado'] != 'al_dia'], 'errores': errors, 'cambios': log, 'series': series}
     old = load('pulse/data/estado.json') if os.path.exists(os.path.join(ROOT, 'pulse/data/estado.json')) else {}

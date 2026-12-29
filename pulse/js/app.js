@@ -254,7 +254,7 @@
     lang = ['es','en','zh'].indexOf(l) >= 0 ? l : 'es';
   }
   function renderEdition() {
-    var d = santiagoToday(), dt = new Date(d + 'T12:00:00Z');
+    var d = (data&&data.actualizado&&data.actualizado<=santiagoToday())?data.actualizado:santiagoToday(), dt = new Date(d + 'T12:00:00Z');
     var s = tr('long', { w: tr('days')[dt.getUTCDay()], d: dt.getUTCDate(), m: tr('mlong')[dt.getUTCMonth()], y: dt.getUTCFullYear() });
     $('ed-date').textContent = s.charAt(0).toUpperCase() + s.slice(1);
     var n = Math.round((Date.parse(d) - Date.parse(LAUNCH)) / 864e5) + 1;
@@ -286,8 +286,14 @@
 
   // ---------------- Fuentes de datos auxiliares ----------------
   function fallbackPoint(id) { var f = data && data.fallback && data.fallback[id]; return f && typeof f.valor === 'number' ? { d: f.fecha, v: f.valor } : null; }
-  function lastOf(id) { var s = hist[id]; return s && s.length ? s[s.length - 1] : fallbackPoint(id); }
-  function prevOf(id) { var s = hist[id]; return s && s.length > 1 ? s[s.length - 2] : null; }
+  function canonicalSeries(id) {
+    var s = (hist[id] || []).filter(function(p){return p.d <= D.today();}), f = fallbackPoint(id);
+    if (!f || f.d > D.today()) return s;
+    var m = s.filter(function(p){return p.d !== f.d;}).concat([f]);
+    return m.sort(function(a,b){return a.d.localeCompare(b.d);});
+  }
+  function lastOf(id) { var s = canonicalSeries(id); return s.length ? s[s.length-1] : null; }
+  function prevOf(id) { var s = canonicalSeries(id); return s.length > 1 ? s[s.length - 2] : null; }
   // Últimas dos observaciones de una serie propia con la misma fuente cuando el indicador lo exige.
   function histPair(k, sameTok) {
     var s = (hjson[k] || []).filter(function (p) { return !sameTok || String(p[2] || '').indexOf(sameTok) >= 0; });
@@ -446,7 +452,7 @@
   function renderKpis() {
     var box = $('kpis'); if (!box) return;
     box.innerHTML = D.CATALOG.map(function (c) {
-      var s = hist[c.id], v = s && s.length ? D.variations(c.id, s) : null, last = v ? v.last : fallbackPoint(c.id), monthly = c.freq === 'monthly';
+      var s = canonicalSeries(c.id), v = s && s.length ? D.variations(c.id, s) : null, last = v ? v.last : fallbackPoint(c.id), monthly = c.freq === 'monthly';
       var rows = [[monthly ? 'v.prevm' : 'v.prev', v && v.prev]];
       if (c.freq === 'daily') rows.push(['v.week', v && v.week]);
       if (!monthly) rows.push(['v.month', v && v.month]);
@@ -463,7 +469,7 @@
   function loadKpis() {
     var y = new Date().getFullYear() - 1, done = 0;
     D.CATALOG.forEach(function (c) {
-      D.range(c.id, y).then(function (r) { if (r.s.length) { hist[c.id] = r.s; live = true; } }).catch(function () {}).then(function () {
+      D.range(c.id, y).then(function (r) { if (r.s.length) { hist[c.id] = r.s; if (!r.own && (!r.missing || !r.missing.length)) live = true; } }).catch(function () {}).then(function () {
         done++; if (done === D.CATALOG.length) loadingKpis = false;
         renderKpis(); renderMonitor(); renderSideKpis(); renderImpact();
         if (done === D.CATALOG.length || (hist.dolar && hist.libra_cobre)) { renderFeatured(); renderOverlay(); }
@@ -548,7 +554,7 @@
     var list = (data && data.prensa_mundial) || [];
     if (!list.length) { $('mundo').hidden = true; return; }
     $('mundo').hidden = false;
-    $('w-date').textContent = tr('w.upd', { d: fdate(data.actualizado) });
+    $('w-date').textContent = tr('w.upd', { d: fdate(list.filter(function(n){return !n.pendiente;}).map(function(n){return n.fecha;}).sort().pop()) });
     var side = $('side-world');
     if (side) side.innerHTML = list.filter(function (n) { return !n.pendiente; }).slice(0, 6).map(function (n) { return '<div class="an-item"><p style="margin:0 0 3px" class="wn-c"><b>' + esc(pick(n.pais)) + '</b><span>' + esc(n.medio.split(' (')[0]) + '</span></p><a href="' + esc(/^https:\/\//.test(n.url) ? n.url : '#') + '" target="_blank" rel="noopener noreferrer">' + esc(pick(n.titular)) + '</a></div>'; }).join('');
     box.innerHTML = list.filter(function (n) { return !n.pendiente; }).map(function (n) {

@@ -56,13 +56,13 @@
     });
   }
 
-  function today() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function today() { return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Santiago', year:'numeric', month:'2-digit', day:'2-digit' }).format(new Date()); }
   function store(k, v) { try { if (v === undefined) return JSON.parse(sessionStorage.getItem(k)); sessionStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
 
   function fetchJSON(url, ms) {
     var ctrl = global.AbortController ? new AbortController() : null;
     var t = setTimeout(function () { if (ctrl) ctrl.abort(); }, ms || 9000);
-    return fetch(url, ctrl ? { signal: ctrl.signal } : {}).then(function (r) {
+    return fetch(url, ctrl ? { signal: ctrl.signal, cache:'no-store' } : {cache:'no-store'}).then(function (r) {
       clearTimeout(t); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json();
     }, function (e) { clearTimeout(t); throw e; });
   }
@@ -71,7 +71,7 @@
   // el año en curso se vuelve a pedir cada día, los años cerrados no cambian.
   var inflight = {};
   function year(id, y) {
-    var cur = new Date().getFullYear(), key = 'pulse:' + id + ':' + y;
+    var cur = +today().slice(0,4), key = 'pulse:v2:' + id + ':' + y;
     var hit = store(key);
     if (hit && (y < cur || hit.day === today())) return Promise.resolve(hit.s);
     if (inflight[key]) return inflight[key];
@@ -89,7 +89,7 @@
   // Serie desde el año y0 hasta hoy. Los años que fallen se omiten y se informan.
   function range(id, y0) {
     if (BY[id] && BY[id].hist) return histSeries(id);
-    var cur = new Date().getFullYear(), ys = [];
+    var cur = +today().slice(0,4), ys = [];
     for (var y = y0; y <= cur; y++) ys.push(y);
     return Promise.all(ys.map(function (y) {
       return year(id, y).then(function (s) { return { ok: true, s: s }; }, function () { return { ok: false, y: y }; });
@@ -102,10 +102,19 @@
       dedup.reverse();
       // Sin respuesta de la fuente: se usa el registro diario propio (data.json), marcado como respaldo.
       if (!dedup.length) return histAll().then(function (all) {
-        var own = (all[id] || []).map(function (p) { return { d: p[0], v: p[1] }; });
+        var own = (all[id] || []).filter(function(p){return p[0] <= today() && +p[0].slice(0,4)>=y0;}).map(function (p) { return { d: p[0], v: p[1] }; });
         return { id: id, s: own, missing: miss, own: own.length > 0 };
       });
-      return { id: id, s: dedup, missing: miss };
+      return histAll().then(function (all) {
+        // Incorporate the canonical published records even if the live API returns only an older partial year.
+        var map = {};
+        dedup.filter(function(p) { return p.d <= today(); }).forEach(function(p) { map[p.d] = p; });
+        (all[id] || []).filter(function(p) { return p[0] <= today() && +p[0].slice(0,4) >= y0; }).forEach(function(p) {
+          map[p[0]] = { d:p[0], v:p[1], f:p[2] };
+        });
+        var merged = Object.keys(map).sort().map(function(d) { return map[d]; });
+        return { id:id, s:merged, missing:miss, own:miss.length > 0 };
+      });
     });
   }
 
