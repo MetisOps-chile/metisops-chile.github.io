@@ -1,0 +1,52 @@
+{
+  "codigo": "PD-20261229",
+  "tipo": "daily",
+  "edicion": 3,
+  "fecha": "2026-12-29",
+  "corte": "2026-12-29T18:52:09-03:00",
+  "titular": "Monitor económico y operativo",
+  "bajada": "Últimos registros disponibles al corte de esta edición. Cada observación conserva su fecha y fuente. Los datos rezagados no son cotizaciones en vivo.",
+  "resumen": [
+    [
+      "Estados Unidos",
+      "2026-12-29 · Wall Street retrocede al cierre por presión tecnológica",
+      "Associated Press"
+    ],
+    [
+      "Reino Unido",
+      "2026-12-29 · Poundstretcher busca una salida a su crisis",
+      "The Guardian"
+    ],
+    [
+      "España",
+      "2026-12-29 · La infraestructura digital eleva la demanda eléctrica española",
+      "El País"
+    ],
+    [
+      "Rusia",
+      "2026-12-29 · La industria manufacturera rusa vuelve a crecer",
+      "Reuters"
+    ],
+    [
+      "China",
+      "2026-12-29 · China destaca innovación y transición verde en su balance económico",
+      "Xinhua"
+    ]
+  ],
+  "implicancias": [
+    [
+      "Transporte y logística",
+      "Revisar las fórmulas de reajuste y el calendario de renovación de contratos con los últimos registros de combustibles, tipo de cambio y fletes."
+    ],
+    [
+      "Operaciones industriales",
+      "Contrastar las cotizaciones publicadas con los supuestos presupuestarios. No usar automáticamente un dato rezagado para una decisión de compra."
+    ],
+    [
+      "Financiamiento",
+      "Evaluar sensibilidad a tasas y monedas según la exposición efectiva y los plazos de cada contrato."
+    ]
+  ],
+  "nota_redaccion": "Edición automática de seguimiento basada en datos y noticias atribuidos en la plataforma. No reemplaza un análisis editorial ni una recomendación de inversión. Fechas de observación independientes del corte.",
+  "automatico": true
+}

@@ -2,6 +2,66 @@
   "nota": "Biblioteca de reportes de MetisOps Pulse. Cada edición conserva sus datos y su fecha de corte.",
   "ediciones": [
     {
+      "codigo": "PW-2026-52",
+      "tipo": "weekly",
+      "edicion": 2,
+      "fecha": "2026-12-29",
+      "corte": "2026-12-29",
+      "archivo": "2026/PW-2026-52.pdf",
+      "portada": "2026/PW-2026-52.png",
+      "datos": "2026/PW-2026-52.json",
+      "idiomas": {
+        "es": {
+          "archivo": "2026/PW-2026-52.pdf",
+          "portada": "2026/PW-2026-52.png",
+          "datos": "2026/PW-2026-52.json"
+        },
+        "en": {
+          "archivo": "2026/PW-2026-52-en.pdf",
+          "portada": "2026/PW-2026-52-en.png",
+          "datos": "2026/PW-2026-52-en.json"
+        },
+        "pt": {
+          "archivo": "2026/PW-2026-52-pt.pdf",
+          "portada": "2026/PW-2026-52-pt.png",
+          "datos": "2026/PW-2026-52-pt.json"
+        }
+      },
+      "desde": "2026-12-21",
+      "hasta": "2026-12-25",
+      "mes": null
+    },
+    {
+      "codigo": "PD-20261229",
+      "tipo": "daily",
+      "edicion": 3,
+      "fecha": "2026-12-29",
+      "corte": "2026-12-29",
+      "archivo": "2026/PD-20261229.pdf",
+      "portada": "2026/PD-20261229.png",
+      "datos": "2026/PD-20261229.json",
+      "idiomas": {
+        "es": {
+          "archivo": "2026/PD-20261229.pdf",
+          "portada": "2026/PD-20261229.png",
+          "datos": "2026/PD-20261229.json"
+        },
+        "en": {
+          "archivo": "2026/PD-20261229-en.pdf",
+          "portada": "2026/PD-20261229-en.png",
+          "datos": "2026/PD-20261229-en.json"
+        },
+        "pt": {
+          "archivo": "2026/PD-20261229-pt.pdf",
+          "portada": "2026/PD-20261229-pt.png",
+          "datos": "2026/PD-20261229-pt.json"
+        }
+      },
+      "desde": null,
+      "hasta": null,
+      "mes": null
+    },
+    {
       "codigo": "PD-20261208",
       "tipo": "daily",
       "edicion": 2,

@@ -1,0 +1,581 @@
+{
+ "codigo": "PD-20261229",
+ "lang": "en",
+ "tipo": "daily",
+ "fecha": "2026-12-29",
+ "corte": "2026-12-29T18:52:09-03:00",
+ "textos": {
+  "codigo": "PD-20261229",
+  "tipo": "daily",
+  "edicion": 3,
+  "fecha": "2026-12-29",
+  "corte": "2026-12-29T18:52:09-03:00",
+  "titular": "Economic and operations monitor",
+  "bajada": "Latest available observations at the report cutoff. Each observation retains its date and source. Delayed figures are not live quotes.",
+  "resumen": [
+   [
+    "United States",
+    "2026-12-29 · Technology shares weigh on Wall Street",
+    "Associated Press"
+   ],
+   [
+    "United Kingdom",
+    "2026-12-29 · Poundstretcher seeks a way out of financial distress",
+    "The Guardian"
+   ],
+   [
+    "Spain",
+    "2026-12-29 · Digital infrastructure raises Spanish power demand",
+    "El País"
+   ],
+   [
+    "Russia",
+    "2026-12-29 · Russian manufacturing returns to growth",
+    "Reuters"
+   ],
+   [
+    "China",
+    "2026-12-29 · China highlights innovation and green transition in its year-end review",
+    "Xinhua"
+   ]
+  ],
+  "implicancias": [
+   [
+    "Transport and logistics",
+    "Review adjustment formulas and contract renewal schedules against recent fuel, currency and freight observations."
+   ],
+   [
+    "Industrial operations",
+    "Compare published prices with budget assumptions. Do not automatically use a delayed figure for purchasing decisions."
+   ],
+   [
+    "Financing",
+    "Assess currency and rate sensitivity in relation to actual exposures and contract terms."
+   ]
+  ],
+  "nota_redaccion": "Automated monitoring edition based on attributed data and news on the platform. It is not an editorial opinion or investment advice. Observation dates are independent of the report cutoff.",
+  "automatico": true
+ },
+ "series": {
+  "dolar": [
+   {
+    "d": "2026-11-16",
+    "v": 997.71
+   },
+   {
+    "d": "2026-11-18",
+    "v": 996.68
+   },
+   {
+    "d": "2026-11-19",
+    "v": 1012.1
+   },
+   {
+    "d": "2026-11-20",
+    "v": 1020.4
+   },
+   {
+    "d": "2026-11-23",
+    "v": 1017.17
+   },
+   {
+    "d": "2026-11-24",
+    "v": 1017.66
+   },
+   {
+    "d": "2026-11-26",
+    "v": 1044.08
+   },
+   {
+    "d": "2026-11-27",
+    "v": 1037.91
+   },
+   {
+    "d": "2026-11-30",
+    "v": 1033.62
+   },
+   {
+    "d": "2026-12-02",
+    "v": 1031.93
+   },
+   {
+    "d": "2026-12-03",
+    "v": 1024.61
+   },
+   {
+    "d": "2026-12-04",
+    "v": 1034.7
+   },
+   {
+    "d": "2026-12-09",
+    "v": 1028.39
+   },
+   {
+    "d": "2026-12-17",
+    "v": 1009.79
+   },
+   {
+    "d": "2026-12-18",
+    "v": 1012.7
+   },
+   {
+    "d": "2026-12-22",
+    "v": 1005.62
+   },
+   {
+    "d": "2026-12-23",
+    "v": 1010.87
+   },
+   {
+    "d": "2026-12-24",
+    "v": 1017.05
+   },
+   {
+    "d": "2026-12-28",
+    "v": 1015.18
+   },
+   {
+    "d": "2026-12-29",
+    "v": 1019.27
+   }
+  ],
+  "libra_cobre": [
+   {
+    "d": "2026-11-13",
+    "v": 6.17
+   },
+   {
+    "d": "2026-11-16",
+    "v": 6.06
+   },
+   {
+    "d": "2026-11-17",
+    "v": 5.99
+   },
+   {
+    "d": "2026-11-18",
+    "v": 5.78
+   },
+   {
+    "d": "2026-11-19",
+    "v": 5.7
+   },
+   {
+    "d": "2026-11-20",
+    "v": 5.55
+   },
+   {
+    "d": "2026-11-23",
+    "v": 5.51
+   },
+   {
+    "d": "2026-11-24",
+    "v": 5.46
+   },
+   {
+    "d": "2026-11-25",
+    "v": 5.31
+   },
+   {
+    "d": "2026-11-26",
+    "v": 5.43
+   },
+   {
+    "d": "2026-11-27",
+    "v": 5.58
+   },
+   {
+    "d": "2026-11-30",
+    "v": 5.52
+   },
+   {
+    "d": "2026-12-01",
+    "v": 5.58
+   },
+   {
+    "d": "2026-12-02",
+    "v": 5.58
+   },
+   {
+    "d": "2026-12-04",
+    "v": 5.49
+   },
+   {
+    "d": "2026-12-17",
+    "v": 5.24
+   },
+   {
+    "d": "2026-12-18",
+    "v": 5.25
+   },
+   {
+    "d": "2026-12-22",
+    "v": 5.4
+   },
+   {
+    "d": "2026-12-23",
+    "v": 5.42
+   },
+   {
+    "d": "2026-12-24",
+    "v": 5.39
+   },
+   {
+    "d": "2026-12-28",
+    "v": 5.37
+   },
+   {
+    "d": "2026-12-29",
+    "v": 5.45
+   }
+  ],
+  "brent": [
+   {
+    "d": "2026-11-16",
+    "v": 95.89,
+    "f": "RTÉ (Reuters, ICE)"
+   },
+   {
+    "d": "2026-11-17",
+    "v": 93.14,
+    "f": "Rigzone (ICE)"
+   },
+   {
+    "d": "2026-11-18",
+    "v": 91.95,
+    "f": "Rigzone (ICE)"
+   },
+   {
+    "d": "2026-11-19",
+    "v": 91.98,
+    "f": "Rigzone (ICE)"
+   },
+   {
+    "d": "2026-11-20",
+    "v": 92.57,
+    "f": "Yahoo Finance (ICE)"
+   },
+   {
+    "d": "2026-11-23",
+    "v": 89.37,
+    "f": "Newsquawk (ICE)"
+   },
+   {
+    "d": "2026-11-24",
+    "v": 91.4,
+    "f": "Goodman Macro (ICE)"
+   },
+   {
+    "d": "2026-11-25",
+    "v": 90.91,
+    "f": "Investing.com (ICE)"
+   },
+   {
+    "d": "2026-11-26",
+    "v": 96.57,
+    "f": "The Nation (ICE)"
+   },
+   {
+    "d": "2026-11-27",
+    "v": 95.44,
+    "f": "Reuters (Hawaii Tribune-Herald), ICE"
+   },
+   {
+    "d": "2026-11-30",
+    "v": 96.37,
+    "f": "Grafa (Reuters), ICE"
+   },
+   {
+    "d": "2026-12-01",
+    "v": 92.15,
+    "f": "Trading Economics, ICE"
+   },
+   {
+    "d": "2026-12-02",
+    "v": 95.33,
+    "f": "Kitco, ICE"
+   },
+   {
+    "d": "2026-12-04",
+    "v": 91.63,
+    "f": "The Star (Reuters), ICE"
+   },
+   {
+    "d": "2026-12-07",
+    "v": 89.89,
+    "f": "Reuters, ICE"
+   },
+   {
+    "d": "2026-12-14",
+    "v": 84.78,
+    "f": "ICE vía Newsquawk"
+   },
+   {
+    "d": "2026-12-28",
+    "v": 90.15,
+    "f": "Reuters (cierre de futuros); cierre anterior calculado de la variación absoluta publicada"
+   },
+   {
+    "d": "2026-12-29",
+    "v": 89.37,
+    "f": "Reuters (cierre de futuros)"
+   }
+  ]
+ },
+ "series_def": {
+  "dolar": "observed rate or close per daily source"
+ },
+ "monitor": [
+  {
+   "nombre": "USD/CLP",
+   "unidad": "CLP per US$ (observed)",
+   "valor": 1019.27,
+   "valor_txt": "$1,019.27",
+   "fecha": "2026-12-29",
+   "fuente": "Central Bank of Chile",
+   "var": 0.40288421757717074,
+   "desde": null
+  },
+  {
+   "nombre": "Copper",
+   "unidad": "US$ per lb",
+   "valor": 5.45,
+   "valor_txt": "US$ 5.45",
+   "fecha": "2026-12-29",
+   "fuente": "Central Bank of Chile",
+   "var": 1.4897579143389184,
+   "desde": null
+  },
+  {
+   "nombre": "Brent crude",
+   "unidad": "US$ per barrel",
+   "valor": 89.37,
+   "valor_txt": "US$ 89.37",
+   "fecha": "2026-12-29",
+   "fuente": "Reuters (cierre de futuros)",
+   "var": -0.8652246256239615,
+   "desde": null
+  },
+  {
+   "nombre": "WTI crude",
+   "unidad": "US$ per barrel",
+   "valor": 78.93,
+   "valor_txt": "US$ 78.93",
+   "fecha": "2026-12-29",
+   "fuente": "Reuters (cierre de futuros)",
+   "var": -1.201652271873821,
+   "desde": null
+  },
+  {
+   "nombre": "S&P IPSA",
+   "unidad": "points",
+   "valor": 10681.96,
+   "valor_txt": "10,681.96",
+   "var": -1.38,
+   "fecha": "2026-12-10",
+   "fuente": "Bolsa de Santiago vía Emol"
+  },
+  {
+   "nombre": "S&P 500",
+   "unidad": "points",
+   "valor": 7393.4,
+   "valor_txt": "7,393.40",
+   "var": -0.34,
+   "fecha": "2026-12-29",
+   "fuente": "Associated Press; cierre corroborado por WSJ"
+  },
+  {
+   "nombre": "Gold",
+   "unidad": "US$ per ounce",
+   "valor": 3603.47,
+   "valor_txt": "US$ 3,603.47",
+   "fecha": "2026-12-28",
+   "fuente": "Yahoo Finance (cierre spot previo informado el 29 dic.)",
+   "var": -1.4907053034445061,
+   "desde": "2026-12-16"
+  },
+  {
+   "nombre": "Lithium carbonate",
+   "unidad": "US$ per tonne (GFEX)",
+   "valor": 12632,
+   "valor_txt": "US$ 12,632",
+   "fecha": "2026-12-29",
+   "fuente": "GFEX LC2705 vía Axis Intelligence (CNY/t con IVA, convertido a USD a 6,6797 CNY/USD)",
+   "var": -3.2697756336626083,
+   "desde": "2026-12-08"
+  },
+  {
+   "nombre": "40ft container freight",
+   "unidad": "US$ per FEU (Drewry WCI)",
+   "valor": 4609,
+   "valor_txt": "US$ 4,609",
+   "fecha": "2026-12-17",
+   "fuente": "Drewry (último informe oficial localizado)",
+   "var": 5.759522716842591,
+   "desde": "2026-12-10"
+  },
+  {
+   "nombre": "Unidad de Fomento (UF)",
+   "unidad": "pesos",
+   "valor": 41662.42,
+   "valor_txt": "$41,662.42",
+   "fecha": "2026-12-29",
+   "fuente": "Central Bank of Chile",
+   "var": 0.01930169168284923,
+   "desde": null
+  }
+ ],
+ "chile": [
+  {
+   "nombre": "Observed dollar",
+   "valor_txt": "$1,019.27",
+   "ref": "Dec 29 2026"
+  },
+  {
+   "nombre": "Euro",
+   "valor_txt": "$1,087.22",
+   "ref": "Dec 29 2026"
+  },
+  {
+   "nombre": "Unidad de Fomento (UF)",
+   "valor_txt": "$41,662.42",
+   "ref": "Dec 29 2026"
+  },
+  {
+   "nombre": "UTM",
+   "valor_txt": "$72,802",
+   "ref": "Dec 2026"
+  },
+  {
+   "nombre": "CPI, monthly change",
+   "valor_txt": "0.6%",
+   "ref": "Nov 2026"
+  },
+  {
+   "nombre": "Policy rate",
+   "valor_txt": "4.75%",
+   "ref": "since Dec 29 2026"
+  },
+  {
+   "nombre": "Imacec, y/y",
+   "valor_txt": "-1.7%",
+   "ref": "Oct 2026"
+  },
+  {
+   "nombre": "Unemployment",
+   "valor_txt": "10.0%",
+   "ref": "quarter to Oct 2026"
+  }
+ ],
+ "news": [
+  {
+   "fecha": "2026-12-28",
+   "fuente": "MetisOps Insights",
+   "url": "https://www.metisops.cl/insights/2026-el-ano-que-nadie-predijo.html",
+   "tema": "Economy · Outlook",
+   "titular": "2026: the year nobody forecast.",
+   "resumen": "An editorial review of 2026 growth forecasts and the gap between expectations and outcomes."
+  },
+  {
+   "fecha": "2026-12-28",
+   "fuente": "MetisOps Insights",
+   "url": "https://www.metisops.cl/insights/una-mina-un-rio-y-cinco-respuestas.html",
+   "tema": "Mining · Environment",
+   "titular": "One mine, one river, five responses.",
+   "resumen": "An editorial look at how government, Congress, the courts, the company and markets responded to the Mapocho crisis."
+  },
+  {
+   "fecha": "2026-12-24",
+   "fuente": "MetisOps Insights",
+   "url": "https://www.metisops.cl/insights/la-navidad-del-10.html",
+   "tema": "Economy · Labour",
+   "titular": "A Christmas with 10% unemployment.",
+   "resumen": "Chile’s unemployment rate reached 10.0% in August–October 2026, with 1,036,291 people unemployed, according to INE."
+  }
+ ],
+ "cifras": [
+  {
+   "l": "USD/CLP",
+   "v": "$1,019.27",
+   "c": 0.40288421757717074,
+   "n": "CLP per US$ (observed) · Dec 29"
+  },
+  {
+   "l": "Copper",
+   "v": "US$ 5.45",
+   "c": 1.4897579143389184,
+   "n": "US$ per lb · Dec 29"
+  },
+  {
+   "l": "Brent crude",
+   "v": "US$ 89.37",
+   "c": -0.8652246256239615,
+   "n": "US$ per barrel · Dec 29"
+  },
+  {
+   "l": "S&P 500",
+   "v": "7,393.40",
+   "c": -0.34,
+   "n": "points · Dec 29"
+  },
+  {
+   "l": "Gold",
+   "v": "US$ 3,603.47",
+   "c": -1.4907053034445061,
+   "n": "US$ per ounce · Dec 28 · vs. Dec 16"
+  },
+  {
+   "l": "40ft container freight",
+   "v": "US$ 4,609",
+   "c": 5.759522716842591,
+   "n": "US$ per FEU (Drewry WCI) · Dec 17 · vs. Dec 10"
+  }
+ ],
+ "fx": [
+  {
+   "codigo": "EUR",
+   "nombre": "Euro",
+   "clp": 1083.94
+  },
+  {
+   "codigo": "GBP",
+   "nombre": "British pound",
+   "clp": 1296.63
+  },
+  {
+   "codigo": "BRL",
+   "nombre": "Brazilian real",
+   "clp": 179.12
+  },
+  {
+   "codigo": "CNY",
+   "nombre": "Chinese yuan",
+   "clp": 151.69
+  },
+  {
+   "codigo": "PEN",
+   "nombre": "Peruvian sol",
+   "clp": 290.38
+  },
+  {
+   "codigo": "MXN",
+   "nombre": "Mexican peso",
+   "clp": 50.99
+  },
+  {
+   "codigo": "JPY",
+   "nombre": "Japanese yen",
+   "clp": 6.2436
+  },
+  {
+   "codigo": "ARS",
+   "nombre": "Argentine peso",
+   "clp": 0.6227
+  },
+  {
+   "codigo": "BTC",
+   "nombre": "Bitcoin",
+   "clp": 49020398
+  }
+ ]
+}

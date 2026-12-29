@@ -1,0 +1,53 @@
+{
+  "codigo": "PW-2026-52",
+  "tipo": "weekly",
+  "edicion": 2,
+  "desde": "2026-12-21",
+  "hasta": "2026-12-25",
+  "base": "2026-12-18",
+  "fecha": "2026-12-29",
+  "corte": "2026-12-29T18:52:09-03:00",
+  "titular": "Indicator review of the last complete week",
+  "balance": [
+    "The report compares the latest available observations at each cutoff. Holidays and publication delays can mean there is no new observation on the closing date.",
+    "Commodities, currencies and macroeconomic indicators follow different schedules. Individual observation dates distinguish new records from unchanged series."
+  ],
+  "dolar_observado": {
+    "inicio": 1012.7,
+    "fecha_inicio": "2026-12-18",
+    "fuente_inicio": "BCCh · MetisOps Pulse",
+    "fin": 1017.05,
+    "fecha_fin": "2026-12-24",
+    "fuente_fin": "BCCh · MetisOps Pulse"
+  },
+  "sectorial": [
+    [
+      "Transport and logistics",
+      "Review adjustment formulas and contract renewal schedules against recent fuel, currency and freight observations."
+    ],
+    [
+      "Industrial operations",
+      "Compare published prices with budget assumptions. Do not automatically use a delayed figure for purchasing decisions."
+    ],
+    [
+      "Financing",
+      "Assess currency and rate sensitivity in relation to actual exposures and contract terms."
+    ]
+  ],
+  "riesgos": [
+    "Source delays limit comparisons across time.",
+    "A change between distant observations is not a daily return."
+  ],
+  "oportunidades": [
+    "Verify sources and renegotiate using dated evidence.",
+    "Apply sensitivity scenarios to operational decisions."
+  ],
+  "agenda": [
+    [
+      "Upcoming releases",
+      "Check official central bank, statistics and provider calendars before making decisions."
+    ]
+  ],
+  "nota_redaccion": "Automated monitoring edition based on attributed data and news on the platform. It is not an editorial opinion or investment advice. Observation dates are independent of the report cutoff.",
+  "automatico": true
+}

@@ -1,0 +1,472 @@
+{
+ "codigo": "PW-2026-52",
+ "lang": "pt",
+ "tipo": "weekly",
+ "fecha": "2026-12-29",
+ "corte": "2026-12-29T18:52:09-03:00",
+ "textos": {
+  "codigo": "PW-2026-52",
+  "tipo": "weekly",
+  "edicion": 2,
+  "desde": "2026-12-21",
+  "hasta": "2026-12-25",
+  "base": "2026-12-18",
+  "fecha": "2026-12-29",
+  "corte": "2026-12-29T18:52:09-03:00",
+  "titular": "Balanço dos indicadores da última semana completa",
+  "balance": [
+   "O relatório compara as últimas observações disponíveis em cada corte. Feriados e atrasos de publicação podem impedir um novo registro na data de encerramento.",
+   "Commodities, moedas e indicadores macroeconômicos seguem calendários distintos. As datas individuais distinguem registros novos de séries sem atualização."
+  ],
+  "dolar_observado": {
+   "inicio": 1012.7,
+   "fecha_inicio": "2026-12-18",
+   "fuente_inicio": "BCCh · MetisOps Pulse",
+   "fin": 1017.05,
+   "fecha_fin": "2026-12-24",
+   "fuente_fin": "BCCh · MetisOps Pulse"
+  },
+  "sectorial": [
+   [
+    "Transporte e logística",
+    "Revisar fórmulas de reajuste e calendários de renovação de contratos com os registros de combustíveis, câmbio e fretes."
+   ],
+   [
+    "Operações industriais",
+    "Comparar preços publicados com premissas orçamentárias. Não usar automaticamente um dado defasado para compras."
+   ],
+   [
+    "Financiamento",
+    "Avaliar sensibilidade a câmbio e juros conforme exposição e prazo dos contratos."
+   ]
+  ],
+  "riesgos": [
+   "Atrasos das fontes limitam as comparações temporais.",
+   "A variação entre observações distantes não equivale a um retorno diário."
+  ],
+  "oportunidades": [
+   "Verificar fontes e renegociar com evidências datadas.",
+   "Aplicar cenários de sensibilidade em decisões operacionais."
+  ],
+  "agenda": [
+   [
+    "Próximas publicações",
+    "Consultar calendários oficiais do banco central, instituto de estatística e provedores."
+   ]
+  ],
+  "nota_redaccion": "Edição automática de monitoramento com dados e notícias atribuídos na plataforma. Não substitui análise editorial nem recomendação de investimento. As datas dos dados são independentes do corte.",
+  "automatico": true
+ },
+ "series": {},
+ "series_def": {},
+ "semana": [
+  {
+   "nombre": "Dólar observado",
+   "unidad": "pesos por US$",
+   "a_txt": "$1.012,70",
+   "a_d": "2026-12-18",
+   "b_txt": "$1.017,05",
+   "b_d": "2026-12-24",
+   "var": 0.42954478127776863,
+   "fuente": "BCCh · MetisOps Pulse; BCCh · MetisOps Pulse"
+  },
+  {
+   "nombre": "Cobre",
+   "unidad": "US$ por libra",
+   "a_txt": "US$ 5,25",
+   "a_d": "2026-12-18",
+   "b_txt": "US$ 5,39",
+   "b_d": "2026-12-24",
+   "var": 2.6666666666666616,
+   "fuente": "Banco Central do Chile (LME)"
+  },
+  {
+   "nombre": "Petróleo Brent",
+   "unidad": "US$ por barril",
+   "a_txt": "US$ 84,78",
+   "a_d": "2026-12-14",
+   "b_txt": "US$ 84,78",
+   "b_d": "2026-12-14",
+   "var": null,
+   "fuente": "ICE vía Newsquawk"
+  },
+  {
+   "nombre": "Petróleo WTI",
+   "unidad": "US$ por barril",
+   "a_txt": "US$ 77,52",
+   "a_d": "2026-12-14",
+   "b_txt": "US$ 77,52",
+   "b_d": "2026-12-14",
+   "var": null,
+   "fuente": "NYMEX vía Newsquawk"
+  },
+  {
+   "nombre": "Ouro",
+   "unidad": "US$ por onça",
+   "a_txt": "US$ 3.658,00",
+   "a_d": "2026-12-16",
+   "b_txt": "US$ 3.658,00",
+   "b_d": "2026-12-16",
+   "var": null,
+   "fuente": "MeltValue (cierre spot Nueva York)"
+  },
+  {
+   "nombre": "Carbonato de lítio",
+   "unidad": "US$ por tonelada",
+   "a_txt": "US$ 13.059",
+   "a_d": "2026-12-08",
+   "b_txt": "US$ 13.059",
+   "b_d": "2026-12-08",
+   "var": null,
+   "fuente": "GFEX vía metalcharts.org"
+  },
+  {
+   "nombre": "Frete contêiner 40' (WCI)",
+   "unidad": "US$ por FEU",
+   "a_txt": "US$ 4.609",
+   "a_d": "2026-12-17",
+   "b_txt": "US$ 4.609",
+   "b_d": "2026-12-17",
+   "var": null,
+   "fuente": "Drewry (último informe oficial localizado)"
+  },
+  {
+   "nombre": "Unidad de Fomento (UF)",
+   "unidad": "pesos",
+   "a_txt": "$41.574,08",
+   "a_d": "2026-12-18",
+   "b_txt": "$41.630,28",
+   "b_d": "2026-12-25",
+   "var": 0.13518038162239066,
+   "fuente": "Banco Central do Chile · SII"
+  }
+ ],
+ "minis": [
+  {
+   "nombre": "Dólar",
+   "unidad": "pesos por US$",
+   "color": "#222220",
+   "dec": 0,
+   "s": [
+    {
+     "d": "2026-11-16",
+     "v": 997.71
+    },
+    {
+     "d": "2026-11-18",
+     "v": 996.68
+    },
+    {
+     "d": "2026-11-19",
+     "v": 1012.1
+    },
+    {
+     "d": "2026-11-20",
+     "v": 1020.4
+    },
+    {
+     "d": "2026-11-23",
+     "v": 1017.17
+    },
+    {
+     "d": "2026-11-24",
+     "v": 1017.66
+    },
+    {
+     "d": "2026-11-26",
+     "v": 1044.08
+    },
+    {
+     "d": "2026-11-27",
+     "v": 1037.91
+    },
+    {
+     "d": "2026-11-30",
+     "v": 1033.62
+    },
+    {
+     "d": "2026-12-02",
+     "v": 1031.93
+    },
+    {
+     "d": "2026-12-03",
+     "v": 1024.61
+    },
+    {
+     "d": "2026-12-04",
+     "v": 1034.7
+    },
+    {
+     "d": "2026-12-09",
+     "v": 1028.39
+    },
+    {
+     "d": "2026-12-17",
+     "v": 1009.79
+    },
+    {
+     "d": "2026-12-18",
+     "v": 1012.7
+    },
+    {
+     "d": "2026-12-22",
+     "v": 1005.62
+    },
+    {
+     "d": "2026-12-23",
+     "v": 1010.87
+    },
+    {
+     "d": "2026-12-24",
+     "v": 1017.05
+    }
+   ]
+  },
+  {
+   "nombre": "Cobre",
+   "unidad": "US$ por libra",
+   "color": "#A04832",
+   "dec": 2,
+   "s": [
+    {
+     "d": "2026-11-13",
+     "v": 6.17
+    },
+    {
+     "d": "2026-11-16",
+     "v": 6.06
+    },
+    {
+     "d": "2026-11-17",
+     "v": 5.99
+    },
+    {
+     "d": "2026-11-18",
+     "v": 5.78
+    },
+    {
+     "d": "2026-11-19",
+     "v": 5.7
+    },
+    {
+     "d": "2026-11-20",
+     "v": 5.55
+    },
+    {
+     "d": "2026-11-23",
+     "v": 5.51
+    },
+    {
+     "d": "2026-11-24",
+     "v": 5.46
+    },
+    {
+     "d": "2026-11-25",
+     "v": 5.31
+    },
+    {
+     "d": "2026-11-26",
+     "v": 5.43
+    },
+    {
+     "d": "2026-11-27",
+     "v": 5.58
+    },
+    {
+     "d": "2026-11-30",
+     "v": 5.52
+    },
+    {
+     "d": "2026-12-01",
+     "v": 5.58
+    },
+    {
+     "d": "2026-12-02",
+     "v": 5.58
+    },
+    {
+     "d": "2026-12-04",
+     "v": 5.49
+    },
+    {
+     "d": "2026-12-17",
+     "v": 5.24
+    },
+    {
+     "d": "2026-12-18",
+     "v": 5.25
+    },
+    {
+     "d": "2026-12-22",
+     "v": 5.4
+    },
+    {
+     "d": "2026-12-23",
+     "v": 5.42
+    },
+    {
+     "d": "2026-12-24",
+     "v": 5.39
+    }
+   ]
+  },
+  {
+   "nombre": "Petróleo Brent",
+   "unidad": "US$ por barril",
+   "color": "#45433F",
+   "dec": 0,
+   "s": [
+    {
+     "d": "2026-11-16",
+     "v": 95.89,
+     "f": "RTÉ (Reuters, ICE)"
+    },
+    {
+     "d": "2026-11-17",
+     "v": 93.14,
+     "f": "Rigzone (ICE)"
+    },
+    {
+     "d": "2026-11-18",
+     "v": 91.95,
+     "f": "Rigzone (ICE)"
+    },
+    {
+     "d": "2026-11-19",
+     "v": 91.98,
+     "f": "Rigzone (ICE)"
+    },
+    {
+     "d": "2026-11-20",
+     "v": 92.57,
+     "f": "Yahoo Finance (ICE)"
+    },
+    {
+     "d": "2026-11-23",
+     "v": 89.37,
+     "f": "Newsquawk (ICE)"
+    },
+    {
+     "d": "2026-11-24",
+     "v": 91.4,
+     "f": "Goodman Macro (ICE)"
+    },
+    {
+     "d": "2026-11-25",
+     "v": 90.91,
+     "f": "Investing.com (ICE)"
+    },
+    {
+     "d": "2026-11-26",
+     "v": 96.57,
+     "f": "The Nation (ICE)"
+    },
+    {
+     "d": "2026-11-27",
+     "v": 95.44,
+     "f": "Reuters (Hawaii Tribune-Herald), ICE"
+    },
+    {
+     "d": "2026-11-30",
+     "v": 96.37,
+     "f": "Grafa (Reuters), ICE"
+    },
+    {
+     "d": "2026-12-01",
+     "v": 92.15,
+     "f": "Trading Economics, ICE"
+    },
+    {
+     "d": "2026-12-02",
+     "v": 95.33,
+     "f": "Kitco, ICE"
+    },
+    {
+     "d": "2026-12-04",
+     "v": 91.63,
+     "f": "The Star (Reuters), ICE"
+    },
+    {
+     "d": "2026-12-07",
+     "v": 89.89,
+     "f": "Reuters, ICE"
+    },
+    {
+     "d": "2026-12-14",
+     "v": 84.78,
+     "f": "ICE vía Newsquawk"
+    }
+   ]
+  },
+  {
+   "nombre": "Frete contêiner 40'",
+   "unidad": "US$ por FEU",
+   "color": "#92918B",
+   "dec": 0,
+   "s": [
+    {
+     "d": "2026-11-12",
+     "v": 4305,
+     "f": "Drewry"
+    },
+    {
+     "d": "2026-11-19",
+     "v": 4176,
+     "f": "Drewry"
+    },
+    {
+     "d": "2026-11-26",
+     "v": 4032,
+     "f": "Drewry"
+    },
+    {
+     "d": "2026-12-03",
+     "v": 4308,
+     "f": "Drewry"
+    },
+    {
+     "d": "2026-12-10",
+     "v": 4358,
+     "f": "Drewry"
+    },
+    {
+     "d": "2026-12-17",
+     "v": 4609,
+     "f": "Drewry (último informe oficial localizado)"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "fecha": "2026-12-24",
+   "fuente": "MetisOps Insights",
+   "url": "https://www.metisops.cl/insights/la-navidad-del-10.html",
+   "tema": "Economía · Trabajo",
+   "titular": "La Navidad del 10%.",
+   "resumen": "En agosto–octubre de 2026, el desempleo en Chile llegó al 10,0%, con 1.036.291 personas desocupadas, según el INE."
+  },
+  {
+   "fecha": "2026-12-23",
+   "fuente": "MetisOps Insights",
+   "url": "https://www.metisops.cl/insights/el-cobre-valio-mas.html",
+   "tema": "Minería · Economía",
+   "titular": "El año en que el cobre valió más y Chile produjo menos.",
+   "resumen": "Al 18 de diciembre, el precio del cobre promediaba US$6,09/lb. Cochilco proyectaba menor producción chilena en 2026."
+  },
+  {
+   "fecha": "2026-12-21",
+   "fuente": "MetisOps Insights",
+   "url": "https://www.metisops.cl/insights/el-precio-invisible-del-cobre.html",
+   "tema": "Minería · Gestión de riesgos",
+   "titular": "El precio invisible del cobre.",
+   "resumen": "¿Cuánto cuesta realmente producir una tonelada de cobre?"
+  }
+ ],
+ "pregunta": {
+  "texto": "Se avaliasse hoje o capital ainda não comprometido, manteria sua decisão de investimento?",
+  "tema": "Disciplina de capital",
+  "fecha": "2026-12-28",
+  "url": "https://www.metisops.cl/insights/2026-el-ano-que-nadie-predijo.html"
+ }
+}

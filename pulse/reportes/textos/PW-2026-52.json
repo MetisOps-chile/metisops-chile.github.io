@@ -1,0 +1,53 @@
+{
+  "codigo": "PW-2026-52",
+  "tipo": "weekly",
+  "edicion": 2,
+  "desde": "2026-12-21",
+  "hasta": "2026-12-25",
+  "base": "2026-12-18",
+  "fecha": "2026-12-29",
+  "corte": "2026-12-29T18:52:09-03:00",
+  "titular": "Balance de indicadores de la última semana completa",
+  "balance": [
+    "El informe compara las últimas observaciones disponibles antes de cada corte. Los feriados y los rezagos de publicación pueden impedir que exista un dato nuevo en la fecha de cierre.",
+    "Las materias primas, monedas y variables macroeconómicas tienen calendarios distintos. Las fechas de cada registro permiten distinguir una observación nueva de una serie sin actualización."
+  ],
+  "dolar_observado": {
+    "inicio": 1012.7,
+    "fecha_inicio": "2026-12-18",
+    "fuente_inicio": "BCCh · MetisOps Pulse",
+    "fin": 1017.05,
+    "fecha_fin": "2026-12-24",
+    "fuente_fin": "BCCh · MetisOps Pulse"
+  },
+  "sectorial": [
+    [
+      "Transporte y logística",
+      "Revisar las fórmulas de reajuste y el calendario de renovación de contratos con los últimos registros de combustibles, tipo de cambio y fletes."
+    ],
+    [
+      "Operaciones industriales",
+      "Contrastar las cotizaciones publicadas con los supuestos presupuestarios. No usar automáticamente un dato rezagado para una decisión de compra."
+    ],
+    [
+      "Financiamiento",
+      "Evaluar sensibilidad a tasas y monedas según la exposición efectiva y los plazos de cada contrato."
+    ]
+  ],
+  "riesgos": [
+    "La demora de una fuente limita la comparación temporal.",
+    "Una variación entre observaciones distantes no equivale a un retorno diario."
+  ],
+  "oportunidades": [
+    "Verificar fuentes y renegociar con evidencia fechada.",
+    "Utilizar escenarios de sensibilidad en decisiones operativas."
+  ],
+  "agenda": [
+    [
+      "Próximas publicaciones",
+      "Consultar calendarios oficiales del BCCh, INE y proveedores antes de adoptar decisiones."
+    ]
+  ],
+  "nota_redaccion": "Edición automática de seguimiento basada en datos y noticias atribuidos en la plataforma. No reemplaza un análisis editorial ni una recomendación de inversión. Fechas de observación independientes del corte.",
+  "automatico": true
+}
