@@ -22,11 +22,26 @@
     "en": "S&P 500",
     "pt": "S&P 500"
    },
-   "valor": 6893.46,
-   "var_pct": -1.3,
-   "fecha": "2026-12-15",
-   "fuente": "AP vía La Nación",
-   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/"
+   "valor": 7393.4,
+   "var_pct": -0.34,
+   "fecha": "2026-12-29",
+   "fuente": "Associated Press; cierre corroborado por WSJ",
+   "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6",
+   "fecha_anterior": "2026-12-28",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "valor": 7418.97,
+     "fuente": "AP",
+     "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
+    },
+    {
+     "fecha": "2026-12-29",
+     "valor": 7393.4,
+     "fuente": "AP",
+     "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6"
+    }
+   ]
   }
  ]
 }

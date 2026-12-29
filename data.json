@@ -45,9 +45,10 @@
     "en": "Brent crude",
     "pt": "Petróleo Brent"
    },
-   "valor": 84.78,
-   "fecha": "2026-12-14",
-   "fuente": "ICE vía Newsquawk"
+   "valor": 89.37,
+   "fecha": "2026-12-29",
+   "fuente": "Reuters (cierre de futuros)",
+   "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
   },
   {
    "nombre": {
@@ -55,9 +56,10 @@
     "en": "WTI crude",
     "pt": "Petróleo WTI"
    },
-   "valor": 77.52,
-   "fecha": "2026-12-14",
-   "fuente": "NYMEX vía Newsquawk"
+   "valor": 78.93,
+   "fecha": "2026-12-29",
+   "fuente": "Reuters (cierre de futuros)",
+   "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
   },
   {
    "nombre": {
@@ -65,9 +67,10 @@
     "en": "Gold",
     "pt": "Ouro"
    },
-   "valor": 3658,
-   "fecha": "2026-12-16",
-   "fuente": "MeltValue (cierre spot Nueva York)"
+   "valor": 3603.47,
+   "fecha": "2026-12-28",
+   "fuente": "Yahoo Finance (cierre spot previo informado el 29 dic.)",
+   "url": "https://ca.finance.yahoo.com/news/gold-price-today-december-29-110912368.html"
   },
   {
    "nombre": {
@@ -75,9 +78,10 @@
     "en": "Lithium carbonate (per tonne)",
     "pt": "Carbonato de lítio (por tonelada)"
    },
-   "valor": 13059,
-   "fecha": "2026-12-08",
-   "fuente": "GFEX vía metalcharts.org"
+   "valor": 12632,
+   "fecha": "2026-12-29",
+   "fuente": "GFEX LC2705 vía Axis Intelligence (CNY/t con IVA, convertido a USD a 6,6797 CNY/USD)",
+   "url": "https://axis-intelligence.com/lithium-price/"
   },
   {
    "nombre": {
@@ -85,9 +89,10 @@
     "en": "40ft container freight (Drewry WCI)",
     "pt": "Frete contêiner 40' (Drewry WCI)"
    },
-   "valor": 4308,
-   "fecha": "2026-12-03",
-   "fuente": "Drewry"
+   "valor": 4609,
+   "fecha": "2026-12-17",
+   "fuente": "Drewry (último informe oficial localizado)",
+   "url": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update?topics=Freight+Cost+Benchmarking"
   }
  ],
  "fx": [
@@ -553,88 +558,200 @@
    "pais": {
     "es": "Estados Unidos",
     "en": "United States",
-    "pt": "Estados Unidos"
+    "pt": "Estados Unidos",
+    "zh": "美国"
    },
    "codigo": "US",
-   "medio": "AP (vía PBS NewsHour)",
+   "medio": "Associated Press",
    "estatal": false,
-   "fecha": "2026-12-07",
-   "url": "https://www.pbs.org/newshour/economy/wall-street-was-up-all-night-as-first-day-of-23-hour-trading-kicks-off",
+   "fecha": "2026-12-29",
+   "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6",
    "titular": {
-    "es": "Wall Street estrena negociación de acciones 23 horas al día, cinco días por semana",
-    "en": "Wall Street launches 23-hour stock trading, five days a week",
-    "pt": "Wall Street estreia negociação de ações 23 horas por dia, cinco dias por semana"
+    "es": "Wall Street retrocede al cierre por presión tecnológica",
+    "en": "Technology shares weigh on Wall Street",
+    "pt": "Ações de tecnologia pressionam Wall Street",
+    "zh": "科技股拖累华尔街"
    },
    "resumen": {
-    "es": "Las bolsas estadounidenses abrieron la sesión nocturna el domingo a las 21:00 (hora del Este) y las operaciones nocturnas ya representaban 0,8% del total en el segundo trimestre, frente a 0,1% en 2021.",
-    "en": "US exchanges opened the overnight session on Sunday at 9 p.m. Eastern, and overnight trades already made up 0.8% of all trading in the second quarter, up from 0.1% in 2021.",
-    "pt": "As bolsas americanas abriram a sessão noturna no domingo às 21h (horário do Leste), e as operações noturnas já representavam 0,8% do total no segundo trimestre, ante 0,1% em 2021."
+    "es": "El S&P 500 cerró en 7.393,40 puntos; los inversores siguen atentos a los rendimientos de los bonos y a la próxima publicación de las actas de la Fed.",
+    "en": "The S&P 500 closed at 7,393.40; investors are monitoring bond yields and the upcoming release of Fed minutes.",
+    "pt": "O S&P 500 encerrou em 7.393,40 pontos; investidores acompanham os juros dos títulos e a próxima ata do Fed.",
+    "zh": "标普500指数收于7393.40点，投资者关注债券收益率及即将公布的美联储会议纪要。"
    }
   },
   {
    "pais": {
     "es": "Reino Unido",
     "en": "United Kingdom",
-    "pt": "Reino Unido"
+    "pt": "Reino Unido",
+    "zh": "英国"
    },
    "codigo": "GB",
-   "medio": "Western Morning News (diario regional británico)",
+   "medio": "The Guardian",
    "estatal": false,
-   "fecha": "2026-12-08",
-   "url": "https://westernmorning.news/2026/12/08/black-friday-fails-to-provide-boost-for-retailers-as-cost-of-living-dominates/",
+   "fecha": "2026-12-29",
+   "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
    "titular": {
-    "es": "Black Friday no logra impulsar al comercio británico: ventas suben apenas 0,6% en noviembre",
-    "en": "Black Friday fails to lift UK retailers as November sales rise just 0.6%",
-    "pt": "Black Friday não impulsiona varejo britânico; vendas sobem só 0,6% em novembro"
+    "es": "Poundstretcher busca una salida a su crisis",
+    "en": "Poundstretcher seeks a way out of financial distress",
+    "pt": "Poundstretcher busca saída para sua crise",
+    "zh": "Poundstretcher寻求摆脱财务困境"
    },
    "resumen": {
-    "es": "Según el BRC y KPMG, las ventas minoristas del Reino Unido crecieron 0,6% anual en noviembre, frente a 1,4% un año antes, con alimentos +2,6% y no alimentos -1,1%.",
-    "en": "According to the BRC and KPMG, UK retail sales rose 0.6% year on year in November, down from 1.4% a year earlier, with food up 2.6% and non-food down 1.1%.",
-    "pt": "Segundo o BRC e a KPMG, as vendas no varejo do Reino Unido cresceram 0,6% em novembro na comparação anual, ante 1,4% um ano antes, com alimentos +2,6% e não alimentos -1,1%."
+    "es": "La cadena británica anunció su intención de nombrar administradores; el proceso pone en riesgo alrededor de 3.000 empleos.",
+    "en": "The UK retailer announced plans to appoint administrators, with around 3,000 jobs at risk.",
+    "pt": "A rede britânica anunciou a intenção de nomear administradores, colocando cerca de 3 mil empregos em risco.",
+    "zh": "这家英国零售商宣布计划任命管理人，约3000个工作岗位面临风险。"
    }
   },
   {
    "pais": {
     "es": "España",
     "en": "Spain",
-    "pt": "Espanha"
+    "pt": "Espanha",
+    "zh": "西班牙"
    },
    "codigo": "ES",
-   "medio": "El Español (Invertia)",
+   "medio": "El País",
    "estatal": false,
-   "fecha": "2026-12-08",
-   "url": "https://www.elespanol.com/invertia/observatorios/vivienda/20261208/banca-busca-cerrar-objetivos-abre-puerta-negociar-hipotecas-baratas-amenaza-bce/1003744484508_0.html",
+   "fecha": "2026-12-29",
+   "url": "https://elpais.com/economia/2026-12-29/el-consumo-de-luz-para-ia-se-dispara-mientras-el-pp-plantea-derogar-el-decreto-de-centros-de-datos.html",
    "titular": {
-    "es": "Bancos españoles abren la puerta a hipotecas más baratas ante alza esperada del BCE",
-    "en": "Spanish banks open door to cheaper mortgages ahead of expected ECB hike",
-    "pt": "Bancos espanhóis abrem porta a hipotecas mais baratas diante de alta esperada do BCE"
+    "es": "La infraestructura digital eleva la demanda eléctrica española",
+    "en": "Digital infrastructure raises Spanish power demand",
+    "pt": "Infraestrutura digital eleva demanda de energia na Espanha",
+    "zh": "数字基础设施推高西班牙用电需求"
    },
    "resumen": {
-    "es": "El Euríbor cerró noviembre en 3,314%, su mayor nivel desde julio de 2024, y el mercado espera que el BCE suba su tasa 25 puntos base, a 2,75%, el 17 de diciembre.",
-    "en": "Euribor ended November at 3.314%, its highest since July 2024, and markets expect the ECB to raise its rate by 25 basis points to 2.75% on December 17.",
-    "pt": "O Euribor fechou novembro em 3,314%, maior nível desde julho de 2024, e o mercado espera que o BCE eleve sua taxa em 25 pontos-base, para 2,75%, em 17 de dezembro."
+    "es": "Datos del Índice de Red Eléctrica muestran que las actividades informáticas y de datos elevaron su consumo eléctrico en más de la mitad entre diciembre de 2025 y noviembre de 2026.",
+    "en": "Data from Spain's grid index show electricity demand in computing and data services increased by more than half between December 2025 and November 2026.",
+    "pt": "Dados da rede elétrica mostram que o consumo de energia em atividades de informática e dados cresceu mais da metade entre dezembro de 2025 e novembro de 2026.",
+    "zh": "西班牙电网指数显示，2025年12月至2026年11月，信息技术与数据服务行业用电量增长超过一半。"
    }
   },
   {
    "pais": {
     "es": "Rusia",
     "en": "Russia",
-    "pt": "Rússia"
+    "pt": "Rússia",
+    "zh": "俄罗斯"
    },
    "codigo": "RU",
-   "medio": "Reuters (agencia con sede en Reino Unido)",
+   "medio": "Reuters",
    "estatal": false,
-   "fecha": "2026-12-08",
-   "url": "https://wncy.com/2026/12/08/exclusive-russia-readies-ground-for-central-bank-chief-to-stay-on-and-handle-ukraine-war-fallout/",
+   "fecha": "2026-12-29",
+   "url": "https://www.reuters.com/markets/europe/russias-manufacturing-grows-december-first-time-five-months-pmi-2026-12-29/",
    "titular": {
-    "es": "Rusia prepara el terreno para que Nabiullina siga al frente del banco central",
-    "en": "Russia readies ground for Nabiullina to stay on as central bank chief",
-    "pt": "Rússia prepara terreno para Nabiullina continuar à frente do banco central"
+    "es": "La industria manufacturera rusa vuelve a crecer",
+    "en": "Russian manufacturing returns to growth",
+    "pt": "Indústria manufatureira russa volta a crescer",
+    "zh": "俄罗斯制造业恢复增长"
    },
    "resumen": {
-    "es": "Según Reuters, las autoridades rusas preparan la permanencia de Elvira Nabiullina, cuyo tercer mandato vence el 24 de junio, con la tasa clave en 14% tras dos reuniones sin recortes.",
-    "en": "According to Reuters, Russian authorities are preparing for Elvira Nabiullina, whose third term ends on June 24, to stay on, with the key rate at 14% after two meetings without cuts.",
-    "pt": "Segundo a Reuters, as autoridades russas preparam a permanência de Elvira Nabiullina, cujo terceiro mandato termina em 24 de junho, com a taxa básica em 14% após duas reuniões sem cortes."
+    "es": "La encuesta PMI de diciembre registra expansión manufacturera por primera vez en cinco meses, impulsada por producción y nuevos pedidos.",
+    "en": "December's PMI survey indicates manufacturing expansion for the first time in five months, supported by output and new orders.",
+    "pt": "A pesquisa PMI de dezembro indica expansão industrial pela primeira vez em cinco meses, com produção e novos pedidos.",
+    "zh": "12月PMI调查显示，俄罗斯制造业五个月来首次扩张，产量与新增订单提供支撑。"
+   }
+  },
+  {
+   "pais": {
+    "es": "China",
+    "en": "China",
+    "pt": "China",
+    "zh": "中国"
+   },
+   "codigo": "CN",
+   "medio": "Xinhua",
+   "estatal": true,
+   "fecha": "2026-12-29",
+   "url": "https://english.news.cn/20261229/5f35dbe9c23c45abaa0f072a04d8572c/c.html",
+   "titular": {
+    "es": "China destaca innovación y transición verde en su balance económico",
+    "en": "China highlights innovation and green transition in its year-end review",
+    "pt": "China destaca inovação e transição verde no balanço anual",
+    "zh": "中国年终经济回顾强调创新与绿色转型"
+   },
+   "resumen": {
+    "es": "La agencia estatal presenta un balance del primer año del nuevo plan quinquenal, con énfasis en tecnología, consumo y transformación energética.",
+    "en": "The state news agency's review of the first year of the new five-year plan emphasises technology, consumption and the energy transition.",
+    "pt": "A agência estatal faz um balanço do primeiro ano do novo plano quinquenal, com ênfase em tecnologia, consumo e transição energética.",
+    "zh": "中国国家通讯社回顾新五年规划首年，重点关注科技、消费和能源转型。"
+   }
+  },
+  {
+   "pais": {
+    "es": "Italia",
+    "en": "Italy",
+    "pt": "Itália",
+    "zh": "意大利"
+   },
+   "codigo": "IT",
+   "medio": "ANSA",
+   "estatal": false,
+   "fecha": "2026-12-29",
+   "url": "https://www.ansa.it/amp/sito/notizie/economia/2026/12/29/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge_acc17beb-3d90-4f4b-bd44-65ade0793d6b.html",
+   "titular": {
+    "es": "Italia concluye la tramitación de su presupuesto",
+    "en": "Italy completes budget approval",
+    "pt": "Itália conclui aprovação do orçamento",
+    "zh": "意大利完成预算审批"
+   },
+   "resumen": {
+    "es": "El Senado dio su aprobación definitiva a la ley presupuestaria, con 107 votos favorables y 60 en contra.",
+    "en": "The Senate gave final approval to the budget law with 107 votes in favour and 60 against.",
+    "pt": "O Senado aprovou definitivamente a lei orçamentária, com 107 votos a favor e 60 contra.",
+    "zh": "意大利参议院以107票赞成、60票反对最终批准预算法案。"
+   }
+  },
+  {
+   "pais": {
+    "es": "Brasil",
+    "en": "Brazil",
+    "pt": "Brasil",
+    "zh": "巴西"
+   },
+   "codigo": "BR",
+   "medio": "Reuters (vía UOL)",
+   "estatal": false,
+   "fecha": "2026-12-29",
+   "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/brasil-tem-desemprego-de-50-no-tri-ate-novembro-diz-ibge.htm",
+   "titular": {
+    "es": "Desempleo brasileño cae a 5,0%",
+    "en": "Brazilian unemployment falls to 5.0%",
+    "pt": "Desemprego brasileiro cai para 5,0%",
+    "zh": "巴西失业率降至5.0%"
+   },
+   "resumen": {
+    "es": "El IBGE informó que la tasa del trimestre terminado en noviembre alcanzó el menor nivel de la serie iniciada en 2012.",
+    "en": "IBGE reported that unemployment in the three months through November reached the lowest rate in the series since 2012.",
+    "pt": "O IBGE informou que a taxa do trimestre até novembro atingiu o menor nível da série iniciada em 2012.",
+    "zh": "巴西地理统计局公布，截至11月的季度失业率降至2012年开始统计以来的最低水平。"
+   }
+  },
+  {
+   "pais": {
+    "es": "Chile",
+    "en": "Chile",
+    "pt": "Chile",
+    "zh": "智利"
+   },
+   "codigo": "CL",
+   "medio": "Diario Financiero",
+   "estatal": false,
+   "fecha": "2026-12-29",
+   "url": "https://www.df.cl/economia-y-politica/macro/tras-extension-de-cierre-de-la-faena-mercado-traslada-a-enero-el-mayor",
+   "titular": {
+    "es": "La suspensión de Los Bronces modifica las perspectivas de actividad",
+    "en": "Los Bronces suspension changes activity outlook",
+    "pt": "Suspensão de Los Bronces altera perspectivas de atividade",
+    "zh": "Los Bronces停产影响经济活动预期"
+   },
+   "resumen": {
+    "es": "Tras la extensión de la suspensión provisional hasta el 15 de enero, analistas evalúan su impacto sobre la actividad minera y el Imacec.",
+    "en": "After the provisional suspension was extended until January 15, analysts are assessing implications for mining activity and the Imacec.",
+    "pt": "Após a extensão da suspensão provisória até 15 de janeiro, analistas avaliam os efeitos sobre a mineração e o Imacec.",
+    "zh": "临时停产延长至1月15日后，分析师评估其对采矿活动及经济活动指数的影响。"
    }
   },
   {
@@ -683,28 +800,6 @@
   },
   {
    "pais": {
-    "es": "China",
-    "en": "China",
-    "pt": "China"
-   },
-   "codigo": "CN",
-   "medio": "Xinhua",
-   "estatal": true,
-   "fecha": "2026-12-08",
-   "url": "https://english.news.cn/20261208/7848ad2f41854618a6e493a14c4dffaf/c.html",
-   "titular": {
-    "es": "Comercio exterior de China crece 20,8% entre enero y noviembre",
-    "en": "China's foreign trade expands 20.8% in first 11 months",
-    "pt": "Comércio exterior da China cresce 20,8% de janeiro a novembro"
-   },
-   "resumen": {
-    "es": "El comercio de bienes de China sumó 49,8 billones de yuanes (unos US$ 7,43 billones) en enero-noviembre, con importaciones +24,6% y exportaciones +18,1%.",
-    "en": "China's goods trade reached 49.8 trillion yuan (about US$7.43 trillion) in January-November, with imports up 24.6% and exports up 18.1%.",
-    "pt": "O comércio de bens da China somou 49,8 trilhões de yuans (cerca de US$ 7,43 trilhões) de janeiro a novembro, com importações +24,6% e exportações +18,1%."
-   }
-  },
-  {
-   "pais": {
     "es": "Irán",
     "en": "Iran",
     "pt": "Irã"
@@ -749,28 +844,6 @@
   },
   {
    "pais": {
-    "es": "Italia",
-    "en": "Italy",
-    "pt": "Itália"
-   },
-   "codigo": "IT",
-   "medio": "ANSA",
-   "estatal": false,
-   "fecha": "2026-12-07",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_ace4e082-321a-4ed2-b32a-c202fde39502.html",
-   "titular": {
-    "es": "Giorgetti: el alza de tasas costará a Italia 14.000 millones de euros más",
-    "en": "Giorgetti: higher interest rates will cost Italy 14 billion euros more",
-    "pt": "Giorgetti: alta dos juros custará à Itália 14 bilhões de euros a mais"
-   },
-   "resumen": {
-    "es": "El ministro de Economía dijo que la subida de las tasas de interés costará 14.000 millones de euros adicionales entre este año y el próximo, y citó fraudes de más de 10.000 millones ligados al Superbonus.",
-    "en": "The economy minister said rising interest rates will cost an extra 14 billion euros between this year and next, and cited more than 10 billion euros in fraud linked to the Superbonus.",
-    "pt": "O ministro da Economia disse que a alta dos juros custará 14 bilhões de euros adicionais entre este ano e o próximo e citou fraudes de mais de 10 bilhões ligadas ao Superbonus."
-   }
-  },
-  {
-   "pais": {
     "es": "Egipto",
     "en": "Egypt",
     "pt": "Egito"
@@ -811,50 +884,6 @@
     "es": "La minera australiana rechazó la segunda propuesta de la sudafricana, que sube la oferta en unos R42.000 millones (A$3.600 millones sobre la de septiembre) y estima sinergias de US$4.000 a 5.000 millones.",
     "en": "The Australian miner rejected the South African group's second proposal, which raises the bid by about R42bn (A$3.6bn above September's) and estimates synergies of $4bn to $5bn.",
     "pt": "A mineradora australiana rejeitou a segunda proposta da sul-africana, que eleva a oferta em cerca de 42 bilhões de rands (A$ 3,6 bilhões acima da de setembro) e estima sinergias de US$ 4 bilhões a 5 bilhões."
-   }
-  },
-  {
-   "pais": {
-    "es": "Brasil",
-    "en": "Brazil",
-    "pt": "Brasil"
-   },
-   "codigo": "BR",
-   "medio": "O Globo (Agência O Globo, republicado por Tribuna do Sertão)",
-   "estatal": false,
-   "fecha": "2026-12-07",
-   "url": "https://www.tribunadosertao.com.br/financas/2026/12/07/1039244-entenda-ponto-a-ponto-o-novo-pacote-fiscal-do-governo",
-   "titular": {
-    "es": "Gobierno de Brasil anuncia paquete fiscal de R$100.400 millones para 2027",
-    "en": "Brazil's government announces R$100.4 billion fiscal package for 2027",
-    "pt": "Governo anuncia pacote fiscal de R$ 100,4 bilhões para 2027"
-   },
-   "resumen": {
-    "es": "El paquete combina R$78.400 millones en recortes de gasto y R$22.000 millones en ingresos, incluida un alza de la CSLL a los bancos de 20% a 25% y un nuevo tributo a las grandes tecnológicas.",
-    "en": "The package combines R$78.4 billion in spending cuts and R$22 billion in revenue measures, including raising the CSLL tax on banks from 20% to 25% and a new levy on big tech platforms.",
-    "pt": "O pacote combina R$ 78,4 bilhões em cortes de gastos e R$ 22 bilhões em receitas, incluindo alta da CSLL dos bancos de 20% para 25% e uma nova contribuição sobre as big techs."
-   }
-  },
-  {
-   "pais": {
-    "es": "Chile",
-    "en": "Chile",
-    "pt": "Chile"
-   },
-   "codigo": "CL",
-   "medio": "El Mercurio/Emol",
-   "estatal": false,
-   "fecha": "2026-12-07",
-   "url": "https://www.emol.com/noticias/Economia/2026/12/07/1219305/inflacion-noviembre-banco-central.html",
-   "titular": {
-    "es": "Tras IPC alto, el mercado prevé que la inflación cierre 2026 cerca de 5%",
-    "en": "After high CPI, market sees 2026 inflation ending near 5%",
-    "pt": "Após IPC alto, mercado prevê inflação perto de 5% no fim de 2026"
-   },
-   "resumen": {
-    "es": "El IPC de noviembre subió 0,6% mensual, sobre el 0,4% esperado, y llevó la inflación anual a 4,8%, su mayor nivel desde marzo de 2025.",
-    "en": "November CPI rose 0.6% month on month, above the expected 0.4%, lifting annual inflation to 4.8%, its highest level since March 2025.",
-    "pt": "O IPC de novembro subiu 0,6% no mês, acima dos 0,4% esperados, e levou a inflação anual a 4,8%, o maior nível desde março de 2025."
    }
   }
  ]
