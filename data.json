@@ -180,7 +180,7 @@
  ],
  "news": [
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "fuente": "MetisOps Insights",
    "url": "https://www.metisops.cl/insights/2026-el-ano-que-nadie-predijo.html",
    "tema": {
@@ -260,6 +260,26 @@
    }
   },
   {
+   "fecha": "2026-12-22",
+   "fuente": "MetisOps · Instagram",
+   "url": "https://www.instagram.com/metisops.global/p/DhQaFeAx8Z2/",
+   "tema": {
+    "es": "MetisOps",
+    "en": "MetisOps",
+    "zh": "MetisOps"
+   },
+   "titular": {
+    "es": "Felices fiestas.",
+    "en": "Happy holidays.",
+    "zh": "节日快乐。"
+   },
+   "resumen": {
+    "es": "Saludo de fin de año de MetisOps.",
+    "en": "A year-end greeting from MetisOps.",
+    "zh": "MetisOps的年终问候。"
+   }
+  },
+  {
    "fecha": "2026-12-21",
    "fuente": "MetisOps Insights",
    "url": "https://www.metisops.cl/insights/el-precio-invisible-del-cobre.html",
@@ -277,6 +297,46 @@
     "es": "¿Cuánto cuesta realmente producir una tonelada de cobre?",
     "en": "What does it really cost to produce a tonne of copper?",
     "zh": "生产一吨铜的实际成本是多少？"
+   }
+  },
+  {
+   "fecha": "2026-12-20",
+   "fuente": "MetisOps · Instagram",
+   "url": "https://www.instagram.com/metisops.global/p/DhMoD3zEd3A/",
+   "tema": {
+    "es": "Trabajo · Tecnología",
+    "en": "Labour · Technology",
+    "zh": "工作 · 技术"
+   },
+   "titular": {
+    "es": "¿Qué empleos cambiará primero la IA en Chile?",
+    "en": "Which jobs will AI change first in Chile?",
+    "zh": "人工智能最先改变智利的哪些工作？"
+   },
+   "resumen": {
+    "es": "Reflexión sobre cómo la inteligencia artificial puede transformar el empleo en Chile.",
+    "en": "A reflection on how AI may transform employment in Chile.",
+    "zh": "探讨人工智能如何改变智利的就业。"
+   }
+  },
+  {
+   "fecha": "2026-12-19",
+   "fuente": "MetisOps · Instagram",
+   "url": "https://www.instagram.com/metisops.global/p/DhJrn1bxyYy/",
+   "tema": {
+    "es": "Gestión pública",
+    "en": "Public governance",
+    "zh": "公共治理"
+   },
+   "titular": {
+    "es": "¿Quién lleva el timón?",
+    "en": "Who is steering the ship?",
+    "zh": "谁在掌舵？"
+   },
+   "resumen": {
+    "es": "Una mirada sobre la competencia técnica, la habilidad política y la dirección estratégica del gobierno.",
+    "en": "A look at technical competence, political skill and the strategic direction of government.",
+    "zh": "探讨技术能力、政治技巧与政府战略方向。"
    }
   },
   {
@@ -300,6 +360,66 @@
     "en": "The global economy depends on millions of people whose work often remains invisible.",
     "zh": "全球经济依靠数以百万计的劳动者，而他们的贡献往往不为人所见。",
     "pt": "A economia global depende de milhões de pessoas cujo trabalho muitas vezes permanece invisível."
+   }
+  },
+  {
+   "fecha": "2026-12-17",
+   "fuente": "MetisOps · Instagram",
+   "url": "https://www.instagram.com/p/DhDVS_-xp83/",
+   "tema": {
+    "es": "MetisOps",
+    "en": "MetisOps",
+    "zh": "MetisOps"
+   },
+   "titular": {
+    "es": "Una nueva mirada. Una perspectiva más amplia.",
+    "en": "A new look. A broader perspective.",
+    "zh": "新面貌，更广阔的视角。"
+   },
+   "resumen": {
+    "es": "Presentación de la nueva identidad y del enfoque de inteligencia económica, investigación internacional y contenidos editoriales.",
+    "en": "Introducing the new MetisOps identity and its economic intelligence, international research and editorial focus.",
+    "zh": "介绍MetisOps的新形象，以及经济情报、国际研究和编辑内容方向。"
+   }
+  },
+  {
+   "fecha": "2026-12-17",
+   "fuente": "MetisOps · Instagram",
+   "url": "https://www.instagram.com/p/DhCKXIikUo2/",
+   "tema": {
+    "es": "Industria · Tecnología",
+    "en": "Industry · Technology",
+    "zh": "工业 · 技术"
+   },
+   "titular": {
+    "es": "El trabajo invisible detrás de las máquinas.",
+    "en": "The invisible work behind machines.",
+    "zh": "机器背后的隐形劳动。"
+   },
+   "resumen": {
+    "es": "Una reflexión sobre el trabajo humano que sostiene la automatización industrial.",
+    "en": "A reflection on the human work that underpins industrial automation.",
+    "zh": "思考支撑工业自动化的人类劳动。"
+   }
+  },
+  {
+   "fecha": "2026-12-15",
+   "fuente": "MetisOps · Instagram",
+   "url": "https://www.instagram.com/p/Dg--K2Cie-9/",
+   "tema": {
+    "es": "Economía · Estrategia",
+    "en": "Economy · Strategy",
+    "zh": "经济 · 战略"
+   },
+   "titular": {
+    "es": "Riqueza sin soberanía.",
+    "en": "Wealth without sovereignty.",
+    "zh": "没有主权的财富。"
+   },
+   "resumen": {
+    "es": "Una pregunta de MetisOps sobre la relación entre prosperidad y autonomía tecnológica.",
+    "en": "A MetisOps question about prosperity and technological autonomy.",
+    "zh": "MetisOps探讨繁荣与技术自主之间的关系。"
    }
   },
   {
@@ -435,13 +555,14 @@
  },
  "publicaciones": [
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "texto": {
     "es": "2026: el año que nadie predijo.",
     "en": "2026: the year nobody forecast.",
     "zh": "2026年： 无人预料的一年。"
    },
-   "url": "https://www.metisops.cl/insights/2026-el-ano-que-nadie-predijo.html"
+   "url": "https://www.metisops.cl/insights/2026-el-ano-que-nadie-predijo.html",
+   "instagram": "https://www.instagram.com/p/DhhDjA-Flm7/"
   },
   {
    "fecha": "2026-12-28",
@@ -450,7 +571,8 @@
     "en": "One mine, one river, five responses.",
     "zh": "一座矿山、一条河流， 五种回应。"
    },
-   "url": "https://www.metisops.cl/insights/una-mina-un-rio-y-cinco-respuestas.html"
+   "url": "https://www.metisops.cl/insights/una-mina-un-rio-y-cinco-respuestas.html",
+   "instagram": "https://www.instagram.com/p/Dhf1e7Glmea/"
   },
   {
    "fecha": "2026-12-24",
@@ -459,7 +581,8 @@
     "en": "A Christmas with 10% unemployment.",
     "zh": "失业率达10%的圣诞节。"
    },
-   "url": "https://www.metisops.cl/insights/la-navidad-del-10.html"
+   "url": "https://www.metisops.cl/insights/la-navidad-del-10.html",
+   "instagram": "https://www.instagram.com/p/DhVsHs_kTt7/"
   },
   {
    "fecha": "2026-12-23",
@@ -468,7 +591,8 @@
     "en": "The year copper prices rose and Chile produced less.",
     "zh": "铜价上涨、智利铜产量下降的一年。"
    },
-   "url": "https://www.metisops.cl/insights/el-cobre-valio-mas.html"
+   "url": "https://www.metisops.cl/insights/el-cobre-valio-mas.html",
+   "instagram": "https://www.instagram.com/p/DhTIfv7EaDH/"
   },
   {
    "fecha": "2026-12-22",
@@ -477,7 +601,8 @@
     "en": "Happy holidays.",
     "zh": "节日快乐。"
    },
-   "url": "https://www.instagram.com/metisops.global/p/DhQaFeAx8Z2/"
+   "url": "https://www.instagram.com/metisops.global/p/DhQaFeAx8Z2/",
+   "instagram": "https://www.instagram.com/p/DhQaFeAx8Z2/"
   },
   {
    "fecha": "2026-12-21",
@@ -486,7 +611,8 @@
     "en": "The hidden cost of copper.",
     "zh": "铜的隐形成本。"
    },
-   "url": "https://www.metisops.cl/insights/el-precio-invisible-del-cobre.html"
+   "url": "https://www.metisops.cl/insights/el-precio-invisible-del-cobre.html",
+   "instagram": "https://www.instagram.com/p/DhPFrZGEcMI/"
   },
   {
    "fecha": "2026-12-20",
@@ -495,7 +621,8 @@
     "en": "Which jobs will AI change first in Chile?",
     "zh": "人工智能最先改变智利的哪些工作？"
    },
-   "url": "https://www.instagram.com/metisops.global/p/DhMoD3zEd3A/"
+   "url": "https://www.instagram.com/metisops.global/p/DhMoD3zEd3A/",
+   "instagram": "https://www.instagram.com/p/DhMoD3zEd3A/"
   },
   {
    "fecha": "2026-12-19",
@@ -504,7 +631,8 @@
     "en": "Who is steering the ship?",
     "zh": "谁在掌舵？"
    },
-   "url": "https://www.instagram.com/metisops.global/p/DhJrn1bxyYy/"
+   "url": "https://www.instagram.com/metisops.global/p/DhJrn1bxyYy/",
+   "instagram": "https://www.instagram.com/p/DhJrn1bxyYy/"
   },
   {
    "fecha": "2026-12-18",
@@ -514,7 +642,38 @@
     "zh": "推动世界 前行的双手。",
     "pt": "As mãos que movem o mundo."
    },
-   "url": "https://www.metisops.cl/insights/las-manos-que-mueven-el-mundo.html"
+   "url": "https://www.metisops.cl/insights/las-manos-que-mueven-el-mundo.html",
+   "instagram": "https://www.instagram.com/p/DhGM-MjkVhh/"
+  },
+  {
+   "fecha": "2026-12-17",
+   "texto": {
+    "es": "Una nueva mirada. Una perspectiva más amplia.",
+    "en": "A new look. A broader perspective.",
+    "zh": "新面貌，更广阔的视角。"
+   },
+   "url": "https://www.instagram.com/p/DhDVS_-xp83/",
+   "instagram": "https://www.instagram.com/p/DhDVS_-xp83/"
+  },
+  {
+   "fecha": "2026-12-17",
+   "texto": {
+    "es": "El trabajo invisible detrás de las máquinas.",
+    "en": "The invisible work behind machines.",
+    "zh": "机器背后的隐形劳动。"
+   },
+   "url": "https://www.instagram.com/p/DhCKXIikUo2/",
+   "instagram": "https://www.instagram.com/p/DhCKXIikUo2/"
+  },
+  {
+   "fecha": "2026-12-15",
+   "texto": {
+    "es": "Riqueza sin soberanía.",
+    "en": "Wealth without sovereignty.",
+    "zh": "没有主权的财富。"
+   },
+   "url": "https://www.instagram.com/p/Dg--K2Cie-9/",
+   "instagram": "https://www.instagram.com/p/Dg--K2Cie-9/"
   },
   {
    "fecha": "2026-11-24",
