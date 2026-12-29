@@ -1,10 +1,10 @@
-/* MetisOps featured publication · 2026-12-28 */
+/* MetisOps featured publication · 2026-12-29 */
 window.METIS_FEATURED={
   "image": "/assets/editorial/2026-12-28/2026-el-ano.jpg",
   "article": "/insights/2026-el-ano-que-nadie-predijo.html",
   "copy": {
     "es": {
-      "heroKicker": "28 de diciembre de 2026 · Economía",
+      "heroKicker": "29 de diciembre de 2026 · Economía",
       "featureTitle": "2026:",
       "featureSubtitle": "el año que nadie predijo.",
       "heroDesc": "Un balance editorial sobre los pronósticos de crecimiento de 2026 y la distancia entre las expectativas y los resultados.",
@@ -18,8 +18,9 @@ window.METIS_FEATURED={
       "closeFeature": "Cerrar historia",
       "alt": "2026: el año que nadie predijo.",
       "paragraphs": [
-        "Un balance editorial sobre los pronósticos de crecimiento de 2026 y la distancia entre las expectativas y los resultados.",
-        "Esta ficha reúne la portada y una síntesis editorial. El carrusel original de MetisOps está disponible en Instagram."
+        "En diciembre de 2025, el Banco Central proyectaba que Chile crecería entre 2% y 3% en 2026. El balance editorial de MetisOps del 29 de diciembre sigue las sucesivas revisiones a la baja hasta una contracción proyectada de 0,5%. El FMI y la Cepal también redujeron sus estimaciones.",
+        "El análisis identifica la menor producción minera, el encarecimiento del petróleo, condiciones climáticas adversas y la debilidad de la demanda interna como factores que no quedaron suficientemente reflejados en los pronósticos iniciales.",
+        "Para las empresas, la lección es trabajar con escenarios y señales de revisión, no con una única cifra presupuestaria. Las cifras del año siguen siendo proyecciones: el dato oficial se publicará en 2027."
       ],
       "recentTitle": "Publicaciones recientes",
       "recentAI": "¿Qué empleos cambiará primero la IA en Chile?",
@@ -36,16 +37,22 @@ window.METIS_FEATURED={
       "recentHoliday": "Felices fiestas.",
       "recentDateCopper": "23 dic 2026 · Minería y economía",
       "recentCopper": "El año en que el cobre valió más y Chile produjo menos.",
-      "recentDateYear": "28 de diciembre de 2026 · Economía",
+      "recentDateYear": "29 de diciembre de 2026 · Economía",
       "recentYear": "2026: el año que nadie predijo.",
       "recentDateMine": "28 de diciembre de 2026 · Minería y medio ambiente",
       "recentMine": "Una mina, un río y cinco respuestas.",
       "recentDateXmas": "24 de diciembre de 2026 · Economía y trabajo",
       "recentXmas": "La Navidad del 10%.",
-      "readPublication": "Ver publicación"
+      "readPublication": "Ver publicación",
+      "recentNewLook": "Una nueva mirada. Una perspectiva más amplia.",
+      "recentDateNewLook": "17 dic 2026 · MetisOps",
+      "recentRobots": "El trabajo invisible detrás de las máquinas.",
+      "recentDateRobots": "17 dic 2026 · Industria · Tecnología",
+      "recentSovereignty": "Riqueza sin soberanía.",
+      "recentDateSovereignty": "15 dic 2026 · Economía · Estrategia"
     },
     "en": {
-      "heroKicker": "28 December 2026 · Economy",
+      "heroKicker": "29 December 2026 · Economy",
       "featureTitle": "2026:",
       "featureSubtitle": "the year nobody forecast.",
       "heroDesc": "An editorial review of 2026 growth forecasts and the gap between expectations and outcomes.",
@@ -59,8 +66,9 @@ window.METIS_FEATURED={
       "closeFeature": "Close story",
       "alt": "2026: the year nobody forecast.",
       "paragraphs": [
-        "An editorial review of 2026 growth forecasts and the gap between expectations and outcomes.",
-        "This entry includes the cover and an editorial summary. The original MetisOps carousel is available on Instagram."
+        "In December 2025, Chile’s central bank forecast growth of 2–3% in 2026. MetisOps’ 29 December editorial traces successive downward revisions to a projected contraction of 0.5%. The IMF and ECLAC also lowered their estimates.",
+        "The editorial examines weaker mining output, higher oil prices, adverse weather and subdued domestic demand as factors that were not adequately captured by initial forecasts.",
+        "For companies, the lesson is to budget with scenarios and clear review triggers rather than a single number. The 2026 figures remain projections: official annual data will be published in 2027."
       ],
       "recentTitle": "Recent publications",
       "recentAI": "Which jobs will AI change first in Chile?",
@@ -77,16 +85,22 @@ window.METIS_FEATURED={
       "recentHoliday": "Happy holidays.",
       "recentDateCopper": "23 Dec 2026 · Mining and economy",
       "recentCopper": "The year copper prices rose and Chile produced less.",
-      "recentDateYear": "28 December 2026 · Economy",
+      "recentDateYear": "29 December 2026 · Economy",
       "recentYear": "2026: the year nobody forecast.",
       "recentDateMine": "28 December 2026 · Mining and environment",
       "recentMine": "One mine, one river, five responses.",
       "recentDateXmas": "24 December 2026 · Economy and labour",
       "recentXmas": "A Christmas with 10% unemployment.",
-      "readPublication": "View publication"
+      "readPublication": "View publication",
+      "recentNewLook": "A new look. A broader perspective.",
+      "recentDateNewLook": "17 Dec 2026 · MetisOps",
+      "recentRobots": "The invisible work behind machines.",
+      "recentDateRobots": "17 Dec 2026 · Industry · Technology",
+      "recentSovereignty": "Wealth without sovereignty.",
+      "recentDateSovereignty": "15 Dec 2026 · Economy · Strategy"
     },
     "zh": {
-      "heroKicker": "2026年12月28日 · 经济",
+      "heroKicker": "2026年12月29日 · 经济",
       "featureTitle": "2026年：",
       "featureSubtitle": "无人预料的一年。",
       "heroDesc": "回顾2026年经济增长预测，以及预期与实际结果之间的差距。",
@@ -100,8 +114,9 @@ window.METIS_FEATURED={
       "closeFeature": "关闭文章",
       "alt": "2026年： 无人预料的一年。",
       "paragraphs": [
-        "回顾2026年经济增长预测，以及预期与实际结果之间的差距。",
-        "本条目包含封面和编辑摘要。MetisOps 的原始轮播内容可在 Instagram 查看。"
+        "2025年12月，智利央行预计2026年经济增长2%至3%。MetisOps于12月29日发布的评论回顾了预测连续下调、直至预计萎缩0.5%的过程。国际货币基金组织和拉美经委会也下调了估值。",
+        "文章探讨了矿业产量下降、油价上涨、不利天气以及国内需求疲弱等未能在初期预测中得到充分反映的因素。",
+        "对企业而言，预算应基于多种情景，并明确何时调整，而不是押注单一数字。2026年的数字仍属预测，官方年度数据将于2027年公布。"
       ],
       "recentTitle": "近期出版内容",
       "recentAI": "人工智能最先改变智利的哪些工作？",
@@ -118,13 +133,19 @@ window.METIS_FEATURED={
       "recentHoliday": "节日快乐。",
       "recentDateCopper": "2026年12月23日 · 矿业与经济",
       "recentCopper": "铜价上涨、智利铜产量下降的一年。",
-      "recentDateYear": "2026年12月28日 · 经济",
+      "recentDateYear": "2026年12月29日 · 经济",
       "recentYear": "2026年： 无人预料的一年。",
       "recentDateMine": "2026年12月28日 · 矿业与环境",
       "recentMine": "一座矿山、一条河流， 五种回应。",
       "recentDateXmas": "2026年12月24日 · 经济与就业",
       "recentXmas": "失业率达10%的圣诞节。",
-      "readPublication": "查看内容"
+      "readPublication": "查看内容",
+      "recentNewLook": "新面貌，更广阔的视角。",
+      "recentDateNewLook": "2026年12月17日 · MetisOps",
+      "recentRobots": "机器背后的隐形劳动。",
+      "recentDateRobots": "2026年12月17日 · 工业 · 技术",
+      "recentSovereignty": "没有主权的财富。",
+      "recentDateSovereignty": "2026年12月15日 · 经济 · 战略"
     }
   },
   "links": [
