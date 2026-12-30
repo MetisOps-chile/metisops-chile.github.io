@@ -1,11 +1,10 @@
 {
- "generado": "2026-12-30T03:31:04Z",
+ "generado": "2026-12-30T19:28:31Z",
  "edicion": "2026-12-30",
  "atrasados": [
   "IPSA",
   "Flete WCI",
-  "Imacec",
-  "Desempleo"
+  "Imacec"
  ],
  "errores": [
   "SP500: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org); fredcsv: sp500.fredcsv: HTTP Error 403: Forbidden",
@@ -13,11 +12,7 @@
   "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org); fredcsv: wti.fredcsv: HTTP Error 403: Forbidden"
  ],
  "cambios": [
-  "dolar: 1021.95 (2026-12-30)",
-  "euro: 1086.83 (2026-12-30)",
-  "uf: 41670.46 (2026-12-30)",
-  "tpm: 4.75 (2026-12-30)",
-  "libra_cobre: 5.45 (2026-12-30)",
+  "tasa_desempleo: 9.66 (2026-11-01)",
   "tipos de cambio: 2026-12-29"
  ],
  "series": [
@@ -159,11 +154,11 @@
   },
   {
    "serie": "Desempleo",
-   "fecha": "2026-10-01",
-   "dias": 90,
+   "fecha": "2026-11-01",
+   "dias": 59,
    "umbral_dias": 80,
    "fuente": "mindicador.cl (INE)",
-   "estado": "atrasado"
+   "estado": "al_dia"
   },
   {
    "serie": "Editorial",
