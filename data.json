@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "fallback": {
   "dolar": {
-   "valor": 1019.27,
-   "fecha": "2026-12-29"
+   "valor": 1021.95,
+   "fecha": "2026-12-30"
   },
   "euro": {
-   "valor": 1087.22,
-   "fecha": "2026-12-29"
+   "valor": 1086.83,
+   "fecha": "2026-12-30"
   },
   "uf": {
-   "valor": 41662.42,
-   "fecha": "2026-12-29"
+   "valor": 41670.46,
+   "fecha": "2026-12-30"
   },
   "utm": {
    "valor": 72802,
@@ -23,11 +23,11 @@
   },
   "tpm": {
    "valor": 4.75,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "libra_cobre": {
    "valor": 5.45,
-   "fecha": "2026-12-29"
+   "fecha": "2026-12-30"
   },
   "imacec": {
    "valor": -1.7,
@@ -98,7 +98,7 @@
  "fx": [
   {
    "codigo": "EUR",
-   "clp": 1083.94,
+   "clp": 1083.54,
    "moneda": {
     "es": "Euro",
     "en": "Euro",
@@ -107,7 +107,7 @@
   },
   {
    "codigo": "GBP",
-   "clp": 1296.63,
+   "clp": 1298.11,
    "moneda": {
     "es": "Libra esterlina",
     "en": "British pound",
@@ -125,7 +125,7 @@
   },
   {
    "codigo": "CNY",
-   "clp": 151.69,
+   "clp": 152.24,
    "moneda": {
     "es": "Yuan chino",
     "en": "Chinese yuan",
@@ -134,7 +134,7 @@
   },
   {
    "codigo": "PEN",
-   "clp": 290.38,
+   "clp": 290.51,
    "moneda": {
     "es": "Sol peruano",
     "en": "Peruvian sol",
@@ -143,7 +143,7 @@
   },
   {
    "codigo": "MXN",
-   "clp": 50.99,
+   "clp": 51.12,
    "moneda": {
     "es": "Peso mexicano",
     "en": "Mexican peso",
@@ -152,7 +152,7 @@
   },
   {
    "codigo": "JPY",
-   "clp": 6.2436,
+   "clp": 6.2535,
    "moneda": {
     "es": "Yen japonés",
     "en": "Japanese yen",
@@ -161,7 +161,7 @@
   },
   {
    "codigo": "ARS",
-   "clp": 0.6227,
+   "clp": 0.6241,
    "moneda": {
     "es": "Peso argentino",
     "en": "Argentine peso",

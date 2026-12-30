@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T21:45:17Z",
- "edicion": "2026-12-29",
+ "generado": "2026-12-30T03:31:04Z",
+ "edicion": "2026-12-30",
  "atrasados": [
   "IPSA",
   "Flete WCI",
@@ -13,13 +13,17 @@
   "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org); fredcsv: wti.fredcsv: HTTP Error 403: Forbidden"
  ],
  "cambios": [
-  "tipos de cambio: 2026-12-28",
-  "Respaldo editorial verificado: S&P 500, Brent, WTI, oro (último cierre), litio y WCI (último informe oficial), 8 noticias. Persisten los errores de acceso automático de FRED."
+  "dolar: 1021.95 (2026-12-30)",
+  "euro: 1086.83 (2026-12-30)",
+  "uf: 41670.46 (2026-12-30)",
+  "tpm: 4.75 (2026-12-30)",
+  "libra_cobre: 5.45 (2026-12-30)",
+  "tipos de cambio: 2026-12-29"
  ],
  "series": [
   {
    "serie": "Dólar observado",
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "dias": 0,
    "umbral_dias": 4,
    "fuente": "mindicador.cl (BCCh)",
@@ -27,7 +31,7 @@
   },
   {
    "serie": "Euro",
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "dias": 0,
    "umbral_dias": 4,
    "fuente": "mindicador.cl (BCCh)",
@@ -35,7 +39,7 @@
   },
   {
    "serie": "UF",
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "dias": 0,
    "umbral_dias": 3,
    "fuente": "mindicador.cl",
@@ -43,7 +47,7 @@
   },
   {
    "serie": "Cobre",
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "dias": 0,
    "umbral_dias": 5,
    "fuente": "mindicador.cl (Cochilco)",
@@ -52,7 +56,7 @@
   {
    "serie": "S&P 500",
    "fecha": "2026-12-29",
-   "dias": 0,
+   "dias": 1,
    "umbral_dias": 5,
    "fuente": "Associated Press; cierre corroborado por WSJ",
    "estado": "al_dia"
@@ -60,7 +64,7 @@
   {
    "serie": "IPSA",
    "fecha": "2026-12-10",
-   "dias": 19,
+   "dias": 20,
    "umbral_dias": 5,
    "fuente": "Bolsa de Santiago vía Emol",
    "estado": "atrasado"
@@ -68,7 +72,7 @@
   {
    "serie": "Petróleo Brent",
    "fecha": "2026-12-29",
-   "dias": 0,
+   "dias": 1,
    "umbral_dias": 5,
    "fuente": "Reuters (cierre de futuros)",
    "estado": "al_dia"
@@ -76,7 +80,7 @@
   {
    "serie": "Petróleo WTI",
    "fecha": "2026-12-29",
-   "dias": 0,
+   "dias": 1,
    "umbral_dias": 5,
    "fuente": "Reuters (cierre de futuros)",
    "estado": "al_dia"
@@ -84,14 +88,14 @@
   {
    "serie": "Bitcoin",
    "fecha": "2026-12-29",
-   "dias": 0,
+   "dias": 1,
    "umbral_dias": 2,
    "fuente": "CoinGecko",
    "estado": "al_dia"
   },
   {
    "serie": "Monedas",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "dias": 1,
    "umbral_dias": 4,
    "fuente": "open.er-api.com",
@@ -100,7 +104,7 @@
   {
    "serie": "Oro",
    "fecha": "2026-12-28",
-   "dias": 1,
+   "dias": 2,
    "umbral_dias": 5,
    "fuente": "Yahoo Finance (cierre spot previo informado el 29 dic.)",
    "estado": "al_dia"
@@ -108,23 +112,23 @@
   {
    "serie": "Litio",
    "fecha": "2026-12-29",
-   "dias": 0,
+   "dias": 1,
    "umbral_dias": 7,
-   "fuente": "GFEX LC2705 vía Axis Intelligence (CNY/t con IVA, convertido a USD a 6,6797 CNY/USD)",
+   "fuente": "carga editorial",
    "estado": "al_dia"
   },
   {
    "serie": "Flete WCI",
    "fecha": "2026-12-17",
-   "dias": 12,
+   "dias": 13,
    "umbral_dias": 10,
-   "fuente": "Drewry (último informe oficial localizado)",
+   "fuente": "carga editorial (Drewry, semanal)",
    "estado": "atrasado"
   },
   {
    "serie": "UTM",
    "fecha": "2026-12-01",
-   "dias": 28,
+   "dias": 29,
    "umbral_dias": 40,
    "fuente": "mindicador.cl",
    "estado": "al_dia"
@@ -132,14 +136,14 @@
   {
    "serie": "IPC",
    "fecha": "2026-11-01",
-   "dias": 58,
+   "dias": 59,
    "umbral_dias": 75,
    "fuente": "mindicador.cl (INE)",
    "estado": "al_dia"
   },
   {
    "serie": "TPM",
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "dias": 0,
    "umbral_dias": 120,
    "fuente": "mindicador.cl (BCCh)",
@@ -148,7 +152,7 @@
   {
    "serie": "Imacec",
    "fecha": "2026-10-01",
-   "dias": 89,
+   "dias": 90,
    "umbral_dias": 80,
    "fuente": "mindicador.cl (BCCh)",
    "estado": "atrasado"
@@ -156,14 +160,14 @@
   {
    "serie": "Desempleo",
    "fecha": "2026-10-01",
-   "dias": 89,
+   "dias": 90,
    "umbral_dias": 80,
    "fuente": "mindicador.cl (INE)",
    "estado": "atrasado"
   },
   {
    "serie": "Editorial",
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "dias": 1,
    "umbral_dias": 3,
    "fuente": "carga editorial",
@@ -172,9 +176,9 @@
   {
    "serie": "Prensa mundial",
    "fecha": "2026-12-29",
-   "dias": 0,
+   "dias": 1,
    "umbral_dias": 3,
-   "fuente": "Selección de 8 noticias con enlaces y fecha verificados",
+   "fuente": "selección editorial",
    "estado": "al_dia"
   }
  ]
