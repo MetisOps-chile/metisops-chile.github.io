@@ -1,0 +1,52 @@
+{
+  "codigo": "PD-20261230",
+  "tipo": "daily",
+  "edicion": 4,
+  "fecha": "2026-12-30",
+  "corte": "2026-12-30T00:00:07-03:00",
+  "titular": "Economic and operations monitor",
+  "bajada": "Latest available observations at the report cutoff. Each observation retains its date and source. Delayed figures are not live quotes.",
+  "resumen": [
+    [
+      "United States",
+      "2026-12-29 · Technology shares weigh on Wall Street",
+      "Associated Press"
+    ],
+    [
+      "United Kingdom",
+      "2026-12-29 · Poundstretcher seeks a way out of financial distress",
+      "The Guardian"
+    ],
+    [
+      "Spain",
+      "2026-12-29 · Digital infrastructure raises Spanish power demand",
+      "El País"
+    ],
+    [
+      "Russia",
+      "2026-12-29 · Russian manufacturing returns to growth",
+      "Reuters"
+    ],
+    [
+      "China",
+      "2026-12-29 · China highlights innovation and green transition in its year-end review",
+      "Xinhua"
+    ]
+  ],
+  "implicancias": [
+    [
+      "Transport and logistics",
+      "Review adjustment formulas and contract renewal schedules against recent fuel, currency and freight observations."
+    ],
+    [
+      "Industrial operations",
+      "Compare published prices with budget assumptions. Do not automatically use a delayed figure for purchasing decisions."
+    ],
+    [
+      "Financing",
+      "Assess currency and rate sensitivity in relation to actual exposures and contract terms."
+    ]
+  ],
+  "nota_redaccion": "Automated monitoring edition based on attributed data and news on the platform. It is not an editorial opinion or investment advice. Observation dates are independent of the report cutoff.",
+  "automatico": true
+}
