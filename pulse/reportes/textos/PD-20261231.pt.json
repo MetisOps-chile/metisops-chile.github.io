@@ -1,0 +1,52 @@
+{
+  "codigo": "PD-20261231",
+  "tipo": "daily",
+  "edicion": 5,
+  "fecha": "2026-12-31",
+  "corte": "2026-12-31T00:04:42-03:00",
+  "titular": "Monitor econômico e operacional",
+  "bajada": "Últimas observações disponíveis na data de corte. Cada dado conserva data e fonte. Registros defasados não são cotações em tempo real.",
+  "resumen": [
+    [
+      "Estados Unidos",
+      "2026-12-29 · Ações de tecnologia pressionam Wall Street",
+      "Associated Press"
+    ],
+    [
+      "Reino Unido",
+      "2026-12-29 · Poundstretcher busca saída para sua crise",
+      "The Guardian"
+    ],
+    [
+      "Espanha",
+      "2026-12-29 · Infraestrutura digital eleva demanda de energia na Espanha",
+      "El País"
+    ],
+    [
+      "Rússia",
+      "2026-12-29 · Indústria manufatureira russa volta a crescer",
+      "Reuters"
+    ],
+    [
+      "China",
+      "2026-12-29 · China destaca inovação e transição verde no balanço anual",
+      "Xinhua"
+    ]
+  ],
+  "implicancias": [
+    [
+      "Transporte e logística",
+      "Revisar fórmulas de reajuste e calendários de renovação de contratos com os registros de combustíveis, câmbio e fretes."
+    ],
+    [
+      "Operações industriais",
+      "Comparar preços publicados com premissas orçamentárias. Não usar automaticamente um dado defasado para compras."
+    ],
+    [
+      "Financiamento",
+      "Avaliar sensibilidade a câmbio e juros conforme exposição e prazo dos contratos."
+    ]
+  ],
+  "nota_redaccion": "Edição automática de monitoramento com dados e notícias atribuídos na plataforma. Não substitui análise editorial nem recomendação de investimento. As datas dos dados são independentes do corte.",
+  "automatico": true
+}
