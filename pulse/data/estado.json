@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-30T19:28:31Z",
- "edicion": "2026-12-30",
+ "generado": "2026-12-31T03:41:41Z",
+ "edicion": "2026-12-31",
  "atrasados": [
   "IPSA",
   "Flete WCI",
@@ -12,14 +12,13 @@
   "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org); fredcsv: wti.fredcsv: HTTP Error 403: Forbidden"
  ],
  "cambios": [
-  "tasa_desempleo: 9.66 (2026-11-01)",
-  "tipos de cambio: 2026-12-29"
+  "tipos de cambio: 2026-12-30"
  ],
  "series": [
   {
    "serie": "Dólar observado",
    "fecha": "2026-12-30",
-   "dias": 0,
+   "dias": 1,
    "umbral_dias": 4,
    "fuente": "mindicador.cl (BCCh)",
    "estado": "al_dia"
@@ -27,7 +26,7 @@
   {
    "serie": "Euro",
    "fecha": "2026-12-30",
-   "dias": 0,
+   "dias": 1,
    "umbral_dias": 4,
    "fuente": "mindicador.cl (BCCh)",
    "estado": "al_dia"
@@ -35,7 +34,7 @@
   {
    "serie": "UF",
    "fecha": "2026-12-30",
-   "dias": 0,
+   "dias": 1,
    "umbral_dias": 3,
    "fuente": "mindicador.cl",
    "estado": "al_dia"
@@ -43,7 +42,7 @@
   {
    "serie": "Cobre",
    "fecha": "2026-12-30",
-   "dias": 0,
+   "dias": 1,
    "umbral_dias": 5,
    "fuente": "mindicador.cl (Cochilco)",
    "estado": "al_dia"
@@ -51,7 +50,7 @@
   {
    "serie": "S&P 500",
    "fecha": "2026-12-29",
-   "dias": 1,
+   "dias": 2,
    "umbral_dias": 5,
    "fuente": "Associated Press; cierre corroborado por WSJ",
    "estado": "al_dia"
@@ -59,7 +58,7 @@
   {
    "serie": "IPSA",
    "fecha": "2026-12-10",
-   "dias": 20,
+   "dias": 21,
    "umbral_dias": 5,
    "fuente": "Bolsa de Santiago vía Emol",
    "estado": "atrasado"
@@ -67,7 +66,7 @@
   {
    "serie": "Petróleo Brent",
    "fecha": "2026-12-29",
-   "dias": 1,
+   "dias": 2,
    "umbral_dias": 5,
    "fuente": "Reuters (cierre de futuros)",
    "estado": "al_dia"
@@ -75,7 +74,7 @@
   {
    "serie": "Petróleo WTI",
    "fecha": "2026-12-29",
-   "dias": 1,
+   "dias": 2,
    "umbral_dias": 5,
    "fuente": "Reuters (cierre de futuros)",
    "estado": "al_dia"
@@ -83,14 +82,14 @@
   {
    "serie": "Bitcoin",
    "fecha": "2026-12-29",
-   "dias": 1,
+   "dias": 2,
    "umbral_dias": 2,
    "fuente": "CoinGecko",
    "estado": "al_dia"
   },
   {
    "serie": "Monedas",
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "dias": 1,
    "umbral_dias": 4,
    "fuente": "open.er-api.com",
@@ -99,7 +98,7 @@
   {
    "serie": "Oro",
    "fecha": "2026-12-28",
-   "dias": 2,
+   "dias": 3,
    "umbral_dias": 5,
    "fuente": "Yahoo Finance (cierre spot previo informado el 29 dic.)",
    "estado": "al_dia"
@@ -107,7 +106,7 @@
   {
    "serie": "Litio",
    "fecha": "2026-12-29",
-   "dias": 1,
+   "dias": 2,
    "umbral_dias": 7,
    "fuente": "carga editorial",
    "estado": "al_dia"
@@ -115,7 +114,7 @@
   {
    "serie": "Flete WCI",
    "fecha": "2026-12-17",
-   "dias": 13,
+   "dias": 14,
    "umbral_dias": 10,
    "fuente": "carga editorial (Drewry, semanal)",
    "estado": "atrasado"
@@ -123,7 +122,7 @@
   {
    "serie": "UTM",
    "fecha": "2026-12-01",
-   "dias": 29,
+   "dias": 30,
    "umbral_dias": 40,
    "fuente": "mindicador.cl",
    "estado": "al_dia"
@@ -131,7 +130,7 @@
   {
    "serie": "IPC",
    "fecha": "2026-11-01",
-   "dias": 59,
+   "dias": 60,
    "umbral_dias": 75,
    "fuente": "mindicador.cl (INE)",
    "estado": "al_dia"
@@ -139,7 +138,7 @@
   {
    "serie": "TPM",
    "fecha": "2026-12-30",
-   "dias": 0,
+   "dias": 1,
    "umbral_dias": 120,
    "fuente": "mindicador.cl (BCCh)",
    "estado": "al_dia"
@@ -147,7 +146,7 @@
   {
    "serie": "Imacec",
    "fecha": "2026-10-01",
-   "dias": 90,
+   "dias": 91,
    "umbral_dias": 80,
    "fuente": "mindicador.cl (BCCh)",
    "estado": "atrasado"
@@ -155,7 +154,7 @@
   {
    "serie": "Desempleo",
    "fecha": "2026-11-01",
-   "dias": 59,
+   "dias": 60,
    "umbral_dias": 80,
    "fuente": "mindicador.cl (INE)",
    "estado": "al_dia"
@@ -163,7 +162,7 @@
   {
    "serie": "Editorial",
    "fecha": "2026-12-29",
-   "dias": 1,
+   "dias": 2,
    "umbral_dias": 3,
    "fuente": "carga editorial",
    "estado": "al_dia"
@@ -171,7 +170,7 @@
   {
    "serie": "Prensa mundial",
    "fecha": "2026-12-29",
-   "dias": 1,
+   "dias": 2,
    "umbral_dias": 3,
    "fuente": "selección editorial",
    "estado": "al_dia"
