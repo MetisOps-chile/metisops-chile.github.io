@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T03:47:01Z",
+ "generado": "2027-01-01T19:48:22Z",
  "edicion": "2027-01-01",
  "atrasados": [
   "IPSA",
@@ -13,7 +13,7 @@
   "wti: falta el secreto FRED_API_KEY (clave gratuita de fred.stlouisfed.org); fredcsv: wti.fredcsv: HTTP Error 403: Forbidden"
  ],
  "cambios": [
-  "utm: 73239 (2027-01-01)",
+  "uf: 41686.55 (2027-01-01)",
   "tipos de cambio: 2026-12-31"
  ],
  "series": [
@@ -35,8 +35,8 @@
   },
   {
    "serie": "UF",
-   "fecha": "2026-12-31",
-   "dias": 1,
+   "fecha": "2027-01-01",
+   "dias": 0,
    "umbral_dias": 3,
    "fuente": "mindicador.cl",
    "estado": "al_dia"
