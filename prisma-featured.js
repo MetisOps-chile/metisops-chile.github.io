@@ -1,26 +1,25 @@
-/* MetisOps featured publication · 2026-12-29 */
+/* MetisOps featured publication · 2026-12-31 */
 window.METIS_FEATURED={
-  "image": "/assets/editorial/2026-12-28/2026-el-ano.jpg",
-  "article": "/insights/2026-el-ano-que-nadie-predijo.html",
+  "image": "/assets/editorial/2026-12-31/2026-en-10-cifras.jpg",
+  "article": "/insights/2026-en-10-cifras.html",
   "copy": {
     "es": {
-      "heroKicker": "29 de diciembre de 2026 · Economía",
-      "featureTitle": "2026:",
-      "featureSubtitle": "el año que nadie predijo.",
-      "heroDesc": "Un balance editorial sobre los pronósticos de crecimiento de 2026 y la distancia entre las expectativas y los resultados.",
+      "heroKicker": "31 de diciembre de 2026 · Balance del año",
+      "featureTitle": "2026 en",
+      "featureSubtitle": "10 cifras.",
+      "heroDesc": "El balance del año de MetisOps reúne diez indicadores de Chile: crecimiento, empleo, precios, tasas, dólar, minería, medio ambiente y hogares.",
       "featureRead": "Ver publicación",
       "photoNote": "Portada editorial · MetisOps",
-      "tech": "Economía · Perspectivas",
-      "insight1": "2026: el año que nadie predijo.",
+      "tech": "Economía · Balance anual",
+      "insight1": "2026 en 10 cifras.",
       "featureDialogKicker": "MetisOps Insights · Lectura diaria",
       "featureSources": "Ver carrusel original",
       "featureSocial": "Ver publicaciones de MetisOps",
       "closeFeature": "Cerrar historia",
-      "alt": "2026: el año que nadie predijo.",
+      "alt": "2026 en 10 cifras.",
       "paragraphs": [
-        "En diciembre de 2025, el Banco Central proyectaba que Chile crecería entre 2% y 3% en 2026. El balance editorial de MetisOps del 29 de diciembre sigue las sucesivas revisiones a la baja hasta una contracción proyectada de 0,5%. El FMI y la Cepal también redujeron sus estimaciones.",
-        "El análisis identifica la menor producción minera, el encarecimiento del petróleo, condiciones climáticas adversas y la debilidad de la demanda interna como factores que no quedaron suficientemente reflejados en los pronósticos iniciales.",
-        "Para las empresas, la lección es trabajar con escenarios y señales de revisión, no con una única cifra presupuestaria. Las cifras del año siguen siendo proyecciones: el dato oficial se publicará en 2027."
+        "El balance del año de MetisOps reúne diez indicadores de Chile: crecimiento, empleo, precios, tasas, dólar, minería, medio ambiente y hogares.",
+        "La edición especial contrapone el desempeño del cobre con el panorama económico de Chile. El carrusel original reúne las diez cifras y su contexto; las estimaciones del año no equivalen necesariamente a cifras definitivas."
       ],
       "recentTitle": "Publicaciones recientes",
       "recentAI": "¿Qué empleos cambiará primero la IA en Chile?",
@@ -49,26 +48,27 @@ window.METIS_FEATURED={
       "recentRobots": "El trabajo invisible detrás de las máquinas.",
       "recentDateRobots": "17 dic 2026 · Industria · Tecnología",
       "recentSovereignty": "Riqueza sin soberanía.",
-      "recentDateSovereignty": "15 dic 2026 · Economía · Estrategia"
+      "recentDateSovereignty": "15 dic 2026 · Economía · Estrategia",
+      "recentDateBalance": "31 de diciembre de 2026 · Balance del año",
+      "recentBalance": "2026 en 10 cifras."
     },
     "en": {
-      "heroKicker": "29 December 2026 · Economy",
-      "featureTitle": "2026:",
-      "featureSubtitle": "the year nobody forecast.",
-      "heroDesc": "An editorial review of 2026 growth forecasts and the gap between expectations and outcomes.",
+      "heroKicker": "31 December 2026 · Year in review",
+      "featureTitle": "2026 in",
+      "featureSubtitle": "10 numbers.",
+      "heroDesc": "MetisOps’ year-end review brings together ten Chilean indicators: growth, employment, prices, interest rates, the dollar, mining, the environment and households.",
       "featureRead": "View publication",
       "photoNote": "Editorial cover · MetisOps",
-      "tech": "Economy · Outlook",
-      "insight1": "2026: the year nobody forecast.",
+      "tech": "Economy · Year in review",
+      "insight1": "2026 in 10 numbers.",
       "featureDialogKicker": "MetisOps Insights · Daily reading",
       "featureSources": "View original carousel",
       "featureSocial": "View MetisOps publications",
       "closeFeature": "Close story",
-      "alt": "2026: the year nobody forecast.",
+      "alt": "2026 in 10 numbers.",
       "paragraphs": [
-        "In December 2025, Chile’s central bank forecast growth of 2–3% in 2026. MetisOps’ 29 December editorial traces successive downward revisions to a projected contraction of 0.5%. The IMF and ECLAC also lowered their estimates.",
-        "The editorial examines weaker mining output, higher oil prices, adverse weather and subdued domestic demand as factors that were not adequately captured by initial forecasts.",
-        "For companies, the lesson is to budget with scenarios and clear review triggers rather than a single number. The 2026 figures remain projections: official annual data will be published in 2027."
+        "MetisOps’ year-end review brings together ten Chilean indicators: growth, employment, prices, interest rates, the dollar, mining, the environment and households.",
+        "This special edition contrasts copper’s performance with Chile’s economic outlook. The original carousel presents the ten figures in context; year-end estimates are not necessarily final figures."
       ],
       "recentTitle": "Recent publications",
       "recentAI": "Which jobs will AI change first in Chile?",
@@ -97,26 +97,27 @@ window.METIS_FEATURED={
       "recentRobots": "The invisible work behind machines.",
       "recentDateRobots": "17 Dec 2026 · Industry · Technology",
       "recentSovereignty": "Wealth without sovereignty.",
-      "recentDateSovereignty": "15 Dec 2026 · Economy · Strategy"
+      "recentDateSovereignty": "15 Dec 2026 · Economy · Strategy",
+      "recentDateBalance": "31 December 2026 · Year in review",
+      "recentBalance": "2026 in 10 numbers."
     },
     "zh": {
-      "heroKicker": "2026年12月29日 · 经济",
+      "heroKicker": "2026年12月31日 · 年度回顾",
       "featureTitle": "2026年：",
-      "featureSubtitle": "无人预料的一年。",
-      "heroDesc": "回顾2026年经济增长预测，以及预期与实际结果之间的差距。",
+      "featureSubtitle": "十个数字。",
+      "heroDesc": "MetisOps 年度回顾汇集智利十项指标，涵盖经济增长、就业、物价、利率、美元、矿业、环境和家庭。",
       "featureRead": "查看内容",
       "photoNote": "编辑封面 · MetisOps",
-      "tech": "经济 · 展望",
-      "insight1": "2026年： 无人预料的一年。",
+      "tech": "经济 · 年度回顾",
+      "insight1": "2026年： 十个数字。",
       "featureDialogKicker": "MetisOps Insights · 每日阅读",
       "featureSources": "查看原始轮播",
       "featureSocial": "浏览 MetisOps 出版内容",
       "closeFeature": "关闭文章",
-      "alt": "2026年： 无人预料的一年。",
+      "alt": "2026年： 十个数字。",
       "paragraphs": [
-        "2025年12月，智利央行预计2026年经济增长2%至3%。MetisOps于12月29日发布的评论回顾了预测连续下调、直至预计萎缩0.5%的过程。国际货币基金组织和拉美经委会也下调了估值。",
-        "文章探讨了矿业产量下降、油价上涨、不利天气以及国内需求疲弱等未能在初期预测中得到充分反映的因素。",
-        "对企业而言，预算应基于多种情景，并明确何时调整，而不是押注单一数字。2026年的数字仍属预测，官方年度数据将于2027年公布。"
+        "MetisOps 年度回顾汇集智利十项指标，涵盖经济增长、就业、物价、利率、美元、矿业、环境和家庭。",
+        "本特别版对比铜市场表现与智利经济形势。原始轮播介绍十项数据及其背景；年度估计值不一定是最终数据。"
       ],
       "recentTitle": "近期出版内容",
       "recentAI": "人工智能最先改变智利的哪些工作？",
@@ -145,13 +146,15 @@ window.METIS_FEATURED={
       "recentRobots": "机器背后的隐形劳动。",
       "recentDateRobots": "2026年12月17日 · 工业 · 技术",
       "recentSovereignty": "没有主权的财富。",
-      "recentDateSovereignty": "2026年12月15日 · 经济 · 战略"
+      "recentDateSovereignty": "2026年12月15日 · 经济 · 战略",
+      "recentDateBalance": "2026年12月31日 · 年度回顾",
+      "recentBalance": "2026年： 十个数字。"
     }
   },
   "links": [
     [
       "MetisOps · Instagram",
-      "https://www.instagram.com/metisops.global/p/DhhDjA-Flm7/"
+      "https://www.instagram.com/metisops.global/p/Dhn8x_klmDh/"
     ]
   ]
 };

@@ -1,1049 +1,1079 @@
 {
- "actualizado": "2026-12-31",
- "fallback": {
-  "dolar": {
-   "valor": 1021.95,
-   "fecha": "2026-12-30"
-  },
-  "euro": {
-   "valor": 1086.83,
-   "fecha": "2026-12-30"
-  },
-  "uf": {
-   "valor": 41678.5,
-   "fecha": "2026-12-31"
-  },
-  "utm": {
-   "valor": 72802,
-   "fecha": "2026-12-01"
-  },
-  "ipc": {
-   "valor": 0.6,
-   "fecha": "2026-11-01"
-  },
-  "tpm": {
-   "valor": 4.75,
-   "fecha": "2026-12-30"
-  },
-  "libra_cobre": {
-   "valor": 5.45,
-   "fecha": "2026-12-30"
-  },
-  "imacec": {
-   "valor": -1.7,
-   "fecha": "2026-10-01"
-  },
-  "tasa_desempleo": {
-   "valor": 9.66,
-   "fecha": "2026-11-01"
-  }
- },
- "commodities": [
-  {
-   "nombre": {
-    "es": "Petróleo Brent",
-    "en": "Brent crude",
-    "pt": "Petróleo Brent"
-   },
-   "valor": 89.37,
-   "fecha": "2026-12-29",
-   "fuente": "Reuters (cierre de futuros)",
-   "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
-  },
-  {
-   "nombre": {
-    "es": "Petróleo WTI",
-    "en": "WTI crude",
-    "pt": "Petróleo WTI"
-   },
-   "valor": 78.93,
-   "fecha": "2026-12-29",
-   "fuente": "Reuters (cierre de futuros)",
-   "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
-  },
-  {
-   "nombre": {
-    "es": "Oro",
-    "en": "Gold",
-    "pt": "Ouro"
-   },
-   "valor": 3603.47,
-   "fecha": "2026-12-28",
-   "fuente": "Yahoo Finance (cierre spot previo informado el 29 dic.)",
-   "url": "https://ca.finance.yahoo.com/news/gold-price-today-december-29-110912368.html"
-  },
-  {
-   "nombre": {
-    "es": "Carbonato de litio (por tonelada)",
-    "en": "Lithium carbonate (per tonne)",
-    "pt": "Carbonato de lítio (por tonelada)"
-   },
-   "valor": 12632,
-   "fecha": "2026-12-29",
-   "fuente": "GFEX LC2705 vía Axis Intelligence (CNY/t con IVA, convertido a USD a 6,6797 CNY/USD)",
-   "url": "https://axis-intelligence.com/lithium-price/"
-  },
-  {
-   "nombre": {
-    "es": "Flete contenedor 40' (Drewry WCI)",
-    "en": "40ft container freight (Drewry WCI)",
-    "pt": "Frete contêiner 40' (Drewry WCI)"
-   },
-   "valor": 4609,
-   "fecha": "2026-12-17",
-   "fuente": "Drewry (último informe oficial localizado)",
-   "url": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update?topics=Freight+Cost+Benchmarking"
-  }
- ],
- "fx": [
-  {
-   "codigo": "EUR",
-   "clp": 1089.21,
-   "moneda": {
-    "es": "Euro",
-    "en": "Euro",
-    "pt": "Euro"
-   }
-  },
-  {
-   "codigo": "GBP",
-   "clp": 1305.48,
-   "moneda": {
-    "es": "Libra esterlina",
-    "en": "British pound",
-    "pt": "Libra esterlina"
-   }
-  },
-  {
-   "codigo": "BRL",
-   "clp": 180.69,
-   "moneda": {
-    "es": "Real brasileño",
-    "en": "Brazilian real",
-    "pt": "Real brasileiro"
-   }
-  },
-  {
-   "codigo": "CNY",
-   "clp": 153.88,
-   "moneda": {
-    "es": "Yuan chino",
-    "en": "Chinese yuan",
-    "pt": "Yuan chinês"
-   }
-  },
-  {
-   "codigo": "PEN",
-   "clp": 293.21,
-   "moneda": {
-    "es": "Sol peruano",
-    "en": "Peruvian sol",
-    "pt": "Sol peruano"
-   }
-  },
-  {
-   "codigo": "MXN",
-   "clp": 51.4,
-   "moneda": {
-    "es": "Peso mexicano",
-    "en": "Mexican peso",
-    "pt": "Peso mexicano"
-   }
-  },
-  {
-   "codigo": "JPY",
-   "clp": 6.323,
-   "moneda": {
-    "es": "Yen japonés",
-    "en": "Japanese yen",
-    "pt": "Iene japonês"
-   }
-  },
-  {
-   "codigo": "ARS",
-   "clp": 0.6307,
-   "moneda": {
-    "es": "Peso argentino",
-    "en": "Argentine peso",
-    "pt": "Peso argentino"
-   }
-  },
-  {
-   "codigo": "BTC",
-   "clp": 49020398,
-   "moneda": {
-    "es": "Bitcoin",
-    "en": "Bitcoin",
-    "pt": "Bitcoin"
-   }
-  }
- ],
- "news": [
-  {
-   "fecha": "2026-12-29",
-   "fuente": "MetisOps Insights",
-   "url": "https://www.metisops.cl/insights/2026-el-ano-que-nadie-predijo.html",
-   "tema": {
-    "es": "Economía · Perspectivas",
-    "en": "Economy · Outlook",
-    "zh": "经济 · 展望"
-   },
-   "titular": {
-    "es": "2026: el año que nadie predijo.",
-    "en": "2026: the year nobody forecast.",
-    "zh": "2026年： 无人预料的一年。"
-   },
-   "resumen": {
-    "es": "Un balance editorial sobre los pronósticos de crecimiento de 2026 y la distancia entre las expectativas y los resultados.",
-    "en": "An editorial review of 2026 growth forecasts and the gap between expectations and outcomes.",
-    "zh": "回顾2026年经济增长预测，以及预期与实际结果之间的差距。"
-   }
-  },
-  {
-   "fecha": "2026-12-28",
-   "fuente": "MetisOps Insights",
-   "url": "https://www.metisops.cl/insights/una-mina-un-rio-y-cinco-respuestas.html",
-   "tema": {
-    "es": "Minería · Medio ambiente",
-    "en": "Mining · Environment",
-    "zh": "矿业 · 环境"
-   },
-   "titular": {
-    "es": "Una mina, un río y cinco respuestas.",
-    "en": "One mine, one river, five responses.",
-    "zh": "一座矿山、一条河流， 五种回应。"
-   },
-   "resumen": {
-    "es": "Una mirada editorial a las respuestas del Gobierno, el Congreso, la justicia, la empresa y los mercados ante la crisis del Mapocho.",
-    "en": "An editorial look at how government, Congress, the courts, the company and markets responded to the Mapocho crisis.",
-    "zh": "从编辑视角审视政府、国会、司法机构、企业与市场对马波乔河危机的回应。"
-   }
-  },
-  {
-   "fecha": "2026-12-24",
-   "fuente": "MetisOps Insights",
-   "url": "https://www.metisops.cl/insights/la-navidad-del-10.html",
-   "tema": {
-    "es": "Economía · Trabajo",
-    "en": "Economy · Labour",
-    "zh": "经济 · 就业"
-   },
-   "titular": {
-    "es": "La Navidad del 10%.",
-    "en": "A Christmas with 10% unemployment.",
-    "zh": "失业率达10%的圣诞节。"
-   },
-   "resumen": {
-    "es": "En agosto–octubre de 2026, el desempleo en Chile llegó al 10,0%, con 1.036.291 personas desocupadas, según el INE.",
-    "en": "Chile’s unemployment rate reached 10.0% in August–October 2026, with 1,036,291 people unemployed, according to INE.",
-    "zh": "智利国家统计局数据显示，2026年8月至10月，智利失业率达10.0%，失业人数为1,036,291人。"
-   }
-  },
-  {
-   "fecha": "2026-12-23",
-   "fuente": "MetisOps Insights",
-   "url": "https://www.metisops.cl/insights/el-cobre-valio-mas.html",
-   "tema": {
-    "es": "Minería · Economía",
-    "en": "Mining · Economy",
-    "zh": "矿业 · 经济"
-   },
-   "titular": {
-    "es": "El año en que el cobre valió más y Chile produjo menos.",
-    "en": "The year copper prices rose and Chile produced less.",
-    "zh": "铜价上涨、智利铜产量下降的一年。"
-   },
-   "resumen": {
-    "es": "Al 18 de diciembre, el precio del cobre promediaba US$6,09/lb. Cochilco proyectaba menor producción chilena en 2026.",
-    "en": "Through 18 December, copper averaged US$6.09/lb. Cochilco projected lower Chilean output for 2026.",
-    "zh": "截至12月18日，铜均价为每磅6.09美元。智利铜业委员会预计2026年智利铜产量下降。"
-   }
-  },
-  {
-   "fecha": "2026-12-22",
-   "fuente": "MetisOps · Instagram",
-   "url": "https://www.instagram.com/metisops.global/p/DhQaFeAx8Z2/",
-   "tema": {
-    "es": "MetisOps",
-    "en": "MetisOps",
-    "zh": "MetisOps"
-   },
-   "titular": {
-    "es": "Felices fiestas.",
-    "en": "Happy holidays.",
-    "zh": "节日快乐。"
-   },
-   "resumen": {
-    "es": "Saludo de fin de año de MetisOps.",
-    "en": "A year-end greeting from MetisOps.",
-    "zh": "MetisOps的年终问候。"
-   }
-  },
-  {
-   "fecha": "2026-12-21",
-   "fuente": "MetisOps Insights",
-   "url": "https://www.metisops.cl/insights/el-precio-invisible-del-cobre.html",
-   "tema": {
-    "es": "Minería · Gestión de riesgos",
-    "en": "Mining · Risk management",
-    "zh": "矿业 · 风险管理"
-   },
-   "titular": {
-    "es": "El precio invisible del cobre.",
-    "en": "The hidden cost of copper.",
-    "zh": "铜的隐形成本。"
-   },
-   "resumen": {
-    "es": "¿Cuánto cuesta realmente producir una tonelada de cobre?",
-    "en": "What does it really cost to produce a tonne of copper?",
-    "zh": "生产一吨铜的实际成本是多少？"
-   }
-  },
-  {
-   "fecha": "2026-12-20",
-   "fuente": "MetisOps · Instagram",
-   "url": "https://www.instagram.com/metisops.global/p/DhMoD3zEd3A/",
-   "tema": {
-    "es": "Trabajo · Tecnología",
-    "en": "Labour · Technology",
-    "zh": "工作 · 技术"
-   },
-   "titular": {
-    "es": "¿Qué empleos cambiará primero la IA en Chile?",
-    "en": "Which jobs will AI change first in Chile?",
-    "zh": "人工智能最先改变智利的哪些工作？"
-   },
-   "resumen": {
-    "es": "Reflexión sobre cómo la inteligencia artificial puede transformar el empleo en Chile.",
-    "en": "A reflection on how AI may transform employment in Chile.",
-    "zh": "探讨人工智能如何改变智利的就业。"
-   }
-  },
-  {
-   "fecha": "2026-12-19",
-   "fuente": "MetisOps · Instagram",
-   "url": "https://www.instagram.com/metisops.global/p/DhJrn1bxyYy/",
-   "tema": {
-    "es": "Gestión pública",
-    "en": "Public governance",
-    "zh": "公共治理"
-   },
-   "titular": {
-    "es": "¿Quién lleva el timón?",
-    "en": "Who is steering the ship?",
-    "zh": "谁在掌舵？"
-   },
-   "resumen": {
-    "es": "Una mirada sobre la competencia técnica, la habilidad política y la dirección estratégica del gobierno.",
-    "en": "A look at technical competence, political skill and the strategic direction of government.",
-    "zh": "探讨技术能力、政治技巧与政府战略方向。"
-   }
-  },
-  {
-   "fecha": "2026-12-18",
-   "fuente": "MetisOps Insights",
-   "url": "https://www.metisops.cl/insights/las-manos-que-mueven-el-mundo.html",
-   "tema": {
-    "es": "Economía · Trabajo y migración",
-    "en": "Economy · Labour and migration",
-    "zh": "经济 · 劳动与移民",
-    "pt": "Economia · Trabalho e migração"
-   },
-   "titular": {
-    "es": "Las manos que mueven el mundo.",
-    "en": "The hands that move the world.",
-    "zh": "推动世界 前行的双手。",
-    "pt": "As mãos que movem o mundo."
-   },
-   "resumen": {
-    "es": "La economía global depende de millones de personas cuyo trabajo muchas veces permanece invisible.",
-    "en": "The global economy depends on millions of people whose work often remains invisible.",
-    "zh": "全球经济依靠数以百万计的劳动者，而他们的贡献往往不为人所见。",
-    "pt": "A economia global depende de milhões de pessoas cujo trabalho muitas vezes permanece invisível."
-   }
-  },
-  {
-   "fecha": "2026-12-17",
-   "fuente": "MetisOps · Instagram",
-   "url": "https://www.instagram.com/p/DhDVS_-xp83/",
-   "tema": {
-    "es": "MetisOps",
-    "en": "MetisOps",
-    "zh": "MetisOps"
-   },
-   "titular": {
-    "es": "Una nueva mirada. Una perspectiva más amplia.",
-    "en": "A new look. A broader perspective.",
-    "zh": "新面貌，更广阔的视角。"
-   },
-   "resumen": {
-    "es": "Presentación de la nueva identidad y del enfoque de inteligencia económica, investigación internacional y contenidos editoriales.",
-    "en": "Introducing the new MetisOps identity and its economic intelligence, international research and editorial focus.",
-    "zh": "介绍MetisOps的新形象，以及经济情报、国际研究和编辑内容方向。"
-   }
-  },
-  {
-   "fecha": "2026-12-17",
-   "fuente": "MetisOps · Instagram",
-   "url": "https://www.instagram.com/p/DhCKXIikUo2/",
-   "tema": {
-    "es": "Industria · Tecnología",
-    "en": "Industry · Technology",
-    "zh": "工业 · 技术"
-   },
-   "titular": {
-    "es": "El trabajo invisible detrás de las máquinas.",
-    "en": "The invisible work behind machines.",
-    "zh": "机器背后的隐形劳动。"
-   },
-   "resumen": {
-    "es": "Una reflexión sobre el trabajo humano que sostiene la automatización industrial.",
-    "en": "A reflection on the human work that underpins industrial automation.",
-    "zh": "思考支撑工业自动化的人类劳动。"
-   }
-  },
-  {
-   "fecha": "2026-12-15",
-   "fuente": "MetisOps · Instagram",
-   "url": "https://www.instagram.com/p/Dg--K2Cie-9/",
-   "tema": {
-    "es": "Economía · Estrategia",
-    "en": "Economy · Strategy",
-    "zh": "经济 · 战略"
-   },
-   "titular": {
-    "es": "Riqueza sin soberanía.",
-    "en": "Wealth without sovereignty.",
-    "zh": "没有主权的财富。"
-   },
-   "resumen": {
-    "es": "Una pregunta de MetisOps sobre la relación entre prosperidad y autonomía tecnológica.",
-    "en": "A MetisOps question about prosperity and technological autonomy.",
-    "zh": "MetisOps探讨繁荣与技术自主之间的关系。"
-   }
-  },
-  {
-   "fecha": "2026-12-07",
-   "fuente": "Reuters (vía Longbridge)",
-   "url": "https://longbridge.com/en/news/307996841",
-   "tema": {
-    "es": "Petróleo",
-    "en": "Oil",
-    "pt": "Petróleo"
-   },
-   "titular": {
-    "es": "El Brent cae bajo US$ 90 por expectativas de mayor oferta",
-    "en": "Brent falls below US$ 90 on expectations of ample supply",
-    "pt": "Brent cai abaixo de US$ 90 com expectativa de mais oferta"
-   },
-   "resumen": {
-    "es": "El lunes el Brent cerró en US$ 89,89 por barril (−1,9%) y el WTI en US$ 81,59 (−1,9%), pese a los ataques a buques tanque.",
-    "en": "On Monday Brent settled at US$ 89.89 a barrel (−1.9%) and WTI at US$ 81.59 (−1.9%), despite attacks on tankers.",
-    "pt": "Na segunda-feira o Brent fechou em US$ 89,89 por barril (−1,9%) e o WTI em US$ 81,59 (−1,9%), apesar dos ataques a petroleiros."
-   }
-  },
-  {
-   "fecha": "2026-12-07",
-   "fuente": "Kitco",
-   "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm",
-   "tema": {
-    "es": "Oro",
-    "en": "Gold",
-    "pt": "Ouro"
-   },
-   "titular": {
-    "es": "El oro retrocede bajo US$ 3.800 antes de la decisión de la Fed",
-    "en": "Gold slips below US$ 3,800 ahead of the Fed decision",
-    "pt": "Ouro recua abaixo de US$ 3.800 antes da decisão do Fed"
-   },
-   "resumen": {
-    "es": "El oro spot bajó 0,44% a unos US$ 3.777,30 la onza mientras se profundizaba la caída de Wall Street.",
-    "en": "Spot gold fell 0.44% to about US$ 3,777.30 an ounce as the Wall Street selloff deepened.",
-    "pt": "O ouro à vista caiu 0,44%, para cerca de US$ 3.777,30 a onça, enquanto se aprofundava a queda de Wall Street."
-   }
-  },
-  {
-   "fecha": "2026-12-07",
-   "fuente": "BioBioChile",
-   "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/07/argentina-entra-en-disputa-con-chile-por-logistica-para-exportacion-ante-megaproyecto-minero.shtml",
-   "tema": {
-    "es": "Logística",
-    "en": "Logistics",
-    "pt": "Logística"
-   },
-   "titular": {
-    "es": "Argentina disputa a Chile la logística de exportación de su nueva minería",
-    "en": "Argentina challenges Chile for the export logistics of its new mining projects",
-    "pt": "Argentina disputa com o Chile a logística de exportação de sua nova mineração"
-   },
-   "resumen": {
-    "es": "Autoridades de Santa Fe promueven la salida por el Paraná y el Atlántico, ante proyectos que sumarían casi 22 millones de toneladas anuales de carga entre 2027 y 2035.",
-    "en": "Santa Fe officials are promoting exports via the Paraná river and the Atlantic, as projects could add almost 22 million tonnes of cargo a year between 2027 and 2035.",
-    "pt": "Autoridades de Santa Fe promovem a saída pelo Paraná e pelo Atlântico, diante de projetos que somariam quase 22 milhões de toneladas anuais de carga entre 2027 e 2035."
-   }
-  },
-  {
-   "fecha": "2026-12-04",
-   "fuente": "Reporte Minero",
-   "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/ocde-contraccion-economia-chile-2026-caida-mineria",
-   "tema": {
-    "es": "Economía",
-    "en": "Economy",
-    "pt": "Economia"
-   },
-   "titular": {
-    "es": "La OCDE proyecta que la economía chilena se contraerá 0,6% en 2026",
-    "en": "OECD projects Chile's economy will shrink 0.6% in 2026",
-    "pt": "OCDE projeta contração de 0,6% da economia chilena em 2026"
-   },
-   "resumen": {
-    "es": "La OCDE recortó en 2,3 puntos su proyección de junio (1,7%) por la debilidad minera, que cayó 12,9% en el tercer trimestre; para 2027 espera un alza de 2,3%.",
-    "en": "The OECD cut its June forecast (1.7%) by 2.3 points on weak mining, which fell 12.9% in the third quarter; it expects 2.3% growth in 2027.",
-    "pt": "A OCDE cortou em 2,3 pontos sua projeção de junho (1,7%) pela fraqueza da mineração, que caiu 12,9% no terceiro trimestre; para 2027 espera alta de 2,3%."
-   }
-  },
-  {
-   "fecha": "2026-12-04",
-   "fuente": "MundoMarítimo",
-   "url": "https://www.mundomaritimo.cl/noticias/editor/58008",
-   "tema": {
-    "es": "Puertos",
-    "en": "Ports",
-    "pt": "Portos"
-   },
-   "titular": {
-    "es": "Puertos de Chile enfrentan el desafío de ampliar capacidad y modernizar las concesiones",
-    "en": "Chile's ports face the challenge of expanding capacity and modernising concessions",
-    "pt": "Portos do Chile enfrentam o desafio de ampliar a capacidade e modernizar as concessões"
-   },
-   "resumen": {
-    "es": "Un estudio encargado por Camport identifica la ampliación de Valparaíso como la opción más eficiente para atender 1 millón de TEU adicionales en la zona central hacia 2050.",
-    "en": "A Camport-commissioned study identifies expanding Valparaíso as the most efficient option to handle an additional 1 million TEU in central Chile by 2050.",
-    "pt": "Um estudo encomendado pela Camport aponta a ampliação de Valparaíso como a opção mais eficiente para atender 1 milhão de TEU adicionais na zona central até 2050."
-   }
-  },
-  {
-   "fecha": "2026-12-03",
-   "fuente": "Drewry",
-   "url": "https://www.drewry.co.uk/WCI",
-   "tema": {
-    "es": "Fletes",
-    "en": "Freight",
-    "pt": "Fretes"
-   },
-   "titular": {
-    "es": "El índice de fletes de contenedores de Drewry sube 7% en la semana",
-    "en": "Drewry's container freight index rises 7% on the week",
-    "pt": "Índice de fretes de contêineres da Drewry sobe 7% na semana"
-   },
-   "resumen": {
-    "es": "El World Container Index compuesto llegó a US$ 4.308 por contenedor de 40 pies el 3 de diciembre, 7% más que la semana anterior.",
-    "en": "The composite World Container Index reached US$ 4,308 per 40ft container on December 3, up 7% from the previous week.",
-    "pt": "O World Container Index composto chegou a US$ 4.308 por contêiner de 40 pés em 3 de dezembro, 7% acima da semana anterior."
-   }
-  }
- ],
- "semana": {
-  "desde": "2026-11-23",
-  "tema": "Disciplina de capital",
-  "pregunta": {
-   "es": "¿Si evaluara hoy el capital pendiente de comprometer, mantendría su decisión de inversión?",
-   "en": "If you assessed the capital not yet committed today, would you maintain your investment decision?",
-   "pt": "Se avaliasse hoje o capital ainda não comprometido, manteria sua decisão de investimento?"
-  },
-  "post_url": ""
- },
- "publicaciones": [
-  {
-   "fecha": "2026-12-29",
-   "texto": {
-    "es": "2026: el año que nadie predijo.",
-    "en": "2026: the year nobody forecast.",
-    "zh": "2026年： 无人预料的一年。"
-   },
-   "url": "https://www.metisops.cl/insights/2026-el-ano-que-nadie-predijo.html",
-   "instagram": "https://www.instagram.com/p/DhhDjA-Flm7/"
-  },
-  {
-   "fecha": "2026-12-28",
-   "texto": {
-    "es": "Una mina, un río y cinco respuestas.",
-    "en": "One mine, one river, five responses.",
-    "zh": "一座矿山、一条河流， 五种回应。"
-   },
-   "url": "https://www.metisops.cl/insights/una-mina-un-rio-y-cinco-respuestas.html",
-   "instagram": "https://www.instagram.com/p/Dhf1e7Glmea/"
-  },
-  {
-   "fecha": "2026-12-24",
-   "texto": {
-    "es": "La Navidad del 10%.",
-    "en": "A Christmas with 10% unemployment.",
-    "zh": "失业率达10%的圣诞节。"
-   },
-   "url": "https://www.metisops.cl/insights/la-navidad-del-10.html",
-   "instagram": "https://www.instagram.com/p/DhVsHs_kTt7/"
-  },
-  {
-   "fecha": "2026-12-23",
-   "texto": {
-    "es": "El año en que el cobre valió más y Chile produjo menos.",
-    "en": "The year copper prices rose and Chile produced less.",
-    "zh": "铜价上涨、智利铜产量下降的一年。"
-   },
-   "url": "https://www.metisops.cl/insights/el-cobre-valio-mas.html",
-   "instagram": "https://www.instagram.com/p/DhTIfv7EaDH/"
-  },
-  {
-   "fecha": "2026-12-22",
-   "texto": {
-    "es": "Felices fiestas.",
-    "en": "Happy holidays.",
-    "zh": "节日快乐。"
-   },
-   "url": "https://www.instagram.com/metisops.global/p/DhQaFeAx8Z2/",
-   "instagram": "https://www.instagram.com/p/DhQaFeAx8Z2/"
-  },
-  {
-   "fecha": "2026-12-21",
-   "texto": {
-    "es": "El precio invisible del cobre.",
-    "en": "The hidden cost of copper.",
-    "zh": "铜的隐形成本。"
-   },
-   "url": "https://www.metisops.cl/insights/el-precio-invisible-del-cobre.html",
-   "instagram": "https://www.instagram.com/p/DhPFrZGEcMI/"
-  },
-  {
-   "fecha": "2026-12-20",
-   "texto": {
-    "es": "¿Qué empleos cambiará primero la IA en Chile?",
-    "en": "Which jobs will AI change first in Chile?",
-    "zh": "人工智能最先改变智利的哪些工作？"
-   },
-   "url": "https://www.instagram.com/metisops.global/p/DhMoD3zEd3A/",
-   "instagram": "https://www.instagram.com/p/DhMoD3zEd3A/"
-  },
-  {
-   "fecha": "2026-12-19",
-   "texto": {
-    "es": "¿Quién lleva el timón?",
-    "en": "Who is steering the ship?",
-    "zh": "谁在掌舵？"
-   },
-   "url": "https://www.instagram.com/metisops.global/p/DhJrn1bxyYy/",
-   "instagram": "https://www.instagram.com/p/DhJrn1bxyYy/"
-  },
-  {
-   "fecha": "2026-12-18",
-   "texto": {
-    "es": "Las manos que mueven el mundo.",
-    "en": "The hands that move the world.",
-    "zh": "推动世界 前行的双手。",
-    "pt": "As mãos que movem o mundo."
-   },
-   "url": "https://www.metisops.cl/insights/las-manos-que-mueven-el-mundo.html",
-   "instagram": "https://www.instagram.com/p/DhGM-MjkVhh/"
-  },
-  {
-   "fecha": "2026-12-17",
-   "texto": {
-    "es": "Una nueva mirada. Una perspectiva más amplia.",
-    "en": "A new look. A broader perspective.",
-    "zh": "新面貌，更广阔的视角。"
-   },
-   "url": "https://www.instagram.com/p/DhDVS_-xp83/",
-   "instagram": "https://www.instagram.com/p/DhDVS_-xp83/"
-  },
-  {
-   "fecha": "2026-12-17",
-   "texto": {
-    "es": "El trabajo invisible detrás de las máquinas.",
-    "en": "The invisible work behind machines.",
-    "zh": "机器背后的隐形劳动。"
-   },
-   "url": "https://www.instagram.com/p/DhCKXIikUo2/",
-   "instagram": "https://www.instagram.com/p/DhCKXIikUo2/"
-  },
-  {
-   "fecha": "2026-12-15",
-   "texto": {
-    "es": "Riqueza sin soberanía.",
-    "en": "Wealth without sovereignty.",
-    "zh": "没有主权的财富。"
-   },
-   "url": "https://www.instagram.com/p/Dg--K2Cie-9/",
-   "instagram": "https://www.instagram.com/p/Dg--K2Cie-9/"
-  },
-  {
-   "fecha": "2026-11-24",
-   "texto": {
-    "es": "¿Si evaluara hoy el capital pendiente de comprometer, mantendría su decisión de inversión?",
-    "en": "If you assessed the capital not yet committed today, would you maintain your investment decision?",
-    "pt": "Se avaliasse hoje o capital ainda não comprometido, manteria sua decisão de investimento?"
-   },
-   "url": ""
-  },
-  {
-   "fecha": "2026-11-17",
-   "texto": {
-    "es": "¿Qué parte de tu próxima puesta en marcha todavía no tiene responsable ni fecha?",
-    "en": "Which part of your next plant start-up still has no owner and no date?",
-    "pt": "Que parte da sua próxima partida de planta ainda não tem responsável nem data?"
-   },
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528550827116879872"
-  },
-  {
-   "fecha": "2026-11-12",
-   "texto": {
-    "es": "¿Cuándo fue la última vez que alguien revisó la fórmula de reajuste de tus contratos de transporte?",
-    "en": "When did anyone last review the price-adjustment formula in your transport contracts?",
-    "pt": "Quando foi a última vez que alguém revisou a fórmula de reajuste dos seus contratos de transporte?"
-   },
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7526660222606778368"
-  },
-  {
-   "fecha": "2026-11-06",
-   "texto": {
-    "es": "El contrato se firma una vez. El valor se pierde todos los meses.",
-    "en": "A contract is signed once. Value is lost every month.",
-    "pt": "O contrato é assinado uma vez. O valor se perde todos os meses."
-   },
-   "url": "https://lnkd.in/p/dJsjBEuq"
-  }
- ],
- "prensa_mundial": [
-  {
-   "pais": {
-    "es": "Estados Unidos",
-    "en": "United States",
-    "pt": "Estados Unidos",
-    "zh": "美国"
-   },
-   "codigo": "US",
-   "medio": "Associated Press",
-   "estatal": false,
-   "fecha": "2026-12-29",
-   "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6",
-   "titular": {
-    "es": "Wall Street retrocede al cierre por presión tecnológica",
-    "en": "Technology shares weigh on Wall Street",
-    "pt": "Ações de tecnologia pressionam Wall Street",
-    "zh": "科技股拖累华尔街"
-   },
-   "resumen": {
-    "es": "El S&P 500 cerró en 7.393,40 puntos; los inversores siguen atentos a los rendimientos de los bonos y a la próxima publicación de las actas de la Fed.",
-    "en": "The S&P 500 closed at 7,393.40; investors are monitoring bond yields and the upcoming release of Fed minutes.",
-    "pt": "O S&P 500 encerrou em 7.393,40 pontos; investidores acompanham os juros dos títulos e a próxima ata do Fed.",
-    "zh": "标普500指数收于7393.40点，投资者关注债券收益率及即将公布的美联储会议纪要。"
-   }
-  },
-  {
-   "pais": {
-    "es": "Reino Unido",
-    "en": "United Kingdom",
-    "pt": "Reino Unido",
-    "zh": "英国"
-   },
-   "codigo": "GB",
-   "medio": "The Guardian",
-   "estatal": false,
-   "fecha": "2026-12-29",
-   "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-   "titular": {
-    "es": "Poundstretcher busca una salida a su crisis",
-    "en": "Poundstretcher seeks a way out of financial distress",
-    "pt": "Poundstretcher busca saída para sua crise",
-    "zh": "Poundstretcher寻求摆脱财务困境"
-   },
-   "resumen": {
-    "es": "La cadena británica anunció su intención de nombrar administradores; el proceso pone en riesgo alrededor de 3.000 empleos.",
-    "en": "The UK retailer announced plans to appoint administrators, with around 3,000 jobs at risk.",
-    "pt": "A rede britânica anunciou a intenção de nomear administradores, colocando cerca de 3 mil empregos em risco.",
-    "zh": "这家英国零售商宣布计划任命管理人，约3000个工作岗位面临风险。"
-   }
-  },
-  {
-   "pais": {
-    "es": "España",
-    "en": "Spain",
-    "pt": "Espanha",
-    "zh": "西班牙"
-   },
-   "codigo": "ES",
-   "medio": "El País",
-   "estatal": false,
-   "fecha": "2026-12-29",
-   "url": "https://elpais.com/economia/2026-12-29/el-consumo-de-luz-para-ia-se-dispara-mientras-el-pp-plantea-derogar-el-decreto-de-centros-de-datos.html",
-   "titular": {
-    "es": "La infraestructura digital eleva la demanda eléctrica española",
-    "en": "Digital infrastructure raises Spanish power demand",
-    "pt": "Infraestrutura digital eleva demanda de energia na Espanha",
-    "zh": "数字基础设施推高西班牙用电需求"
-   },
-   "resumen": {
-    "es": "Datos del Índice de Red Eléctrica muestran que las actividades informáticas y de datos elevaron su consumo eléctrico en más de la mitad entre diciembre de 2025 y noviembre de 2026.",
-    "en": "Data from Spain's grid index show electricity demand in computing and data services increased by more than half between December 2025 and November 2026.",
-    "pt": "Dados da rede elétrica mostram que o consumo de energia em atividades de informática e dados cresceu mais da metade entre dezembro de 2025 e novembro de 2026.",
-    "zh": "西班牙电网指数显示，2025年12月至2026年11月，信息技术与数据服务行业用电量增长超过一半。"
-   }
-  },
-  {
-   "pais": {
-    "es": "Rusia",
-    "en": "Russia",
-    "pt": "Rússia",
-    "zh": "俄罗斯"
-   },
-   "codigo": "RU",
-   "medio": "Reuters",
-   "estatal": false,
-   "fecha": "2026-12-29",
-   "url": "https://www.reuters.com/markets/europe/russias-manufacturing-grows-december-first-time-five-months-pmi-2026-12-29/",
-   "titular": {
-    "es": "La industria manufacturera rusa vuelve a crecer",
-    "en": "Russian manufacturing returns to growth",
-    "pt": "Indústria manufatureira russa volta a crescer",
-    "zh": "俄罗斯制造业恢复增长"
-   },
-   "resumen": {
-    "es": "La encuesta PMI de diciembre registra expansión manufacturera por primera vez en cinco meses, impulsada por producción y nuevos pedidos.",
-    "en": "December's PMI survey indicates manufacturing expansion for the first time in five months, supported by output and new orders.",
-    "pt": "A pesquisa PMI de dezembro indica expansão industrial pela primeira vez em cinco meses, com produção e novos pedidos.",
-    "zh": "12月PMI调查显示，俄罗斯制造业五个月来首次扩张，产量与新增订单提供支撑。"
-   }
-  },
-  {
-   "pais": {
-    "es": "China",
-    "en": "China",
-    "pt": "China",
-    "zh": "中国"
-   },
-   "codigo": "CN",
-   "medio": "Xinhua",
-   "estatal": true,
-   "fecha": "2026-12-29",
-   "url": "https://english.news.cn/20261229/5f35dbe9c23c45abaa0f072a04d8572c/c.html",
-   "titular": {
-    "es": "China destaca innovación y transición verde en su balance económico",
-    "en": "China highlights innovation and green transition in its year-end review",
-    "pt": "China destaca inovação e transição verde no balanço anual",
-    "zh": "中国年终经济回顾强调创新与绿色转型"
-   },
-   "resumen": {
-    "es": "La agencia estatal presenta un balance del primer año del nuevo plan quinquenal, con énfasis en tecnología, consumo y transformación energética.",
-    "en": "The state news agency's review of the first year of the new five-year plan emphasises technology, consumption and the energy transition.",
-    "pt": "A agência estatal faz um balanço do primeiro ano do novo plano quinquenal, com ênfase em tecnologia, consumo e transição energética.",
-    "zh": "中国国家通讯社回顾新五年规划首年，重点关注科技、消费和能源转型。"
-   }
-  },
-  {
-   "pais": {
-    "es": "Italia",
-    "en": "Italy",
-    "pt": "Itália",
-    "zh": "意大利"
-   },
-   "codigo": "IT",
-   "medio": "ANSA",
-   "estatal": false,
-   "fecha": "2026-12-29",
-   "url": "https://www.ansa.it/amp/sito/notizie/economia/2026/12/29/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge_acc17beb-3d90-4f4b-bd44-65ade0793d6b.html",
-   "titular": {
-    "es": "Italia concluye la tramitación de su presupuesto",
-    "en": "Italy completes budget approval",
-    "pt": "Itália conclui aprovação do orçamento",
-    "zh": "意大利完成预算审批"
-   },
-   "resumen": {
-    "es": "El Senado dio su aprobación definitiva a la ley presupuestaria, con 107 votos favorables y 60 en contra.",
-    "en": "The Senate gave final approval to the budget law with 107 votes in favour and 60 against.",
-    "pt": "O Senado aprovou definitivamente a lei orçamentária, com 107 votos a favor e 60 contra.",
-    "zh": "意大利参议院以107票赞成、60票反对最终批准预算法案。"
-   }
-  },
-  {
-   "pais": {
-    "es": "Brasil",
-    "en": "Brazil",
-    "pt": "Brasil",
-    "zh": "巴西"
-   },
-   "codigo": "BR",
-   "medio": "Reuters (vía UOL)",
-   "estatal": false,
-   "fecha": "2026-12-29",
-   "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/brasil-tem-desemprego-de-50-no-tri-ate-novembro-diz-ibge.htm",
-   "titular": {
-    "es": "Desempleo brasileño cae a 5,0%",
-    "en": "Brazilian unemployment falls to 5.0%",
-    "pt": "Desemprego brasileiro cai para 5,0%",
-    "zh": "巴西失业率降至5.0%"
-   },
-   "resumen": {
-    "es": "El IBGE informó que la tasa del trimestre terminado en noviembre alcanzó el menor nivel de la serie iniciada en 2012.",
-    "en": "IBGE reported that unemployment in the three months through November reached the lowest rate in the series since 2012.",
-    "pt": "O IBGE informou que a taxa do trimestre até novembro atingiu o menor nível da série iniciada em 2012.",
-    "zh": "巴西地理统计局公布，截至11月的季度失业率降至2012年开始统计以来的最低水平。"
-   }
-  },
-  {
-   "pais": {
-    "es": "Chile",
-    "en": "Chile",
-    "pt": "Chile",
-    "zh": "智利"
-   },
-   "codigo": "CL",
-   "medio": "Diario Financiero",
-   "estatal": false,
-   "fecha": "2026-12-29",
-   "url": "https://www.df.cl/economia-y-politica/macro/tras-extension-de-cierre-de-la-faena-mercado-traslada-a-enero-el-mayor",
-   "titular": {
-    "es": "La suspensión de Los Bronces modifica las perspectivas de actividad",
-    "en": "Los Bronces suspension changes activity outlook",
-    "pt": "Suspensão de Los Bronces altera perspectivas de atividade",
-    "zh": "Los Bronces停产影响经济活动预期"
-   },
-   "resumen": {
-    "es": "Tras la extensión de la suspensión provisional hasta el 15 de enero, analistas evalúan su impacto sobre la actividad minera y el Imacec.",
-    "en": "After the provisional suspension was extended until January 15, analysts are assessing implications for mining activity and the Imacec.",
-    "pt": "Após a extensão da suspensão provisória até 15 de janeiro, analistas avaliam os efeitos sobre a mineração e o Imacec.",
-    "zh": "临时停产延长至1月15日后，分析师评估其对采矿活动及经济活动指数的影响。"
-   }
-  },
-  {
-   "pais": {
-    "es": "Alemania",
-    "en": "Germany",
-    "pt": "Alemanha"
-   },
-   "codigo": "DE",
-   "medio": "Handelsblatt",
-   "estatal": false,
-   "fecha": "2026-12-07",
-   "url": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-wie-es-die-15-grossen-industriebranchen-zerreisst/100274929.html",
-   "titular": {
-    "es": "Industria alemana suma cinco años sin crecer: BDI prevé caída de 1,5% en 2026",
-    "en": "German industry heads for fifth year without growth as BDI sees 1.5% drop",
-    "pt": "Indústria alemã ruma ao quinto ano sem crescer; BDI prevê queda de 1,5% em 2026"
-   },
-   "resumen": {
-    "es": "La BDI proyecta que la producción industrial alemana caerá 1,5% en 2026, mientras el sector pierde unos 15.000 empleos al mes y la fabricación de autos va 15% bajo 2019.",
-    "en": "The BDI expects German industrial output to fall 1.5% in 2026, while the sector sheds about 15,000 jobs a month and car production runs 15% below 2019.",
-    "pt": "A BDI projeta que a produção industrial alemã cairá 1,5% em 2026, enquanto o setor perde cerca de 15.000 empregos por mês e a fabricação de carros está 15% abaixo de 2019."
-   }
-  },
-  {
-   "pais": {
-    "es": "Japón",
-    "en": "Japan",
-    "pt": "Japão"
-   },
-   "codigo": "JP",
-   "medio": "Kyodo (vía Reuters/The Standard, Hong Kong)",
-   "estatal": false,
-   "fecha": "2026-12-06",
-   "url": "https://www.thestandard.com.hk/finance/article/350590/BOJ-has-told-Japan-government-it-plans-to-raise-rate-to-15-percent-next-week-Kyodo-reports",
-   "titular": {
-    "es": "Banco de Japón anticipa al gobierno alza de tasa a 1,5% la próxima semana",
-    "en": "BOJ tells government it plans to raise rates to 1.5% next week",
-    "pt": "Banco do Japão avisa governo que elevará juros a 1,5% na próxima semana"
-   },
-   "resumen": {
-    "es": "Según Kyodo, el Banco de Japón subiría su tasa de 1,25% a 1,5% en su reunión del 17 y 18 de diciembre, y el mercado ve 1,75% o 2% hacia junio.",
-    "en": "According to Kyodo, the Bank of Japan would raise its rate from 1.25% to 1.5% at its December 17-18 meeting, and markets see 1.75% or 2% by June.",
-    "pt": "Segundo a Kyodo, o Banco do Japão elevaria sua taxa de 1,25% para 1,5% na reunião de 17 e 18 de dezembro, e o mercado vê 1,75% ou 2% até junho."
-   }
-  },
-  {
-   "pais": {
-    "es": "Irán",
-    "en": "Iran",
-    "pt": "Irã"
-   },
-   "codigo": "IR",
-   "medio": "Iran International (opositor, con sede en Londres)",
-   "estatal": false,
-   "fecha": "2026-12-06",
-   "url": "https://www.iranintl.com/en/202612067914",
-   "titular": {
-    "es": "Vicepresidente de Irán: hasta un alza de 1% en precios afecta a la sociedad",
-    "en": "Iran's vice president warns even a 1% price rise hurts society",
-    "pt": "Vice-presidente do Irã: até uma alta de 1% nos preços afeta a sociedade"
-   },
-   "resumen": {
-    "es": "Mohammad Reza Aref pidió coordinar al gobierno y al sector privado para frenar las alzas y reconoció que la pasta sigue entre 12% y 13% sobre su precio original pese a una rebaja reciente.",
-    "en": "Mohammad Reza Aref called for government and private-sector coordination to curb price increases and acknowledged that pasta remains 12% to 13% above its original price despite a recent cut.",
-    "pt": "Mohammad Reza Aref pediu coordenação entre governo e setor privado para conter as altas e reconheceu que o macarrão segue entre 12% e 13% acima do preço original, apesar de um corte recente."
-   }
-  },
-  {
-   "pais": {
-    "es": "Arabia Saudita",
-    "en": "Saudi Arabia",
-    "pt": "Arábia Saudita"
-   },
-   "codigo": "SA",
-   "medio": "Arab News",
-   "estatal": false,
-   "fecha": "2026-12-07",
-   "url": "https://www.arabnews.com/business/pif-launches-global-ports-and-logistics-co-in-132bn-push-3015541",
-   "titular": {
-    "es": "PIF lanza compañía global de puertos y logística para atraer US$13.200 millones",
-    "en": "PIF launches global ports and logistics company to attract $13.2 billion",
-    "pt": "PIF lança empresa global de portos e logística para atrair US$ 13,2 bilhões"
-   },
-   "resumen": {
-    "es": "El fondo soberano saudí espera más de US$13.200 millones en inversión privada en cinco años y un aporte acumulado de US$6.700 millones al PIB hacia fines de 2030.",
-    "en": "The Saudi sovereign fund expects more than $13.2 billion in private investment over five years and a cumulative $6.7 billion contribution to GDP by the end of 2030.",
-    "pt": "O fundo soberano saudita espera mais de US$ 13,2 bilhões em investimento privado em cinco anos e uma contribuição acumulada de US$ 6,7 bilhões ao PIB até o fim de 2030."
-   }
-  },
-  {
-   "pais": {
-    "es": "Egipto",
-    "en": "Egypt",
-    "pt": "Egito"
-   },
-   "codigo": "EG",
-   "medio": "Daily News Egypt",
-   "estatal": false,
-   "fecha": "2026-12-07",
-   "url": "https://dailynewsegypt.com/2026/12/07/egypt-targets-15-markets-through-machinery-equipment-buyers-mission/",
-   "titular": {
-    "es": "Egipto apunta a 15 mercados para exportar maquinaria y equipos",
-    "en": "Egypt targets 15 markets for machinery and equipment exports",
-    "pt": "Egito mira 15 mercados para exportar máquinas e equipamentos"
-   },
-   "resumen": {
-    "es": "Quince empresas egipcias se reúnen con 35 compradores de 15 países árabes y africanos; las exportaciones del sector subieron de US$57 millones en 2022 a US$160 millones en 2025 y suman US$103 millones a octubre de 2026.",
-    "en": "Fifteen Egyptian companies are meeting 35 buyers from 15 Arab and African countries; sector exports rose from $57 million in 2022 to $160 million in 2025 and reached $103 million through October 2026.",
-    "pt": "Quinze empresas egípcias se reúnem com 35 compradores de 15 países árabes e africanos; as exportações do setor subiram de US$ 57 milhões em 2022 para US$ 160 milhões em 2025 e somam US$ 103 milhões até outubro de 2026."
-   }
-  },
-  {
-   "pais": {
-    "es": "Sudáfrica",
-    "en": "South Africa",
-    "pt": "África do Sul"
-   },
-   "codigo": "ZA",
-   "medio": "Business Day",
-   "estatal": false,
-   "fecha": "2026-12-08",
-   "url": "https://businessday.co.za/companies/2026-12-08-not-sweet-enough-northern-star-rejects-gold-fields-revised-offer",
-   "titular": {
-    "es": "Northern Star rechaza oferta mejorada de Gold Fields por más de R455.000 millones",
-    "en": "Northern Star rejects Gold Fields' revised offer worth over R455bn",
-    "pt": "Northern Star rejeita oferta revisada da Gold Fields de mais de 455 bilhões de rands"
-   },
-   "resumen": {
-    "es": "La minera australiana rechazó la segunda propuesta de la sudafricana, que sube la oferta en unos R42.000 millones (A$3.600 millones sobre la de septiembre) y estima sinergias de US$4.000 a 5.000 millones.",
-    "en": "The Australian miner rejected the South African group's second proposal, which raises the bid by about R42bn (A$3.6bn above September's) and estimates synergies of $4bn to $5bn.",
-    "pt": "A mineradora australiana rejeitou a segunda proposta da sul-africana, que eleva a oferta em cerca de 42 bilhões de rands (A$ 3,6 bilhões acima da de setembro) e estima sinergias de US$ 4 bilhões a 5 bilhões."
-   }
-  }
- ]
+  "actualizado": "2026-12-31",
+  "fallback": {
+    "dolar": {
+      "valor": 1021.95,
+      "fecha": "2026-12-30"
+    },
+    "euro": {
+      "valor": 1086.83,
+      "fecha": "2026-12-30"
+    },
+    "uf": {
+      "valor": 41678.5,
+      "fecha": "2026-12-31"
+    },
+    "utm": {
+      "valor": 72802,
+      "fecha": "2026-12-01"
+    },
+    "ipc": {
+      "valor": 0.6,
+      "fecha": "2026-11-01"
+    },
+    "tpm": {
+      "valor": 4.75,
+      "fecha": "2026-12-30"
+    },
+    "libra_cobre": {
+      "valor": 5.45,
+      "fecha": "2026-12-30"
+    },
+    "imacec": {
+      "valor": -1.7,
+      "fecha": "2026-10-01"
+    },
+    "tasa_desempleo": {
+      "valor": 9.66,
+      "fecha": "2026-11-01"
+    }
+  },
+  "commodities": [
+    {
+      "nombre": {
+        "es": "Petróleo Brent",
+        "en": "Brent crude",
+        "pt": "Petróleo Brent"
+      },
+      "valor": 89.37,
+      "fecha": "2026-12-29",
+      "fuente": "Reuters (cierre de futuros)",
+      "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
+    },
+    {
+      "nombre": {
+        "es": "Petróleo WTI",
+        "en": "WTI crude",
+        "pt": "Petróleo WTI"
+      },
+      "valor": 78.93,
+      "fecha": "2026-12-29",
+      "fuente": "Reuters (cierre de futuros)",
+      "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
+    },
+    {
+      "nombre": {
+        "es": "Oro",
+        "en": "Gold",
+        "pt": "Ouro"
+      },
+      "valor": 3603.47,
+      "fecha": "2026-12-28",
+      "fuente": "Yahoo Finance (cierre spot previo informado el 29 dic.)",
+      "url": "https://ca.finance.yahoo.com/news/gold-price-today-december-29-110912368.html"
+    },
+    {
+      "nombre": {
+        "es": "Carbonato de litio (por tonelada)",
+        "en": "Lithium carbonate (per tonne)",
+        "pt": "Carbonato de lítio (por tonelada)"
+      },
+      "valor": 12632,
+      "fecha": "2026-12-29",
+      "fuente": "GFEX LC2705 vía Axis Intelligence (CNY/t con IVA, convertido a USD a 6,6797 CNY/USD)",
+      "url": "https://axis-intelligence.com/lithium-price/"
+    },
+    {
+      "nombre": {
+        "es": "Flete contenedor 40' (Drewry WCI)",
+        "en": "40ft container freight (Drewry WCI)",
+        "pt": "Frete contêiner 40' (Drewry WCI)"
+      },
+      "valor": 4609,
+      "fecha": "2026-12-17",
+      "fuente": "Drewry (último informe oficial localizado)",
+      "url": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update?topics=Freight+Cost+Benchmarking"
+    }
+  ],
+  "fx": [
+    {
+      "codigo": "EUR",
+      "clp": 1089.21,
+      "moneda": {
+        "es": "Euro",
+        "en": "Euro",
+        "pt": "Euro"
+      }
+    },
+    {
+      "codigo": "GBP",
+      "clp": 1305.48,
+      "moneda": {
+        "es": "Libra esterlina",
+        "en": "British pound",
+        "pt": "Libra esterlina"
+      }
+    },
+    {
+      "codigo": "BRL",
+      "clp": 180.69,
+      "moneda": {
+        "es": "Real brasileño",
+        "en": "Brazilian real",
+        "pt": "Real brasileiro"
+      }
+    },
+    {
+      "codigo": "CNY",
+      "clp": 153.88,
+      "moneda": {
+        "es": "Yuan chino",
+        "en": "Chinese yuan",
+        "pt": "Yuan chinês"
+      }
+    },
+    {
+      "codigo": "PEN",
+      "clp": 293.21,
+      "moneda": {
+        "es": "Sol peruano",
+        "en": "Peruvian sol",
+        "pt": "Sol peruano"
+      }
+    },
+    {
+      "codigo": "MXN",
+      "clp": 51.4,
+      "moneda": {
+        "es": "Peso mexicano",
+        "en": "Mexican peso",
+        "pt": "Peso mexicano"
+      }
+    },
+    {
+      "codigo": "JPY",
+      "clp": 6.323,
+      "moneda": {
+        "es": "Yen japonés",
+        "en": "Japanese yen",
+        "pt": "Iene japonês"
+      }
+    },
+    {
+      "codigo": "ARS",
+      "clp": 0.6307,
+      "moneda": {
+        "es": "Peso argentino",
+        "en": "Argentine peso",
+        "pt": "Peso argentino"
+      }
+    },
+    {
+      "codigo": "BTC",
+      "clp": 49020398,
+      "moneda": {
+        "es": "Bitcoin",
+        "en": "Bitcoin",
+        "pt": "Bitcoin"
+      }
+    }
+  ],
+  "news": [
+    {
+      "fecha": "2026-12-31",
+      "fuente": "MetisOps Insights",
+      "url": "https://www.metisops.cl/insights/2026-en-10-cifras.html",
+      "tema": {
+        "es": "Economía · Balance anual",
+        "en": "Economy · Year in review",
+        "zh": "经济 · 年度回顾"
+      },
+      "titular": {
+        "es": "2026 en 10 cifras.",
+        "en": "2026 in 10 numbers.",
+        "zh": "2026年： 十个数字。"
+      },
+      "resumen": {
+        "es": "El balance del año de MetisOps reúne diez indicadores de Chile: crecimiento, empleo, precios, tasas, dólar, minería, medio ambiente y hogares.",
+        "en": "MetisOps’ year-end review brings together ten Chilean indicators: growth, employment, prices, interest rates, the dollar, mining, the environment and households.",
+        "zh": "MetisOps 年度回顾汇集智利十项指标，涵盖经济增长、就业、物价、利率、美元、矿业、环境和家庭。"
+      }
+    },
+    {
+      "fecha": "2026-12-29",
+      "fuente": "MetisOps Insights",
+      "url": "https://www.metisops.cl/insights/2026-el-ano-que-nadie-predijo.html",
+      "tema": {
+        "es": "Economía · Perspectivas",
+        "en": "Economy · Outlook",
+        "zh": "经济 · 展望"
+      },
+      "titular": {
+        "es": "2026: el año que nadie predijo.",
+        "en": "2026: the year nobody forecast.",
+        "zh": "2026年： 无人预料的一年。"
+      },
+      "resumen": {
+        "es": "Un balance editorial sobre los pronósticos de crecimiento de 2026 y la distancia entre las expectativas y los resultados.",
+        "en": "An editorial review of 2026 growth forecasts and the gap between expectations and outcomes.",
+        "zh": "回顾2026年经济增长预测，以及预期与实际结果之间的差距。"
+      }
+    },
+    {
+      "fecha": "2026-12-28",
+      "fuente": "MetisOps Insights",
+      "url": "https://www.metisops.cl/insights/una-mina-un-rio-y-cinco-respuestas.html",
+      "tema": {
+        "es": "Minería · Medio ambiente",
+        "en": "Mining · Environment",
+        "zh": "矿业 · 环境"
+      },
+      "titular": {
+        "es": "Una mina, un río y cinco respuestas.",
+        "en": "One mine, one river, five responses.",
+        "zh": "一座矿山、一条河流， 五种回应。"
+      },
+      "resumen": {
+        "es": "Una mirada editorial a las respuestas del Gobierno, el Congreso, la justicia, la empresa y los mercados ante la crisis del Mapocho.",
+        "en": "An editorial look at how government, Congress, the courts, the company and markets responded to the Mapocho crisis.",
+        "zh": "从编辑视角审视政府、国会、司法机构、企业与市场对马波乔河危机的回应。"
+      }
+    },
+    {
+      "fecha": "2026-12-24",
+      "fuente": "MetisOps Insights",
+      "url": "https://www.metisops.cl/insights/la-navidad-del-10.html",
+      "tema": {
+        "es": "Economía · Trabajo",
+        "en": "Economy · Labour",
+        "zh": "经济 · 就业"
+      },
+      "titular": {
+        "es": "La Navidad del 10%.",
+        "en": "A Christmas with 10% unemployment.",
+        "zh": "失业率达10%的圣诞节。"
+      },
+      "resumen": {
+        "es": "En agosto–octubre de 2026, el desempleo en Chile llegó al 10,0%, con 1.036.291 personas desocupadas, según el INE.",
+        "en": "Chile’s unemployment rate reached 10.0% in August–October 2026, with 1,036,291 people unemployed, according to INE.",
+        "zh": "智利国家统计局数据显示，2026年8月至10月，智利失业率达10.0%，失业人数为1,036,291人。"
+      }
+    },
+    {
+      "fecha": "2026-12-23",
+      "fuente": "MetisOps Insights",
+      "url": "https://www.metisops.cl/insights/el-cobre-valio-mas.html",
+      "tema": {
+        "es": "Minería · Economía",
+        "en": "Mining · Economy",
+        "zh": "矿业 · 经济"
+      },
+      "titular": {
+        "es": "El año en que el cobre valió más y Chile produjo menos.",
+        "en": "The year copper prices rose and Chile produced less.",
+        "zh": "铜价上涨、智利铜产量下降的一年。"
+      },
+      "resumen": {
+        "es": "Al 18 de diciembre, el precio del cobre promediaba US$6,09/lb. Cochilco proyectaba menor producción chilena en 2026.",
+        "en": "Through 18 December, copper averaged US$6.09/lb. Cochilco projected lower Chilean output for 2026.",
+        "zh": "截至12月18日，铜均价为每磅6.09美元。智利铜业委员会预计2026年智利铜产量下降。"
+      }
+    },
+    {
+      "fecha": "2026-12-22",
+      "fuente": "MetisOps · Instagram",
+      "url": "https://www.instagram.com/metisops.global/p/DhQaFeAx8Z2/",
+      "tema": {
+        "es": "MetisOps",
+        "en": "MetisOps",
+        "zh": "MetisOps"
+      },
+      "titular": {
+        "es": "Felices fiestas.",
+        "en": "Happy holidays.",
+        "zh": "节日快乐。"
+      },
+      "resumen": {
+        "es": "Saludo de fin de año de MetisOps.",
+        "en": "A year-end greeting from MetisOps.",
+        "zh": "MetisOps的年终问候。"
+      }
+    },
+    {
+      "fecha": "2026-12-21",
+      "fuente": "MetisOps Insights",
+      "url": "https://www.metisops.cl/insights/el-precio-invisible-del-cobre.html",
+      "tema": {
+        "es": "Minería · Gestión de riesgos",
+        "en": "Mining · Risk management",
+        "zh": "矿业 · 风险管理"
+      },
+      "titular": {
+        "es": "El precio invisible del cobre.",
+        "en": "The hidden cost of copper.",
+        "zh": "铜的隐形成本。"
+      },
+      "resumen": {
+        "es": "¿Cuánto cuesta realmente producir una tonelada de cobre?",
+        "en": "What does it really cost to produce a tonne of copper?",
+        "zh": "生产一吨铜的实际成本是多少？"
+      }
+    },
+    {
+      "fecha": "2026-12-20",
+      "fuente": "MetisOps · Instagram",
+      "url": "https://www.instagram.com/metisops.global/p/DhMoD3zEd3A/",
+      "tema": {
+        "es": "Trabajo · Tecnología",
+        "en": "Labour · Technology",
+        "zh": "工作 · 技术"
+      },
+      "titular": {
+        "es": "¿Qué empleos cambiará primero la IA en Chile?",
+        "en": "Which jobs will AI change first in Chile?",
+        "zh": "人工智能最先改变智利的哪些工作？"
+      },
+      "resumen": {
+        "es": "Reflexión sobre cómo la inteligencia artificial puede transformar el empleo en Chile.",
+        "en": "A reflection on how AI may transform employment in Chile.",
+        "zh": "探讨人工智能如何改变智利的就业。"
+      }
+    },
+    {
+      "fecha": "2026-12-19",
+      "fuente": "MetisOps · Instagram",
+      "url": "https://www.instagram.com/metisops.global/p/DhJrn1bxyYy/",
+      "tema": {
+        "es": "Gestión pública",
+        "en": "Public governance",
+        "zh": "公共治理"
+      },
+      "titular": {
+        "es": "¿Quién lleva el timón?",
+        "en": "Who is steering the ship?",
+        "zh": "谁在掌舵？"
+      },
+      "resumen": {
+        "es": "Una mirada sobre la competencia técnica, la habilidad política y la dirección estratégica del gobierno.",
+        "en": "A look at technical competence, political skill and the strategic direction of government.",
+        "zh": "探讨技术能力、政治技巧与政府战略方向。"
+      }
+    },
+    {
+      "fecha": "2026-12-18",
+      "fuente": "MetisOps Insights",
+      "url": "https://www.metisops.cl/insights/las-manos-que-mueven-el-mundo.html",
+      "tema": {
+        "es": "Economía · Trabajo y migración",
+        "en": "Economy · Labour and migration",
+        "zh": "经济 · 劳动与移民",
+        "pt": "Economia · Trabalho e migração"
+      },
+      "titular": {
+        "es": "Las manos que mueven el mundo.",
+        "en": "The hands that move the world.",
+        "zh": "推动世界 前行的双手。",
+        "pt": "As mãos que movem o mundo."
+      },
+      "resumen": {
+        "es": "La economía global depende de millones de personas cuyo trabajo muchas veces permanece invisible.",
+        "en": "The global economy depends on millions of people whose work often remains invisible.",
+        "zh": "全球经济依靠数以百万计的劳动者，而他们的贡献往往不为人所见。",
+        "pt": "A economia global depende de milhões de pessoas cujo trabalho muitas vezes permanece invisível."
+      }
+    },
+    {
+      "fecha": "2026-12-17",
+      "fuente": "MetisOps · Instagram",
+      "url": "https://www.instagram.com/p/DhDVS_-xp83/",
+      "tema": {
+        "es": "MetisOps",
+        "en": "MetisOps",
+        "zh": "MetisOps"
+      },
+      "titular": {
+        "es": "Una nueva mirada. Una perspectiva más amplia.",
+        "en": "A new look. A broader perspective.",
+        "zh": "新面貌，更广阔的视角。"
+      },
+      "resumen": {
+        "es": "Presentación de la nueva identidad y del enfoque de inteligencia económica, investigación internacional y contenidos editoriales.",
+        "en": "Introducing the new MetisOps identity and its economic intelligence, international research and editorial focus.",
+        "zh": "介绍MetisOps的新形象，以及经济情报、国际研究和编辑内容方向。"
+      }
+    },
+    {
+      "fecha": "2026-12-17",
+      "fuente": "MetisOps · Instagram",
+      "url": "https://www.instagram.com/p/DhCKXIikUo2/",
+      "tema": {
+        "es": "Industria · Tecnología",
+        "en": "Industry · Technology",
+        "zh": "工业 · 技术"
+      },
+      "titular": {
+        "es": "El trabajo invisible detrás de las máquinas.",
+        "en": "The invisible work behind machines.",
+        "zh": "机器背后的隐形劳动。"
+      },
+      "resumen": {
+        "es": "Una reflexión sobre el trabajo humano que sostiene la automatización industrial.",
+        "en": "A reflection on the human work that underpins industrial automation.",
+        "zh": "思考支撑工业自动化的人类劳动。"
+      }
+    },
+    {
+      "fecha": "2026-12-15",
+      "fuente": "MetisOps · Instagram",
+      "url": "https://www.instagram.com/p/Dg--K2Cie-9/",
+      "tema": {
+        "es": "Economía · Estrategia",
+        "en": "Economy · Strategy",
+        "zh": "经济 · 战略"
+      },
+      "titular": {
+        "es": "Riqueza sin soberanía.",
+        "en": "Wealth without sovereignty.",
+        "zh": "没有主权的财富。"
+      },
+      "resumen": {
+        "es": "Una pregunta de MetisOps sobre la relación entre prosperidad y autonomía tecnológica.",
+        "en": "A MetisOps question about prosperity and technological autonomy.",
+        "zh": "MetisOps探讨繁荣与技术自主之间的关系。"
+      }
+    },
+    {
+      "fecha": "2026-12-07",
+      "fuente": "Reuters (vía Longbridge)",
+      "url": "https://longbridge.com/en/news/307996841",
+      "tema": {
+        "es": "Petróleo",
+        "en": "Oil",
+        "pt": "Petróleo"
+      },
+      "titular": {
+        "es": "El Brent cae bajo US$ 90 por expectativas de mayor oferta",
+        "en": "Brent falls below US$ 90 on expectations of ample supply",
+        "pt": "Brent cai abaixo de US$ 90 com expectativa de mais oferta"
+      },
+      "resumen": {
+        "es": "El lunes el Brent cerró en US$ 89,89 por barril (−1,9%) y el WTI en US$ 81,59 (−1,9%), pese a los ataques a buques tanque.",
+        "en": "On Monday Brent settled at US$ 89.89 a barrel (−1.9%) and WTI at US$ 81.59 (−1.9%), despite attacks on tankers.",
+        "pt": "Na segunda-feira o Brent fechou em US$ 89,89 por barril (−1,9%) e o WTI em US$ 81,59 (−1,9%), apesar dos ataques a petroleiros."
+      }
+    },
+    {
+      "fecha": "2026-12-07",
+      "fuente": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm",
+      "tema": {
+        "es": "Oro",
+        "en": "Gold",
+        "pt": "Ouro"
+      },
+      "titular": {
+        "es": "El oro retrocede bajo US$ 3.800 antes de la decisión de la Fed",
+        "en": "Gold slips below US$ 3,800 ahead of the Fed decision",
+        "pt": "Ouro recua abaixo de US$ 3.800 antes da decisão do Fed"
+      },
+      "resumen": {
+        "es": "El oro spot bajó 0,44% a unos US$ 3.777,30 la onza mientras se profundizaba la caída de Wall Street.",
+        "en": "Spot gold fell 0.44% to about US$ 3,777.30 an ounce as the Wall Street selloff deepened.",
+        "pt": "O ouro à vista caiu 0,44%, para cerca de US$ 3.777,30 a onça, enquanto se aprofundava a queda de Wall Street."
+      }
+    },
+    {
+      "fecha": "2026-12-07",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/07/argentina-entra-en-disputa-con-chile-por-logistica-para-exportacion-ante-megaproyecto-minero.shtml",
+      "tema": {
+        "es": "Logística",
+        "en": "Logistics",
+        "pt": "Logística"
+      },
+      "titular": {
+        "es": "Argentina disputa a Chile la logística de exportación de su nueva minería",
+        "en": "Argentina challenges Chile for the export logistics of its new mining projects",
+        "pt": "Argentina disputa com o Chile a logística de exportação de sua nova mineração"
+      },
+      "resumen": {
+        "es": "Autoridades de Santa Fe promueven la salida por el Paraná y el Atlántico, ante proyectos que sumarían casi 22 millones de toneladas anuales de carga entre 2027 y 2035.",
+        "en": "Santa Fe officials are promoting exports via the Paraná river and the Atlantic, as projects could add almost 22 million tonnes of cargo a year between 2027 and 2035.",
+        "pt": "Autoridades de Santa Fe promovem a saída pelo Paraná e pelo Atlântico, diante de projetos que somariam quase 22 milhões de toneladas anuais de carga entre 2027 e 2035."
+      }
+    },
+    {
+      "fecha": "2026-12-04",
+      "fuente": "Reporte Minero",
+      "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/ocde-contraccion-economia-chile-2026-caida-mineria",
+      "tema": {
+        "es": "Economía",
+        "en": "Economy",
+        "pt": "Economia"
+      },
+      "titular": {
+        "es": "La OCDE proyecta que la economía chilena se contraerá 0,6% en 2026",
+        "en": "OECD projects Chile's economy will shrink 0.6% in 2026",
+        "pt": "OCDE projeta contração de 0,6% da economia chilena em 2026"
+      },
+      "resumen": {
+        "es": "La OCDE recortó en 2,3 puntos su proyección de junio (1,7%) por la debilidad minera, que cayó 12,9% en el tercer trimestre; para 2027 espera un alza de 2,3%.",
+        "en": "The OECD cut its June forecast (1.7%) by 2.3 points on weak mining, which fell 12.9% in the third quarter; it expects 2.3% growth in 2027.",
+        "pt": "A OCDE cortou em 2,3 pontos sua projeção de junho (1,7%) pela fraqueza da mineração, que caiu 12,9% no terceiro trimestre; para 2027 espera alta de 2,3%."
+      }
+    },
+    {
+      "fecha": "2026-12-04",
+      "fuente": "MundoMarítimo",
+      "url": "https://www.mundomaritimo.cl/noticias/editor/58008",
+      "tema": {
+        "es": "Puertos",
+        "en": "Ports",
+        "pt": "Portos"
+      },
+      "titular": {
+        "es": "Puertos de Chile enfrentan el desafío de ampliar capacidad y modernizar las concesiones",
+        "en": "Chile's ports face the challenge of expanding capacity and modernising concessions",
+        "pt": "Portos do Chile enfrentam o desafio de ampliar a capacidade e modernizar as concessões"
+      },
+      "resumen": {
+        "es": "Un estudio encargado por Camport identifica la ampliación de Valparaíso como la opción más eficiente para atender 1 millón de TEU adicionales en la zona central hacia 2050.",
+        "en": "A Camport-commissioned study identifies expanding Valparaíso as the most efficient option to handle an additional 1 million TEU in central Chile by 2050.",
+        "pt": "Um estudo encomendado pela Camport aponta a ampliação de Valparaíso como a opção mais eficiente para atender 1 milhão de TEU adicionais na zona central até 2050."
+      }
+    },
+    {
+      "fecha": "2026-12-03",
+      "fuente": "Drewry",
+      "url": "https://www.drewry.co.uk/WCI",
+      "tema": {
+        "es": "Fletes",
+        "en": "Freight",
+        "pt": "Fretes"
+      },
+      "titular": {
+        "es": "El índice de fletes de contenedores de Drewry sube 7% en la semana",
+        "en": "Drewry's container freight index rises 7% on the week",
+        "pt": "Índice de fretes de contêineres da Drewry sobe 7% na semana"
+      },
+      "resumen": {
+        "es": "El World Container Index compuesto llegó a US$ 4.308 por contenedor de 40 pies el 3 de diciembre, 7% más que la semana anterior.",
+        "en": "The composite World Container Index reached US$ 4,308 per 40ft container on December 3, up 7% from the previous week.",
+        "pt": "O World Container Index composto chegou a US$ 4.308 por contêiner de 40 pés em 3 de dezembro, 7% acima da semana anterior."
+      }
+    }
+  ],
+  "semana": {
+    "desde": "2026-11-23",
+    "tema": "Disciplina de capital",
+    "pregunta": {
+      "es": "¿Si evaluara hoy el capital pendiente de comprometer, mantendría su decisión de inversión?",
+      "en": "If you assessed the capital not yet committed today, would you maintain your investment decision?",
+      "pt": "Se avaliasse hoje o capital ainda não comprometido, manteria sua decisão de investimento?"
+    },
+    "post_url": ""
+  },
+  "publicaciones": [
+    {
+      "fecha": "2026-12-31",
+      "texto": {
+        "es": "2026 en 10 cifras.",
+        "en": "2026 in 10 numbers.",
+        "zh": "2026年： 十个数字。"
+      },
+      "url": "https://www.metisops.cl/insights/2026-en-10-cifras.html",
+      "instagram": "https://www.instagram.com/metisops.global/p/Dhn8x_klmDh/"
+    },
+    {
+      "fecha": "2026-12-29",
+      "texto": {
+        "es": "2026: el año que nadie predijo.",
+        "en": "2026: the year nobody forecast.",
+        "zh": "2026年： 无人预料的一年。"
+      },
+      "url": "https://www.metisops.cl/insights/2026-el-ano-que-nadie-predijo.html",
+      "instagram": "https://www.instagram.com/p/DhhDjA-Flm7/"
+    },
+    {
+      "fecha": "2026-12-28",
+      "texto": {
+        "es": "Una mina, un río y cinco respuestas.",
+        "en": "One mine, one river, five responses.",
+        "zh": "一座矿山、一条河流， 五种回应。"
+      },
+      "url": "https://www.metisops.cl/insights/una-mina-un-rio-y-cinco-respuestas.html",
+      "instagram": "https://www.instagram.com/p/Dhf1e7Glmea/"
+    },
+    {
+      "fecha": "2026-12-24",
+      "texto": {
+        "es": "La Navidad del 10%.",
+        "en": "A Christmas with 10% unemployment.",
+        "zh": "失业率达10%的圣诞节。"
+      },
+      "url": "https://www.metisops.cl/insights/la-navidad-del-10.html",
+      "instagram": "https://www.instagram.com/p/DhVsHs_kTt7/"
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": {
+        "es": "El año en que el cobre valió más y Chile produjo menos.",
+        "en": "The year copper prices rose and Chile produced less.",
+        "zh": "铜价上涨、智利铜产量下降的一年。"
+      },
+      "url": "https://www.metisops.cl/insights/el-cobre-valio-mas.html",
+      "instagram": "https://www.instagram.com/p/DhTIfv7EaDH/"
+    },
+    {
+      "fecha": "2026-12-22",
+      "texto": {
+        "es": "Felices fiestas.",
+        "en": "Happy holidays.",
+        "zh": "节日快乐。"
+      },
+      "url": "https://www.instagram.com/metisops.global/p/DhQaFeAx8Z2/",
+      "instagram": "https://www.instagram.com/p/DhQaFeAx8Z2/"
+    },
+    {
+      "fecha": "2026-12-21",
+      "texto": {
+        "es": "El precio invisible del cobre.",
+        "en": "The hidden cost of copper.",
+        "zh": "铜的隐形成本。"
+      },
+      "url": "https://www.metisops.cl/insights/el-precio-invisible-del-cobre.html",
+      "instagram": "https://www.instagram.com/p/DhPFrZGEcMI/"
+    },
+    {
+      "fecha": "2026-12-20",
+      "texto": {
+        "es": "¿Qué empleos cambiará primero la IA en Chile?",
+        "en": "Which jobs will AI change first in Chile?",
+        "zh": "人工智能最先改变智利的哪些工作？"
+      },
+      "url": "https://www.instagram.com/metisops.global/p/DhMoD3zEd3A/",
+      "instagram": "https://www.instagram.com/p/DhMoD3zEd3A/"
+    },
+    {
+      "fecha": "2026-12-19",
+      "texto": {
+        "es": "¿Quién lleva el timón?",
+        "en": "Who is steering the ship?",
+        "zh": "谁在掌舵？"
+      },
+      "url": "https://www.instagram.com/metisops.global/p/DhJrn1bxyYy/",
+      "instagram": "https://www.instagram.com/p/DhJrn1bxyYy/"
+    },
+    {
+      "fecha": "2026-12-18",
+      "texto": {
+        "es": "Las manos que mueven el mundo.",
+        "en": "The hands that move the world.",
+        "zh": "推动世界 前行的双手。",
+        "pt": "As mãos que movem o mundo."
+      },
+      "url": "https://www.metisops.cl/insights/las-manos-que-mueven-el-mundo.html",
+      "instagram": "https://www.instagram.com/p/DhGM-MjkVhh/"
+    },
+    {
+      "fecha": "2026-12-17",
+      "texto": {
+        "es": "Una nueva mirada. Una perspectiva más amplia.",
+        "en": "A new look. A broader perspective.",
+        "zh": "新面貌，更广阔的视角。"
+      },
+      "url": "https://www.instagram.com/p/DhDVS_-xp83/",
+      "instagram": "https://www.instagram.com/p/DhDVS_-xp83/"
+    },
+    {
+      "fecha": "2026-12-17",
+      "texto": {
+        "es": "El trabajo invisible detrás de las máquinas.",
+        "en": "The invisible work behind machines.",
+        "zh": "机器背后的隐形劳动。"
+      },
+      "url": "https://www.instagram.com/p/DhCKXIikUo2/",
+      "instagram": "https://www.instagram.com/p/DhCKXIikUo2/"
+    },
+    {
+      "fecha": "2026-12-15",
+      "texto": {
+        "es": "Riqueza sin soberanía.",
+        "en": "Wealth without sovereignty.",
+        "zh": "没有主权的财富。"
+      },
+      "url": "https://www.instagram.com/p/Dg--K2Cie-9/",
+      "instagram": "https://www.instagram.com/p/Dg--K2Cie-9/"
+    },
+    {
+      "fecha": "2026-11-24",
+      "texto": {
+        "es": "¿Si evaluara hoy el capital pendiente de comprometer, mantendría su decisión de inversión?",
+        "en": "If you assessed the capital not yet committed today, would you maintain your investment decision?",
+        "pt": "Se avaliasse hoje o capital ainda não comprometido, manteria sua decisão de investimento?"
+      },
+      "url": ""
+    },
+    {
+      "fecha": "2026-11-17",
+      "texto": {
+        "es": "¿Qué parte de tu próxima puesta en marcha todavía no tiene responsable ni fecha?",
+        "en": "Which part of your next plant start-up still has no owner and no date?",
+        "pt": "Que parte da sua próxima partida de planta ainda não tem responsável nem data?"
+      },
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528550827116879872"
+    },
+    {
+      "fecha": "2026-11-12",
+      "texto": {
+        "es": "¿Cuándo fue la última vez que alguien revisó la fórmula de reajuste de tus contratos de transporte?",
+        "en": "When did anyone last review the price-adjustment formula in your transport contracts?",
+        "pt": "Quando foi a última vez que alguém revisou a fórmula de reajuste dos seus contratos de transporte?"
+      },
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7526660222606778368"
+    },
+    {
+      "fecha": "2026-11-06",
+      "texto": {
+        "es": "El contrato se firma una vez. El valor se pierde todos los meses.",
+        "en": "A contract is signed once. Value is lost every month.",
+        "pt": "O contrato é assinado uma vez. O valor se perde todos os meses."
+      },
+      "url": "https://lnkd.in/p/dJsjBEuq"
+    }
+  ],
+  "prensa_mundial": [
+    {
+      "pais": {
+        "es": "Estados Unidos",
+        "en": "United States",
+        "pt": "Estados Unidos",
+        "zh": "美国"
+      },
+      "codigo": "US",
+      "medio": "Associated Press",
+      "estatal": false,
+      "fecha": "2026-12-29",
+      "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6",
+      "titular": {
+        "es": "Wall Street retrocede al cierre por presión tecnológica",
+        "en": "Technology shares weigh on Wall Street",
+        "pt": "Ações de tecnologia pressionam Wall Street",
+        "zh": "科技股拖累华尔街"
+      },
+      "resumen": {
+        "es": "El S&P 500 cerró en 7.393,40 puntos; los inversores siguen atentos a los rendimientos de los bonos y a la próxima publicación de las actas de la Fed.",
+        "en": "The S&P 500 closed at 7,393.40; investors are monitoring bond yields and the upcoming release of Fed minutes.",
+        "pt": "O S&P 500 encerrou em 7.393,40 pontos; investidores acompanham os juros dos títulos e a próxima ata do Fed.",
+        "zh": "标普500指数收于7393.40点，投资者关注债券收益率及即将公布的美联储会议纪要。"
+      }
+    },
+    {
+      "pais": {
+        "es": "Reino Unido",
+        "en": "United Kingdom",
+        "pt": "Reino Unido",
+        "zh": "英国"
+      },
+      "codigo": "GB",
+      "medio": "The Guardian",
+      "estatal": false,
+      "fecha": "2026-12-29",
+      "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+      "titular": {
+        "es": "Poundstretcher busca una salida a su crisis",
+        "en": "Poundstretcher seeks a way out of financial distress",
+        "pt": "Poundstretcher busca saída para sua crise",
+        "zh": "Poundstretcher寻求摆脱财务困境"
+      },
+      "resumen": {
+        "es": "La cadena británica anunció su intención de nombrar administradores; el proceso pone en riesgo alrededor de 3.000 empleos.",
+        "en": "The UK retailer announced plans to appoint administrators, with around 3,000 jobs at risk.",
+        "pt": "A rede britânica anunciou a intenção de nomear administradores, colocando cerca de 3 mil empregos em risco.",
+        "zh": "这家英国零售商宣布计划任命管理人，约3000个工作岗位面临风险。"
+      }
+    },
+    {
+      "pais": {
+        "es": "España",
+        "en": "Spain",
+        "pt": "Espanha",
+        "zh": "西班牙"
+      },
+      "codigo": "ES",
+      "medio": "El País",
+      "estatal": false,
+      "fecha": "2026-12-29",
+      "url": "https://elpais.com/economia/2026-12-29/el-consumo-de-luz-para-ia-se-dispara-mientras-el-pp-plantea-derogar-el-decreto-de-centros-de-datos.html",
+      "titular": {
+        "es": "La infraestructura digital eleva la demanda eléctrica española",
+        "en": "Digital infrastructure raises Spanish power demand",
+        "pt": "Infraestrutura digital eleva demanda de energia na Espanha",
+        "zh": "数字基础设施推高西班牙用电需求"
+      },
+      "resumen": {
+        "es": "Datos del Índice de Red Eléctrica muestran que las actividades informáticas y de datos elevaron su consumo eléctrico en más de la mitad entre diciembre de 2025 y noviembre de 2026.",
+        "en": "Data from Spain's grid index show electricity demand in computing and data services increased by more than half between December 2025 and November 2026.",
+        "pt": "Dados da rede elétrica mostram que o consumo de energia em atividades de informática e dados cresceu mais da metade entre dezembro de 2025 e novembro de 2026.",
+        "zh": "西班牙电网指数显示，2025年12月至2026年11月，信息技术与数据服务行业用电量增长超过一半。"
+      }
+    },
+    {
+      "pais": {
+        "es": "Rusia",
+        "en": "Russia",
+        "pt": "Rússia",
+        "zh": "俄罗斯"
+      },
+      "codigo": "RU",
+      "medio": "Reuters",
+      "estatal": false,
+      "fecha": "2026-12-29",
+      "url": "https://www.reuters.com/markets/europe/russias-manufacturing-grows-december-first-time-five-months-pmi-2026-12-29/",
+      "titular": {
+        "es": "La industria manufacturera rusa vuelve a crecer",
+        "en": "Russian manufacturing returns to growth",
+        "pt": "Indústria manufatureira russa volta a crescer",
+        "zh": "俄罗斯制造业恢复增长"
+      },
+      "resumen": {
+        "es": "La encuesta PMI de diciembre registra expansión manufacturera por primera vez en cinco meses, impulsada por producción y nuevos pedidos.",
+        "en": "December's PMI survey indicates manufacturing expansion for the first time in five months, supported by output and new orders.",
+        "pt": "A pesquisa PMI de dezembro indica expansão industrial pela primeira vez em cinco meses, com produção e novos pedidos.",
+        "zh": "12月PMI调查显示，俄罗斯制造业五个月来首次扩张，产量与新增订单提供支撑。"
+      }
+    },
+    {
+      "pais": {
+        "es": "China",
+        "en": "China",
+        "pt": "China",
+        "zh": "中国"
+      },
+      "codigo": "CN",
+      "medio": "Xinhua",
+      "estatal": true,
+      "fecha": "2026-12-29",
+      "url": "https://english.news.cn/20261229/5f35dbe9c23c45abaa0f072a04d8572c/c.html",
+      "titular": {
+        "es": "China destaca innovación y transición verde en su balance económico",
+        "en": "China highlights innovation and green transition in its year-end review",
+        "pt": "China destaca inovação e transição verde no balanço anual",
+        "zh": "中国年终经济回顾强调创新与绿色转型"
+      },
+      "resumen": {
+        "es": "La agencia estatal presenta un balance del primer año del nuevo plan quinquenal, con énfasis en tecnología, consumo y transformación energética.",
+        "en": "The state news agency's review of the first year of the new five-year plan emphasises technology, consumption and the energy transition.",
+        "pt": "A agência estatal faz um balanço do primeiro ano do novo plano quinquenal, com ênfase em tecnologia, consumo e transição energética.",
+        "zh": "中国国家通讯社回顾新五年规划首年，重点关注科技、消费和能源转型。"
+      }
+    },
+    {
+      "pais": {
+        "es": "Italia",
+        "en": "Italy",
+        "pt": "Itália",
+        "zh": "意大利"
+      },
+      "codigo": "IT",
+      "medio": "ANSA",
+      "estatal": false,
+      "fecha": "2026-12-29",
+      "url": "https://www.ansa.it/amp/sito/notizie/economia/2026/12/29/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge_acc17beb-3d90-4f4b-bd44-65ade0793d6b.html",
+      "titular": {
+        "es": "Italia concluye la tramitación de su presupuesto",
+        "en": "Italy completes budget approval",
+        "pt": "Itália conclui aprovação do orçamento",
+        "zh": "意大利完成预算审批"
+      },
+      "resumen": {
+        "es": "El Senado dio su aprobación definitiva a la ley presupuestaria, con 107 votos favorables y 60 en contra.",
+        "en": "The Senate gave final approval to the budget law with 107 votes in favour and 60 against.",
+        "pt": "O Senado aprovou definitivamente a lei orçamentária, com 107 votos a favor e 60 contra.",
+        "zh": "意大利参议院以107票赞成、60票反对最终批准预算法案。"
+      }
+    },
+    {
+      "pais": {
+        "es": "Brasil",
+        "en": "Brazil",
+        "pt": "Brasil",
+        "zh": "巴西"
+      },
+      "codigo": "BR",
+      "medio": "Reuters (vía UOL)",
+      "estatal": false,
+      "fecha": "2026-12-29",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/brasil-tem-desemprego-de-50-no-tri-ate-novembro-diz-ibge.htm",
+      "titular": {
+        "es": "Desempleo brasileño cae a 5,0%",
+        "en": "Brazilian unemployment falls to 5.0%",
+        "pt": "Desemprego brasileiro cai para 5,0%",
+        "zh": "巴西失业率降至5.0%"
+      },
+      "resumen": {
+        "es": "El IBGE informó que la tasa del trimestre terminado en noviembre alcanzó el menor nivel de la serie iniciada en 2012.",
+        "en": "IBGE reported that unemployment in the three months through November reached the lowest rate in the series since 2012.",
+        "pt": "O IBGE informou que a taxa do trimestre até novembro atingiu o menor nível da série iniciada em 2012.",
+        "zh": "巴西地理统计局公布，截至11月的季度失业率降至2012年开始统计以来的最低水平。"
+      }
+    },
+    {
+      "pais": {
+        "es": "Chile",
+        "en": "Chile",
+        "pt": "Chile",
+        "zh": "智利"
+      },
+      "codigo": "CL",
+      "medio": "Diario Financiero",
+      "estatal": false,
+      "fecha": "2026-12-29",
+      "url": "https://www.df.cl/economia-y-politica/macro/tras-extension-de-cierre-de-la-faena-mercado-traslada-a-enero-el-mayor",
+      "titular": {
+        "es": "La suspensión de Los Bronces modifica las perspectivas de actividad",
+        "en": "Los Bronces suspension changes activity outlook",
+        "pt": "Suspensão de Los Bronces altera perspectivas de atividade",
+        "zh": "Los Bronces停产影响经济活动预期"
+      },
+      "resumen": {
+        "es": "Tras la extensión de la suspensión provisional hasta el 15 de enero, analistas evalúan su impacto sobre la actividad minera y el Imacec.",
+        "en": "After the provisional suspension was extended until January 15, analysts are assessing implications for mining activity and the Imacec.",
+        "pt": "Após a extensão da suspensão provisória até 15 de janeiro, analistas avaliam os efeitos sobre a mineração e o Imacec.",
+        "zh": "临时停产延长至1月15日后，分析师评估其对采矿活动及经济活动指数的影响。"
+      }
+    },
+    {
+      "pais": {
+        "es": "Alemania",
+        "en": "Germany",
+        "pt": "Alemanha"
+      },
+      "codigo": "DE",
+      "medio": "Handelsblatt",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-wie-es-die-15-grossen-industriebranchen-zerreisst/100274929.html",
+      "titular": {
+        "es": "Industria alemana suma cinco años sin crecer: BDI prevé caída de 1,5% en 2026",
+        "en": "German industry heads for fifth year without growth as BDI sees 1.5% drop",
+        "pt": "Indústria alemã ruma ao quinto ano sem crescer; BDI prevê queda de 1,5% em 2026"
+      },
+      "resumen": {
+        "es": "La BDI proyecta que la producción industrial alemana caerá 1,5% en 2026, mientras el sector pierde unos 15.000 empleos al mes y la fabricación de autos va 15% bajo 2019.",
+        "en": "The BDI expects German industrial output to fall 1.5% in 2026, while the sector sheds about 15,000 jobs a month and car production runs 15% below 2019.",
+        "pt": "A BDI projeta que a produção industrial alemã cairá 1,5% em 2026, enquanto o setor perde cerca de 15.000 empregos por mês e a fabricação de carros está 15% abaixo de 2019."
+      }
+    },
+    {
+      "pais": {
+        "es": "Japón",
+        "en": "Japan",
+        "pt": "Japão"
+      },
+      "codigo": "JP",
+      "medio": "Kyodo (vía Reuters/The Standard, Hong Kong)",
+      "estatal": false,
+      "fecha": "2026-12-06",
+      "url": "https://www.thestandard.com.hk/finance/article/350590/BOJ-has-told-Japan-government-it-plans-to-raise-rate-to-15-percent-next-week-Kyodo-reports",
+      "titular": {
+        "es": "Banco de Japón anticipa al gobierno alza de tasa a 1,5% la próxima semana",
+        "en": "BOJ tells government it plans to raise rates to 1.5% next week",
+        "pt": "Banco do Japão avisa governo que elevará juros a 1,5% na próxima semana"
+      },
+      "resumen": {
+        "es": "Según Kyodo, el Banco de Japón subiría su tasa de 1,25% a 1,5% en su reunión del 17 y 18 de diciembre, y el mercado ve 1,75% o 2% hacia junio.",
+        "en": "According to Kyodo, the Bank of Japan would raise its rate from 1.25% to 1.5% at its December 17-18 meeting, and markets see 1.75% or 2% by June.",
+        "pt": "Segundo a Kyodo, o Banco do Japão elevaria sua taxa de 1,25% para 1,5% na reunião de 17 e 18 de dezembro, e o mercado vê 1,75% ou 2% até junho."
+      }
+    },
+    {
+      "pais": {
+        "es": "Irán",
+        "en": "Iran",
+        "pt": "Irã"
+      },
+      "codigo": "IR",
+      "medio": "Iran International (opositor, con sede en Londres)",
+      "estatal": false,
+      "fecha": "2026-12-06",
+      "url": "https://www.iranintl.com/en/202612067914",
+      "titular": {
+        "es": "Vicepresidente de Irán: hasta un alza de 1% en precios afecta a la sociedad",
+        "en": "Iran's vice president warns even a 1% price rise hurts society",
+        "pt": "Vice-presidente do Irã: até uma alta de 1% nos preços afeta a sociedade"
+      },
+      "resumen": {
+        "es": "Mohammad Reza Aref pidió coordinar al gobierno y al sector privado para frenar las alzas y reconoció que la pasta sigue entre 12% y 13% sobre su precio original pese a una rebaja reciente.",
+        "en": "Mohammad Reza Aref called for government and private-sector coordination to curb price increases and acknowledged that pasta remains 12% to 13% above its original price despite a recent cut.",
+        "pt": "Mohammad Reza Aref pediu coordenação entre governo e setor privado para conter as altas e reconheceu que o macarrão segue entre 12% e 13% acima do preço original, apesar de um corte recente."
+      }
+    },
+    {
+      "pais": {
+        "es": "Arabia Saudita",
+        "en": "Saudi Arabia",
+        "pt": "Arábia Saudita"
+      },
+      "codigo": "SA",
+      "medio": "Arab News",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://www.arabnews.com/business/pif-launches-global-ports-and-logistics-co-in-132bn-push-3015541",
+      "titular": {
+        "es": "PIF lanza compañía global de puertos y logística para atraer US$13.200 millones",
+        "en": "PIF launches global ports and logistics company to attract $13.2 billion",
+        "pt": "PIF lança empresa global de portos e logística para atrair US$ 13,2 bilhões"
+      },
+      "resumen": {
+        "es": "El fondo soberano saudí espera más de US$13.200 millones en inversión privada en cinco años y un aporte acumulado de US$6.700 millones al PIB hacia fines de 2030.",
+        "en": "The Saudi sovereign fund expects more than $13.2 billion in private investment over five years and a cumulative $6.7 billion contribution to GDP by the end of 2030.",
+        "pt": "O fundo soberano saudita espera mais de US$ 13,2 bilhões em investimento privado em cinco anos e uma contribuição acumulada de US$ 6,7 bilhões ao PIB até o fim de 2030."
+      }
+    },
+    {
+      "pais": {
+        "es": "Egipto",
+        "en": "Egypt",
+        "pt": "Egito"
+      },
+      "codigo": "EG",
+      "medio": "Daily News Egypt",
+      "estatal": false,
+      "fecha": "2026-12-07",
+      "url": "https://dailynewsegypt.com/2026/12/07/egypt-targets-15-markets-through-machinery-equipment-buyers-mission/",
+      "titular": {
+        "es": "Egipto apunta a 15 mercados para exportar maquinaria y equipos",
+        "en": "Egypt targets 15 markets for machinery and equipment exports",
+        "pt": "Egito mira 15 mercados para exportar máquinas e equipamentos"
+      },
+      "resumen": {
+        "es": "Quince empresas egipcias se reúnen con 35 compradores de 15 países árabes y africanos; las exportaciones del sector subieron de US$57 millones en 2022 a US$160 millones en 2025 y suman US$103 millones a octubre de 2026.",
+        "en": "Fifteen Egyptian companies are meeting 35 buyers from 15 Arab and African countries; sector exports rose from $57 million in 2022 to $160 million in 2025 and reached $103 million through October 2026.",
+        "pt": "Quinze empresas egípcias se reúnem com 35 compradores de 15 países árabes e africanos; as exportações do setor subiram de US$ 57 milhões em 2022 para US$ 160 milhões em 2025 e somam US$ 103 milhões até outubro de 2026."
+      }
+    },
+    {
+      "pais": {
+        "es": "Sudáfrica",
+        "en": "South Africa",
+        "pt": "África do Sul"
+      },
+      "codigo": "ZA",
+      "medio": "Business Day",
+      "estatal": false,
+      "fecha": "2026-12-08",
+      "url": "https://businessday.co.za/companies/2026-12-08-not-sweet-enough-northern-star-rejects-gold-fields-revised-offer",
+      "titular": {
+        "es": "Northern Star rechaza oferta mejorada de Gold Fields por más de R455.000 millones",
+        "en": "Northern Star rejects Gold Fields' revised offer worth over R455bn",
+        "pt": "Northern Star rejeita oferta revisada da Gold Fields de mais de 455 bilhões de rands"
+      },
+      "resumen": {
+        "es": "La minera australiana rechazó la segunda propuesta de la sudafricana, que sube la oferta en unos R42.000 millones (A$3.600 millones sobre la de septiembre) y estima sinergias de US$4.000 a 5.000 millones.",
+        "en": "The Australian miner rejected the South African group's second proposal, which raises the bid by about R42bn (A$3.6bn above September's) and estimates synergies of $4bn to $5bn.",
+        "pt": "A mineradora australiana rejeitou a segunda proposta da sul-africana, que eleva a oferta em cerca de 42 bilhões de rands (A$ 3,6 bilhões acima da de setembro) e estima sinergias de US$ 4 bilhões a 5 bilhões."
+      }
+    }
+  ]
 }
