@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01",
+ "actualizado": "2027-01-02",
  "fallback": {
   "dolar": {
    "valor": 1021.95,
@@ -10,8 +10,8 @@
    "fecha": "2026-12-30"
   },
   "uf": {
-   "valor": 41686.55,
-   "fecha": "2027-01-01"
+   "valor": 41694.59,
+   "fecha": "2027-01-02"
   },
   "utm": {
    "valor": 73239,
@@ -98,7 +98,7 @@
  "fx": [
   {
    "codigo": "EUR",
-   "clp": 1082.23,
+   "clp": 1081.08,
    "moneda": {
     "es": "Euro",
     "en": "Euro",
@@ -107,7 +107,7 @@
   },
   {
    "codigo": "GBP",
-   "clp": 1299.52,
+   "clp": 1298.89,
    "moneda": {
     "es": "Libra esterlina",
     "en": "British pound",
@@ -116,7 +116,7 @@
   },
   {
    "codigo": "BRL",
-   "clp": 179.05,
+   "clp": 179.03,
    "moneda": {
     "es": "Real brasileño",
     "en": "Brazilian real",
@@ -125,7 +125,7 @@
   },
   {
    "codigo": "CNY",
-   "clp": 153.33,
+   "clp": 153.25,
    "moneda": {
     "es": "Yuan chino",
     "en": "Chinese yuan",
@@ -143,7 +143,7 @@
   },
   {
    "codigo": "MXN",
-   "clp": 51.13,
+   "clp": 51.11,
    "moneda": {
     "es": "Peso mexicano",
     "en": "Mexican peso",
@@ -152,7 +152,7 @@
   },
   {
    "codigo": "JPY",
-   "clp": 6.2903,
+   "clp": 6.2871,
    "moneda": {
     "es": "Yen japonés",
     "en": "Japanese yen",
@@ -161,7 +161,7 @@
   },
   {
    "codigo": "ARS",
-   "clp": 0.6285,
+   "clp": 0.6284,
    "moneda": {
     "es": "Peso argentino",
     "en": "Argentine peso",
